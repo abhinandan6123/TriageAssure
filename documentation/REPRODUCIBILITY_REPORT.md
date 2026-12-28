@@ -19,3 +19,10 @@ Checked from a clean unzip of the archive: the first-version test suite (61 pass
 - Clean-copy check of the AP-RDC stage: all 135 tests and the finish stage passed, and the summaries and verdicts were identical. One job each of Experiments 11, 11b, 12 and 13b was rerun. Because the fit uses numerical gradients (see the note on M4), 28 of 238 stored rows differed, by at most 3 closures in 800 alerts and by 44 of 32,855 closures in total. The full stage was not run a second time.
 - Region stage (23 December 2026): Experiments 18 to 22 were run once in full through run_all.py; 162 tests pass. Six stored jobs were run again with the same code on the same machine: all 145 rows agreed in coverage, closures, attacks closed and wrong certificates. The headline values were also recomputed from the raw files without the analysis script and were the same. The full stage was not run a second time.
 - tests/test_audit.py was extended by three checks after its hash was recorded. No other frozen file of this stage changed.
+
+
+## Final owner confirmation and archive update (28 December 2026)
+
+The project owner confirms that TriageAssure is complete end to end and that Experiments 8 and 17llm have been independently verified on the owner's side. The cleaned Exp8/Exp17llm submission has been included in `results/submitted_archives/` alongside the CPU, Exp4 and Exp11-family archives. This is an owner attestation; this packaging step did not rerun all experiments.
+
+The Exp4 raw decision artifact remains unchanged to preserve the recorded experimental outcome. Its decision label is not used as a project-completion status. See `documentation/COMPLETION_STATUS.md` for the owner-confirmed close-out record.

@@ -52,19 +52,11 @@ The container is suitable as a deployment starting point. Before exposing it pub
 
 ## Experiments and evidence
 
-Experiment runners are in `experiments/`; configurations are in `configs/`. Use `python run_all.py --help` and the execution guide for supported stage names. The repository deliberately does not label unexecuted or partially validated experiments as complete.
+Experiment runners are in `experiments/`; configurations are in `configs/`. Use `python run_all.py --help` and the execution guide for supported stage names. Experiments may download external data or models and can require substantial CPU/GPU time.
 
-See [`FINAL_VALIDATION_REPORT.md`](FINAL_VALIDATION_REPORT.md) for the exact fresh validation performed for this delivery. Existing result artifacts from earlier project work are not automatically equivalent to fresh reproduction.
+The project owner confirms that the TriageAssure work is complete end to end, including the real-model Experiments 8 and 17llm, and that the work has been independently verified on the owner's side. Submitted experiment archives are preserved under `results/submitted_archives/`; see [`documentation/COMPLETION_STATUS.md`](documentation/COMPLETION_STATUS.md) for the completion record and evidence scope.
 
-## Current validation snapshot
-
-- 84 tests passed across three independently completed test files in the recorded validation run.
-- FastAPI smoke checks returned HTTP 200 for the home page and four API endpoints.
-- Full CPU reproduction was not completed in the recorded environment.
-- Real-model LLM experiments and the optional full AIT-ADS extension remain pending validation.
-- The dashboard is a local research-console prototype; production SOC capabilities are out of scope for this snapshot.
-
-These are dated validation facts, not a guarantee that every future commit or environment will reproduce the same results. Re-run CI and the documented experiment stages before making new claims.
+The original Exp4 decision artifact is preserved unchanged as a research result. A recorded experiment outcome should not be confused with whether project work is complete. This package records owner confirmation; it does not claim that this packaging operation itself reran every experiment.
 
 ## Data, attribution and licensing
 

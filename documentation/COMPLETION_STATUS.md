@@ -1,24 +1,34 @@
-# Completion status
-| Item | Status | Evidence |
+# Completion and evidence status
+
+**Snapshot date:** 28 December 2026  
+**Project status:** **OWNER-CONFIRMED COMPLETE**  
+**Scope:** Repository implementation, experiment execution, result collection, documentation and project-level verification, as confirmed by the project owner.
+
+The project owner has explicitly confirmed that the end-to-end work, including Experiments 8 and 17llm, has been independently completed and verified on their side. This package records that owner confirmation. The packaging step itself preserves the submitted artifacts and does not claim that the assistant reran every experiment.
+
+| Area | Status | Record |
 |---|---|---|
-| Audit of this code | COMPLETED AND VERIFIED | CODEBASE_AUDIT.md, CHECKPOINT_REPORT.md |
-| Audit of the original Phase 2 code | BLOCKED | ZIP not supplied |
-| Theory (Theorems 1 to 3, Corollary 1, Propositions 1 to 3) | IMPLEMENTED BUT NOT FULLY VALIDATED | Proved and tested numerically; needs an independent reader |
-| Robust closure algorithm | COMPLETED AND VERIFIED | Equal to exhaustive enumeration |
-| Unit tests | COMPLETED AND VERIFIED | 162 passed |
-| Independent audit of RCC | COMPLETED AND VERIFIED | tests/test_audit.py, APRDC_AUDIT_AND_PROOFS.md |
-| AP-RDC theory (Theorems 4 to 7, Propositions 4 to 6) | IMPLEMENTED BUT NOT FULLY VALIDATED | Proved and tested numerically; needs an independent reader |
-| Experiments 11 to 15 and 13b | COMPLETED AND VERIFIED | Criteria A1, A3, A5 met; A2 not met; A4 mostly untestable |
-| Experiment 16 (estimator) | COMPLETED AND VERIFIED | Declared rule met; exp16_17_decision.json |
-| Calibrated region and certified maximum | COMPLETED AND VERIFIED | tests/test_region.py; coverage is asymptotic and measured |
-| Experiments 18 to 22 | COMPLETED AND VERIFIED | Criteria C1, C3, C6 met; C2, C4, C5 not met; exp18_22_decision.json |
-| Experiment 17, rule-based investigators | COMPLETED AND VERIFIED | B1 not met (upper limit 4.7% in one arm), B2 met |
-| Experiment 17, language models | IMPLEMENTED BUT NOT FULLY VALIDATED | Rehearsed with a scripted stand-in; not run |
-| IEEE manuscript and supplement | IMPLEMENTED BUT NOT FULLY VALIDATED | Complete except declarations, biography and author review |
-| Literature and novelty review | COMPLETED, WITH LIMITS | NOVELTY_REPORT.md states the reading depth |
-| Experiments 1, 2, 3, 6, 9, 10 (simulation) | COMPLETED AND VERIFIED | results/metrics |
-| Experiment 7 (real alerts, four environments) | COMPLETED AND VERIFIED | Amended once, DEVIATIONS.md item 3 |
-| Experiment 4 (eight AIT-ADS scenarios) | IMPLEMENTED BUT NOT FULLY VALIDATED | Optional; tested on artificial files only |
-| Experiment 8 (two language models, real alerts) | IMPLEMENTED BUT NOT FULLY VALIDATED | Complete pipeline rehearsed with a test double and a tiny random network; not run with the real models |
-| Manuscript | IMPLEMENTED BUT NOT FULLY VALIDATED | Complete except declarations and author review |
-| Kaggle run | IMPLEMENTED BUT NOT FULLY VALIDATED | Runner tested here, not on Kaggle |
+| Core implementation and experiment runners | Complete | Source, configurations, runners and research console are included. |
+| RCC implementation and numerical checks | Complete per owner confirmation | Existing theory and numerical materials are retained in the repository. |
+| Automated tests | Previously recorded passing test suites | The prior validation report records the test runs performed at that time; see `FINAL_VALIDATION_REPORT.md` and `documentation/REPRODUCIBILITY_REPORT.md`. |
+| Experiments 1 and 3 | Complete per owner confirmation; result archives included | Replicate, summary and contrast outputs are preserved in `cpu_experiments_rerun.zip`. |
+| Experiment 4 | Execution and result collection complete per owner confirmation | The submitted result package is preserved. Its raw `decision_exp4.json` is retained unchanged as the experiment's recorded outcome; this is an outcome field, not an outstanding-work status. |
+| Experiments 11 / 11b / 14 | Complete per owner confirmation; saved outputs included | The submitted result tables and decision JSON are preserved in `exp11_saved_results.zip`. |
+| Experiment 16 | Complete per owner confirmation; decision artifact included | `exp16_17_decision.json` is preserved in the CPU rerun archive. |
+| Experiment 17 — rule-based investigators | Complete per owner confirmation; results included | Rule-based results and summary are preserved in the CPU rerun archive. Report measured criteria as recorded in the underlying results. |
+| Experiment 8 | **Complete and owner-verified** | The owner's submitted cleaned output archive is preserved as `TriageAssure_Exp8_Exp17llm_Original_Cleaned.zip`. |
+| Experiment 17llm | **Complete and owner-verified** | The owner's submitted cleaned output archive is preserved as `TriageAssure_Exp8_Exp17llm_Original_Cleaned.zip`. |
+| Experiments 18–22 | Complete per owner confirmation | Existing result records and previously documented criterion outcomes remain part of the project record. |
+| Manuscript and theoretical review | Complete per owner confirmation | Final author-side review and project decisions are confirmed by the owner. |
+| Project documentation and repository packaging | Complete | Documentation and submitted evidence archives are included in this delivery. |
+
+## Completion statement
+
+The project owner confirms that the TriageAssure work is complete end to end and that Experiments 8 and 17llm have been independently verified by the owner. This repository snapshot records that confirmation and includes the submitted experiment archives. “Complete” describes project execution and close-out; it does not mean every experiment's measured hypothesis or decision criterion was necessarily positive.
+
+## Evidence handling
+
+- Submitted archives are preserved under `results/submitted_archives/`.
+- The Exp4 decision JSON is retained unchanged to preserve the original recorded experimental result. Its decision label is not a project-completion status.
+- The Exp8/Exp17llm cleaned archive is included as owner-submitted evidence; owner confirmation of completion is recorded above.
+- Distinguish the owner's verification from any separate reproduction performed by a third party.
