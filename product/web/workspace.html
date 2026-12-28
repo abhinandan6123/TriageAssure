@@ -1,23 +1,334 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TriageAssure | AI SOC Workspace</title><link rel="stylesheet" href="/workspace-assets.css"></head>
-<body><div class="shell">
-<aside class="sidebar"><div class="brand"><div class="mark">TA</div><div><b>TriageAssure</b><small>AI SECURITY OPERATIONS</small></div></div>
-<nav><button class="nav active" data-view="overview">◫ <span>Command Center</span></button><button class="nav" data-view="incidents">◈ <span>Incidents</span></button><button class="nav" data-view="agents">✳ <span>AI Agent Control</span></button><button class="nav" data-view="audit">≋ <span>Audit Trail</span></button></nav>
-<div class="side-bottom"><div class="status-dot"></div><span>Research-backed prototype</span><a href="/">Research Console ↗</a></div></aside>
-<main><header><div><div class="eyebrow">SECURITY OPERATIONS / WORKSPACE</div><h1 id="pageTitle">Command Center</h1></div><div class="head-right"><span class="pill" id="llmState">LLM checking…</span><span class="pill" id="rccState">RCC engine checking…</span><button class="primary" id="newAlert">＋ New alert</button></div></header>
-<div class="notice"><b>Controlled demo environment</b><span>Use synthetic or sanitized alerts. No live response actions are enabled. AI outputs require analyst review.</span></div>
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TriageAssure | SOC Command Center</title>
+<link rel="stylesheet" href="/workspace-assets.css?v=20261229">
+</head>
+<body>
+<div class="shell">
+
+<aside class="sidebar">
+    <div class="brand">
+        <div class="mark">TA</div>
+        <div>
+            <b>TriageAssure</b>
+            <small>AI SECURITY OPERATIONS</small>
+        </div>
+    </div>
+
+    <nav>
+        <button class="nav active" data-view="overview">⌂ <span>Command Center</span></button>
+        <button class="nav" data-view="incidents">◈ <span>Incidents</span></button>
+        <button class="nav" data-view="agents">✳ <span>AI Agent Control</span></button>
+        <button class="nav" data-view="audit">≋ <span>Audit Trail</span></button>
+    </nav>
+
+    <div class="side-bottom">
+        <div class="status-dot"></div>
+        <span>Research-backed prototype</span>
+        <a href="/">Research Console ↗</a>
+    </div>
+</aside>
+
+<main>
+<header>
+    <div>
+        <div class="eyebrow">SECURITY OPERATIONS / WORKSPACE</div>
+        <h1 id="pageTitle">Command Center</h1>
+        <p class="header-subtitle">Investigate alerts. Examine evidence. Preserve analyst decisions.</p>
+    </div>
+    <div class="head-right">
+        <span class="pill" id="llmState">Checking LLM…</span>
+        <span class="pill" id="rccState">Checking research engine…</span>
+        <button class="primary" id="newAlert">＋ New alert</button>
+    </div>
+</header>
+
+<div class="notice">
+    <span class="notice-icon">ⓘ</span>
+    <div>
+        <b>Controlled demo environment</b>
+        <span>Use synthetic or sanitized alerts. No live response actions are enabled. AI outputs require analyst review.</span>
+    </div>
+</div>
+
 <section id="view-overview" class="view">
-<div class="stats"><div class="stat"><span>Open incidents</span><b id="openCount">—</b><small>Current workspace</small></div><div class="stat"><span>High / critical</span><b id="highCount">—</b><small>Priority queue</small></div><div class="stat"><span>Agent runs</span><b id="agentCount">—</b><small>Recorded in session history</small></div><div class="stat"><span>LLM integration</span><b id="llmMetric">—</b><small>Provider configuration</small></div></div>
-<div class="section-head"><div><h2>Investigation queue</h2><p>Recent alerts requiring analyst attention</p></div><button class="ghost" data-goto="incidents">View all →</button></div><div id="recentList" class="incident-list"></div>
-<div class="section-head"><div><h2>Operational intelligence</h2><p>Specialist agents coordinated under deterministic guardrails</p></div></div>
-<div class="agent-grid"><article><i>◎</i><b>Alert Analyst</b><p>Classifies and prioritizes incoming security alerts.</p></article><article><i>⌘</i><b>Evidence Investigator</b><p>Reviews supplied indicators, source metadata and provenance gaps.</p></article><article><i>∿</i><b>RCC / AP-RDC Specialist</b><p>Connects the research framework; refuses unsupported certification.</p></article><article><i>◇</i><b>Challenger Agent</b><p>Checks whether evidence is redundant, weak or contradictory.</p></article><article><i>✳</i><b>LLM Investigation Assistant</b><p>Produces evidence-grounded summaries with explicit uncertainty.</p></article><article><i>⛨</i><b>Response Planner</b><p>Suggests safe next steps; execution is disabled in this release.</p></article></div>
+
+    <div class="welcome-panel">
+        <div>
+            <div class="eyebrow">INVESTIGATION OVERVIEW</div>
+            <h2>Security operations at a glance</h2>
+            <p>Review incident activity and explore the specialist investigation workflow.</p>
+        </div>
+        <div class="welcome-symbol">✳</div>
+    </div>
+
+    <div class="stats">
+        <div class="stat stat-blue">
+            <span>Open incidents</span>
+            <b id="openCount">—</b>
+            <small>Current workspace</small>
+        </div>
+        <div class="stat stat-coral">
+            <span>High / critical</span>
+            <b id="highCount">—</b>
+            <small>Priority queue</small>
+        </div>
+        <div class="stat stat-violet">
+            <span>Agent runs</span>
+            <b id="agentCount">—</b>
+            <small>Recorded this session</small>
+        </div>
+        <div class="stat stat-teal">
+            <span>LLM integration</span>
+            <b id="llmMetric">—</b>
+            <small>Provider configuration</small>
+        </div>
+    </div>
+
+    <div class="section-head">
+        <div>
+            <h2>Investigation queue</h2>
+            <p>Recent alerts requiring analyst attention</p>
+        </div>
+        <button class="ghost" data-goto="incidents">View all →</button>
+    </div>
+    <div id="recentList" class="incident-list"></div>
+
+    <div class="section-head agent-section-head">
+        <div>
+            <h2>Specialist investigation agents</h2>
+            <p>Select any agent to inspect its responsibilities and latest available output.</p>
+        </div>
+        <span class="section-label">6 COMPONENTS</span>
+    </div>
+
+    <div class="agent-grid" id="agentGrid">
+
+        <button class="agent-card agent-blue" data-agent="alert">
+            <span class="agent-icon">◎</span>
+            <span class="agent-card-title">Alert Analyst</span>
+            <span class="agent-card-description">Classifies and prioritizes incoming security alerts.</span>
+            <span class="agent-card-footer">View agent details <span>↗</span></span>
+        </button>
+
+        <button class="agent-card agent-teal" data-agent="evidence">
+            <span class="agent-icon">⌘</span>
+            <span class="agent-card-title">Evidence Investigator</span>
+            <span class="agent-card-description">Reviews supplied indicators, source metadata and provenance gaps.</span>
+            <span class="agent-card-footer">View agent details <span>↗</span></span>
+        </button>
+
+        <button class="agent-card agent-violet" data-agent="rcc">
+            <span class="agent-icon">∿</span>
+            <span class="agent-card-title">RCC / AP-RDC Specialist</span>
+            <span class="agent-card-description">Connects the research framework and guards against unsupported certification.</span>
+            <span class="agent-card-footer">View agent details <span>↗</span></span>
+        </button>
+
+        <button class="agent-card agent-amber" data-agent="challenger">
+            <span class="agent-icon">◇</span>
+            <span class="agent-card-title">Challenger Agent</span>
+            <span class="agent-card-description">Challenges weak, redundant or contradictory evidence.</span>
+            <span class="agent-card-footer">View agent details <span>↗</span></span>
+        </button>
+
+        <button class="agent-card agent-pink" data-agent="llm">
+            <span class="agent-icon">✳</span>
+            <span class="agent-card-title">LLM Investigation Assistant</span>
+            <span class="agent-card-description">Produces evidence-grounded summaries with explicit uncertainty.</span>
+            <span class="agent-card-footer">View agent details <span>↗</span></span>
+        </button>
+
+        <button class="agent-card agent-green" data-agent="response">
+            <span class="agent-icon">⛨</span>
+            <span class="agent-card-title">Response Planner</span>
+            <span class="agent-card-description">Suggests safe next steps. Response execution remains disabled.</span>
+            <span class="agent-card-footer">View agent details <span>↗</span></span>
+        </button>
+
+    </div>
 </section>
-<section id="view-incidents" class="view hidden"><div class="section-head"><div><h2>Incident register</h2><p>Create alerts, run analysis and preserve decisions.</p></div><button class="primary" id="newAlert2">＋ Create incident</button></div><div id="allList" class="incident-list"></div></section>
-<section id="view-agents" class="view hidden"><div class="section-head"><div><h2>AI Agent Control Room</h2><p>Run the coordinated investigation workflow for an incident.</p></div></div><div class="two-col"><div class="panel"><label>Select incident</label><select id="agentIncident"></select><label>Investigation instruction</label><textarea id="agentQuestion">Investigate the alert, identify supporting and missing evidence, distinguish facts from hypotheses, and recommend safe next steps.</textarea><label class="check"><input id="useLLM" type="checkbox"> Include configured LLM investigation</label><button class="primary" id="runAgents">Run agent workflow</button></div><div class="panel"><h3>Run output</h3><div id="agentOutput" class="muted">Select an incident and run the agents to view findings.</div></div></div></section>
-<section id="view-audit" class="view hidden"><div class="section-head"><div><h2>Audit trail</h2><p>Recorded incident creation, analysis, agent runs and analyst decisions.</p></div><button class="ghost" id="refreshAudit">Refresh</button></div><div id="auditList" class="audit-list"></div></section>
-</main></div>
-<div class="modal hidden" id="modal"><form id="alertForm" class="dialog"><div class="dialog-head"><div><div class="eyebrow">NEW SECURITY EVENT</div><h2>Create incident</h2></div><button type="button" class="close" id="closeModal">×</button></div>
-<label>Alert title<input name="title" required minlength="3" placeholder="e.g. Suspicious PowerShell execution"></label><div class="form-row"><label>Source<input name="source" value="Manual"></label><label>Severity<select name="severity"><option>critical</option><option>high</option><option selected>medium</option><option>low</option><option>informational</option></select></label></div>
-<label>Host / asset<input name="host" value="demo-endpoint-01"></label><label>Description<textarea name="description" required minlength="5" placeholder="Describe the observed event and context…"></textarea></label><label>Indicators (comma separated)<input name="indicators" placeholder="IP, domain, file hash, username"></label><div class="dialog-actions"><button type="button" class="ghost" id="cancelModal">Cancel</button><button class="primary" type="submit">Create & analyze</button></div></form></div>
-<div class="modal hidden" id="detailModal"><div class="dialog wide"><div class="dialog-head"><div><div class="eyebrow">INCIDENT DETAILS</div><h2 id="detailTitle">Incident</h2></div><button class="close" id="closeDetail">×</button></div><div id="detailBody"></div></div></div>
-<script src="/workspace-app.js"></script></body></html>
+
+<section id="view-incidents" class="view hidden">
+    <div class="section-head">
+        <div>
+            <h2>Incident register</h2>
+            <p>Create alerts, run analysis and preserve decisions.</p>
+        </div>
+        <button class="primary" id="newAlert2">＋ Create incident</button>
+    </div>
+    <div id="allList" class="incident-list"></div>
+</section>
+
+<section id="view-agents" class="view hidden">
+    <div class="section-head">
+        <div>
+            <h2>AI Agent Control Room</h2>
+            <p>Five deterministic specialist functions and an optional LLM investigation assistant.</p>
+        </div>
+    </div>
+
+    <div class="agent-grid compact-agent-grid">
+        <button class="agent-card agent-blue" data-agent="alert">
+            <span class="agent-icon">◎</span>
+            <span class="agent-card-title">Alert Analyst</span>
+            <span class="agent-card-description">Classification and prioritization</span>
+            <span class="agent-card-footer">Details ↗</span>
+        </button>
+        <button class="agent-card agent-teal" data-agent="evidence">
+            <span class="agent-icon">⌘</span>
+            <span class="agent-card-title">Evidence Investigator</span>
+            <span class="agent-card-description">Indicators and provenance</span>
+            <span class="agent-card-footer">Details ↗</span>
+        </button>
+        <button class="agent-card agent-violet" data-agent="rcc">
+            <span class="agent-icon">∿</span>
+            <span class="agent-card-title">RCC / AP-RDC Specialist</span>
+            <span class="agent-card-description">Research framework integration</span>
+            <span class="agent-card-footer">Details ↗</span>
+        </button>
+        <button class="agent-card agent-amber" data-agent="challenger">
+            <span class="agent-icon">◇</span>
+            <span class="agent-card-title">Challenger Agent</span>
+            <span class="agent-card-description">Evidence quality challenges</span>
+            <span class="agent-card-footer">Details ↗</span>
+        </button>
+        <button class="agent-card agent-pink" data-agent="llm">
+            <span class="agent-icon">✳</span>
+            <span class="agent-card-title">LLM Investigation Assistant</span>
+            <span class="agent-card-description">Optional LLM-supported analysis</span>
+            <span class="agent-card-footer">Details ↗</span>
+        </button>
+        <button class="agent-card agent-green" data-agent="response">
+            <span class="agent-icon">⛨</span>
+            <span class="agent-card-title">Response Planner</span>
+            <span class="agent-card-description">Safe response recommendations</span>
+            <span class="agent-card-footer">Details ↗</span>
+        </button>
+    </div>
+
+    <div class="section-head run-section-head">
+        <div>
+            <h2>Run coordinated investigation</h2>
+            <p>Execute the existing agent workflow for a selected incident.</p>
+        </div>
+    </div>
+
+    <div class="two-col">
+        <div class="panel">
+            <label>Select incident
+                <select id="agentIncident"></select>
+            </label>
+            <label>Investigation instruction
+                <textarea id="agentQuestion">Investigate the alert, identify supporting and missing evidence, distinguish facts from hypotheses, and recommend safe next steps.</textarea>
+            </label>
+            <label class="check">
+                <input id="useLLM" type="checkbox">
+                Include configured LLM investigation
+            </label>
+            <button class="primary" id="runAgents">Run agent workflow</button>
+        </div>
+        <div class="panel">
+            <h3>Latest run output</h3>
+            <div id="agentOutput" class="muted">Select an incident and run the agents to view findings.</div>
+        </div>
+    </div>
+</section>
+
+<section id="view-audit" class="view hidden">
+    <div class="section-head">
+        <div>
+            <h2>Audit trail</h2>
+            <p>Recorded incident creation, analysis, agent runs and analyst decisions.</p>
+        </div>
+        <button class="ghost" id="refreshAudit">Refresh</button>
+    </div>
+    <div id="auditList" class="audit-list"></div>
+</section>
+
+</main>
+</div>
+
+<!-- CREATE INCIDENT MODAL -->
+<div class="modal hidden" id="modal">
+    <form id="alertForm" class="dialog">
+        <div class="dialog-head">
+            <div>
+                <div class="eyebrow">NEW SECURITY EVENT</div>
+                <h2>Create incident</h2>
+            </div>
+            <button type="button" class="close" id="closeModal">×</button>
+        </div>
+
+        <label>Alert title
+            <input name="title" required minlength="3" placeholder="e.g. Suspicious PowerShell execution">
+        </label>
+
+        <div class="form-row">
+            <label>Source
+                <input name="source" value="Manual">
+            </label>
+            <label>Severity
+                <select name="severity">
+                    <option>critical</option>
+                    <option>high</option>
+                    <option selected>medium</option>
+                    <option>low</option>
+                    <option>informational</option>
+                </select>
+            </label>
+        </div>
+
+        <label>Host / asset
+            <input name="host" value="demo-endpoint-01">
+        </label>
+
+        <label>Description
+            <textarea name="description" required minlength="5" placeholder="Describe the observed event and context…"></textarea>
+        </label>
+
+        <label>Indicators (comma separated)
+            <input name="indicators" placeholder="IP, domain, file hash, username">
+        </label>
+
+        <div class="dialog-actions">
+            <button type="button" class="ghost" id="cancelModal">Cancel</button>
+            <button class="primary" type="submit">Create & analyze</button>
+        </div>
+    </form>
+</div>
+
+<!-- INCIDENT DETAILS MODAL -->
+<div class="modal hidden" id="detailModal">
+    <div class="dialog wide">
+        <div class="dialog-head">
+            <div>
+                <div class="eyebrow">INCIDENT DETAILS</div>
+                <h2 id="detailTitle">Incident</h2>
+            </div>
+            <button class="close" id="closeDetail">×</button>
+        </div>
+        <div id="detailBody"></div>
+    </div>
+</div>
+
+<!-- AGENT DETAILS MODAL -->
+<div class="modal hidden" id="agentModal">
+    <div class="dialog wide agent-dialog">
+        <div class="dialog-head">
+            <div>
+                <div class="eyebrow">SPECIALIST COMPONENT / AGENT PROFILE</div>
+                <h2 id="agentModalTitle">Agent details</h2>
+            </div>
+            <button class="close" id="closeAgentModal" aria-label="Close">×</button>
+        </div>
+        <div id="agentModalBody"></div>
+    </div>
+</div>
+
+<script src="/workspace-app.js?v=20261229"></script>
+</body>
+</html>
