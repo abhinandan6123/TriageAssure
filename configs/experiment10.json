@@ -1,0 +1,27 @@
+{
+  "declared_before_run": true,
+  "seed": 20270110,
+  "replicates": 40,
+  "campaigns": {
+    "train": 120,
+    "calibration": 40,
+    "test": 40
+  },
+  "alerts_per_campaign": 20,
+  "rho_grid": [
+    0.5,
+    0.75
+  ],
+  "alphas": [
+    0.5,
+    2.0
+  ],
+  "source_alpha": 8.0,
+  "tau_D": 0.04,
+  "motivation": "Proposition 3: with benign evidence only, the coarsest grouping is the least favourable. With conflicting evidence it is not, so a rule that takes every possible link as real can be misled.",
+  "decision_rule": {
+    "MASKING": "open question: is COARSE unsafe on closures with at least one malicious result under the masking investigator (lower 95% limit above 4% in at least one of four conditions)?",
+    "RCC_HOLDS": "RCC has an upper 95% limit at or below 4% on all closures under the masking investigator in all four conditions"
+  },
+  "pilot": "Seed 777, 3 and 4 replicates with two investigators. COARSE was at most 3.6% on conflicting closures, so the expected answer to MASKING is no. The harder of the two investigators is used here."
+}

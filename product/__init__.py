@@ -1,0 +1,1 @@
+"""TriageAssure research console application."""

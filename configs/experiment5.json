@@ -1,0 +1,13 @@
+{
+  "declared_before_run": true, "seed": 20261226, "replicates": 30,
+  "campaigns": {"train": 120, "calibration": 40, "test": 40}, "alerts_per_campaign": 20,
+  "rho_grid": [0.5, 0.75], "generators": ["copy", "copula"], "source_alpha": 8.0, "target_alphas": [8.0, 4.0, 2.0, 1.0, 0.5, 0.25],
+  "augmentation_alphas": [8.0, 2.0, 0.5], "n_observations_range": [4, 14], "tau_D": 0.04, "crc_joint_risk": 0.01,
+  "persistent_agent": {"alphas": [8.0, 0.5], "min_depth": 4, "max_depth": 14},
+  "pilot": "Bracket and dependence-estimation choices for RCC were made on 6 pilot replicates with seed 777, which are not used here.",
+  "decision_rule": {
+    "SAFE": "for RCC the upper 95% bootstrap limit of the attack share among closed alerts is at most 4% at every redundancy level, rho and generator (24 conditions)",
+    "USEFUL": "RCC closes at least half as many alerts as the oracle in every one of those conditions",
+    "NEEDED": "M0 has a lower 95% limit above 4% in at least one condition"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "declared_before_run": true,
+  "status": "Added on 22 December 2026 after Experiment 5 was known, to separate the parts of Theorem 2. It cannot change the Experiment 5 verdict.",
+  "data": "Same seeds, campaigns and test alerts as Experiment 5 (24 conditions, 30 replicates)",
+  "variants": {
+    "RCC": "as deployed: estimated parameters, Platt map fitted on best-estimate-graph scores",
+    "RCC-raw": "estimated parameters, no recalibration: the rule of equation (9) itself",
+    "RCC-self": "estimated parameters, Platt map fitted on the worst-case scores themselves",
+    "RCC-true": "true parameters, no recalibration: every assumption of Theorem 2 holds except possibly the bracket"
+  },
+  "prediction": "RCC-true has an attack share of at most tau plus the bracket failure rate in all 24 conditions, up to sampling error. No prediction is made for the others."
+}

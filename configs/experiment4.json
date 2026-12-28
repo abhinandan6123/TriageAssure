@@ -1,0 +1,22 @@
+{
+  "declared_before_run": true,
+  "seed": 20261225,
+  "dataset": "AIT-ADS v1, doi:10.5281/zenodo.8263181 (CC BY 4.0)",
+  "scenarios": ["fox", "harrison", "russellmitchell", "santos", "shaw", "wardbeck", "wheeler", "wilson"],
+  "attack_cases_per_scenario": 300,
+  "benign_cases_per_scenario": 700,
+  "benign_guard_seconds": 600,
+  "windows": {"before": [-600, 0], "around": [-60, 60], "after": [0, 600]},
+  "suspicious_rate_ratio": 2.0,
+  "random_investigations_per_fold": 10,
+  "n_observations_range": [4, 14],
+  "tau_D": 0.04,
+  "edge_policies": ["shared_record", "entity_time", "union", "none"],
+  "primary_edge_policy": "shared_record",
+  "decision_rule": {
+    "unit": "scenario (8 leave-one-scenario-out folds; exact sign-flip test, smallest possible p = 0.0078)",
+    "PURSUE": "M4 has lower Brier score than M0 with exact p<0.05, and the linked-pair residual correlation is at least 0.25",
+    "LIMITED": "one of the two holds",
+    "STOP": "neither holds"
+  }
+}

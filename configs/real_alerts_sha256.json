@@ -1,0 +1,9 @@
+{
+ "ait_wazuh.zip": "43385c87481fb13a92ed276e623d0f65fd1951f9fe0ed209e6201e81109ee62e",
+ "ait_suricata.zip": "5f48c675ac1cfc27eafe808496a4c27e8d4f1c07fb8ce7f9e7c6ca3207af224c",
+ "apt29_userbehavior_sigma.zip": "f53930eacb24c731a8d73719e3915a7f2b00320322b6be79acdb484b88f70720",
+ "apt29_userbehavior_suricata.zip": "0169ceee8589d71ce2d923697ece70e7130eb1264e96fd8f1a4f0748ff211dbc",
+ "dedale_sigma.zip": "e153267cc801b9d338f627d32ec50d8b5c1472a146fc9c9d2222dc768292f178",
+ "socbed_sigma.zip": "0dc5af4fdec8e67bafd21f205a57ce3c691256f706d2a22be704ab484b1d78cf",
+ "socbed_suricata.zip": "699073fcef697c3941ffe2186937ebe3c8114337316ba346ac6296ae70f40fbf"
+}

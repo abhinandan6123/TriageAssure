@@ -1,0 +1,117 @@
+{
+  "declared_before_run": true,
+  "purpose": "AP-RDC. Experiment 11: closure under a risk budget, and coverage of the parameter set. Experiment 12: corrupted provenance. Experiment 13: shifted evidence models, allowances and the runtime audit. Experiment 14: scaling.",
+  "seed": 20270201,
+  "tau": 0.04,
+  "cap": 0.15,
+  "alerts_per_campaign": 20,
+  "n_observations_range": [
+    4,
+    14
+  ],
+  "campaigns": {
+    "train": 120,
+    "test": 40
+  },
+  "refits": 19,
+  "source_alpha": 8.0,
+  "experiment11": {
+    "replicates": 60,
+    "rho": [
+      0.5,
+      0.75
+    ],
+    "generators": [
+      "copy",
+      "copula"
+    ],
+    "alphas": [
+      8.0,
+      4.0,
+      2.0,
+      1.0,
+      0.5,
+      0.25
+    ],
+    "persistent_alpha": 0.5
+  },
+  "experiment12": {
+    "replicates": 40,
+    "rho": 0.75,
+    "alphas": [
+      2.0,
+      0.5
+    ]
+  },
+  "experiment13": {
+    "replicates": 40,
+    "rho": 0.75,
+    "alpha": 1.0,
+    "deltas": [
+      0.0,
+      0.1,
+      0.2,
+      0.3
+    ]
+  },
+  "experiment11b": {
+    "replicates": 30,
+    "cells": [
+      [
+        0.75,
+        60
+      ],
+      [
+        0.75,
+        120
+      ],
+      [
+        0.75,
+        480
+      ],
+      [
+        0.5,
+        120
+      ]
+    ],
+    "alpha": 1.0,
+    "refits": 99
+  },
+  "experiment14": {
+    "sizes": [
+      10,
+      25,
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "repeats": 3,
+    "seed": 20270214
+  },
+  "AP-RDC": "worst case over groupings and over the fitted parameters plus 19 campaign-bootstrap refits (as RCC+), then the risk budget with cap 0.15",
+  "criteria": {
+    "A1_SAFE": "Exp 11: upper 95% bootstrap limit of the attack share among AP-RDC closures at most 4% in all 24 conditions",
+    "A2_MORE_USEFUL": "Exp 11: AP-RDC closes more alerts than RCC in all 24 conditions, and at least 1.25 times as many on average over conditions",
+    "A3_ADAPTIVE": "Exp 11: A1 also holds for the persistent investigator at both values of rho",
+    "A4_ALLOWANCE": "Exp 13: for each scenario with a single dependence parameter, take the largest allowance needed over replicates and the smallest tested delta that covers it (none: scenario not covered, and reported so). The attack share of AP-RDC at that delta has an upper limit of at most 4%. S5 is judged with the prior allowance and S6 with the threat allowance. A pass with fewer than 1% of alerts closed is reported as vacuous.",
+    "A5_AUDIT": "Exp 13: for every rule and scenario whose attack share exceeds 4%, the audit releases closure in at most 5% of replicates, up to sampling error (exact binomial lower limit at most 5%)"
+  },
+  "open_questions": [
+    "Is the budget also safe on top of the point estimate (RCC) and of the all-links rule (COARSE)?",
+    "Which provenance corruptions break the bracket enough to break safety?",
+    "How many alerts does AP-RDC close once the allowance is large enough?"
+  ],
+  "pilot": "Seed 777 only. A band over every block and a finite-sample likelihood set were rejected there: the first closed about 5% of alerts, the second excluded almost no model.",
+  "experiment15": {
+    "environments": [
+      "AIT-ADS",
+      "APT29",
+      "DEDALE",
+      "SOCBED"
+    ],
+    "splits": 10,
+    "note": "Real alerts; descriptive. No criterion, because the model already failed on SOCBED in Experiment 7."
+  }
+}

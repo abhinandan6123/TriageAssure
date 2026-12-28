@@ -1,0 +1,5 @@
+# only for Experiment 8, on a GPU
+torch>=2.4
+transformers>=4.51
+accelerate>=0.30
+bitsandbytes>=0.43

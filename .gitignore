@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated outputs and local data
+*.log
+*.tmp
+*.cache
+.ipynb_checkpoints/
+*.sqlite
+*.db
+
+# Model weights / checkpoints / archives
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.zip
+checkpoints/
+results/metrics/*
+!results/metrics/.gitkeep

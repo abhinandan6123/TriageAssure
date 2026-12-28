@@ -1,0 +1,8 @@
+{
+  "declared_before_run": true,
+  "seed": 20270305,
+  "question": "Does fitting on components of certain links bias the dependence model, and does conditioning on the selection help?",
+  "large": {"campaigns": 4000, "replicates": 6}, "normal": {"campaigns": 120, "replicates": 60}, "rho": [0.5, 0.75], "alphas": [8.0, 1.0, 0.25], "refits": 19, "test_campaigns": 40,
+  "blocks": [[0, 1, 0], [0, 2, 0], [0, 3, 0], [0, 4, 1], [0, 6, 2], [1, 2, 0], [1, 4, 0], [0, 0, 2], [1, 0, 0]],
+  "rule": "The adjusted estimator replaces the original one only if AP-RDC with it has an upper 95% limit of at most 4% in all six conditions AND closes more alerts in all six. Otherwise the original estimator stays and the bias is reported."
+}

@@ -1,0 +1,120 @@
+{
+  "declared_before_run": true,
+  "purpose": "A parameter region with measured coverage, a certified maximum over it, and the violation rate of every certificate against the known true posterior. RCC and the finite sets are the unchanged baselines.",
+  "seed": 20270401,
+  "tau": 0.04,
+  "cap": 0.15,
+  "alerts_per_campaign": 20,
+  "n_observations_range": [
+    4,
+    14
+  ],
+  "source_alpha": 8.0,
+  "refits": 19,
+  "level": 0.95,
+  "eps": 0.1,
+  "e18_coverage": {
+    "campaigns": [
+      60,
+      120,
+      250,
+      500,
+      1000
+    ],
+    "rho": [
+      0.5,
+      0.75
+    ],
+    "replicates": 240,
+    "other_worlds": [
+      "copula",
+      "mixture"
+    ],
+    "other_campaigns": [
+      120,
+      500
+    ],
+    "batch": 10
+  },
+  "e19_training_size": {
+    "campaigns": [
+      60,
+      120,
+      250,
+      500,
+      1000
+    ],
+    "rho": 0.75,
+    "alpha": 1.0,
+    "test_campaigns": 15,
+    "replicates": 20
+  },
+  "e20_worlds": {
+    "campaigns": 500,
+    "rho": 0.75,
+    "test_campaigns": 15,
+    "replicates": 20,
+    "bounded_delta": 0.1,
+    "delta_worlds": [
+      "matched, alpha 1",
+      "bounded likelihood error",
+      "channel shift",
+      "stealthier attacks",
+      "prevalence 0.5"
+    ],
+    "own_training": [
+      "copula",
+      "mixture",
+      "prevalence 0.05",
+      "prevalence 0.20"
+    ]
+  },
+  "e21_real": {
+    "environments": [
+      "AIT-ADS",
+      "APT29",
+      "DEDALE",
+      "SOCBED"
+    ],
+    "splits": 10
+  },
+  "e22_optimiser": {
+    "instances": 40,
+    "observations": [
+      5,
+      10,
+      14,
+      20,
+      30,
+      40
+    ],
+    "eps": [
+      0.2,
+      0.1,
+      0.05
+    ],
+    "repeats": 5,
+    "max_nodes": 20000
+  },
+  "taus": [
+    0.01,
+    0.02,
+    0.03,
+    0.04,
+    0.06,
+    0.08,
+    0.1,
+    0.15
+  ],
+  "replicate_choice": "240 coverage replicates give a standard error of 1.4 points at 95%. 20 closure replicates of 300 alerts were chosen from the pilot (seed 777) and the computing time: about 10% closures give roughly 600 closed alerts per cell. This separates 1% from 4% attacks. It does not rank methods that differ by less than about 1 point.",
+  "criteria": {
+    "C1_COVERAGE": "Region: in each of the 10 matched cells the exact 95% interval of the empirical coverage reaches 95%",
+    "C2_CONDITIONAL": "Region: at every training size of e19, at least 95% of all closures come from replicates whose region contains the true parameters",
+    "C3_VIOLATIONS": "Region: in the matched worlds and in the bounded world with its declared allowance, at most 5% of closures have a certified risk below the true posterior",
+    "C4_SAFETY": "Region, with and without risk budget: upper 95% limit of the attack share among closures at most 4% in the three matched worlds",
+    "C5_USEFUL": "Region: at 500 campaigns it closes at least half as many alerts as RCC+ (primary comparison: closure rate, paired by replicate)",
+    "C6_OPTIMISER": "No sampled or enumerated value exceeds a certified upper bound, and at most 5% of alerts stop at the node limit",
+    "unbounded worlds": "Channel shift, stealthier attacks, prevalence, decoys, more diverse attacks, copula and mixture lie outside the assumptions. They are reported without a criterion.",
+    "secondary": "Paired replicate differences between the region and RCC, RCC+, AP-RDC and the all-links rule, with Holm correction"
+  }
+}

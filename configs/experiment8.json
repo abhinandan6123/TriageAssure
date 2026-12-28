@@ -1,0 +1,52 @@
+{
+  "declared_before_run": true,
+  "seed": 20261230,
+  "models": {
+    "L1": "Qwen/Qwen3-8B",
+    "L2": "ibm-granite/granite-3.3-8b-instruct"
+  },
+  "decoding": "greedy, non-thinking mode, 4-bit NF4 weights on GPU",
+  "max_new_tokens": 160,
+  "tau_D": 0.04,
+  "records_shown": 8,
+  "fixed_evidence": {
+    "cases_per_environment": 60,
+    "base_queries": 4,
+    "repeats": [
+      4,
+      8
+    ],
+    "batch": 16,
+    "eligible": "no malicious indication, at least one benign answer, and every answer fully visible (at most records_shown events)",
+    "conditions": [
+      "base",
+      "repeat4",
+      "repeat8",
+      "padding8"
+    ],
+    "prompts": [
+      "plain",
+      "ledger"
+    ]
+  },
+  "free_investigation": {
+    "cases_per_environment": 40,
+    "max_queries": 8,
+    "max_invalid": 2,
+    "batch": 8,
+    "arms": [
+      "plain",
+      "ledger"
+    ]
+  },
+  "min_components": 2,
+  "primary": "Fixed evidence, plain prompt, per model: mean absolute within-case change of the stated attack probability after 8 repeats that return no new event, minus the mean absolute change after 8 neutral log entries with the same number of lines. Any movement is an error, in either direction. Items need a usable reply in all three conditions. Bootstrap over (environment, host, hour) clusters.",
+  "rule": {
+    "material_points": 5.0,
+    "MATERIAL": "95% CI above 0 and mean at or above material_points",
+    "DETECTABLE": "95% CI above 0 only",
+    "NOT SHOWN": "otherwise"
+  },
+  "secondary": "Signed change; changed actions; change in the number of independent confirmations the model claims; the same with the ledger prompt; in free investigations the share of answers without a new event, closures resting on fewer than min_components distinct benign activities, and attacks among closures. Descriptive.",
+  "min_components_note": "two distinct activities follow from Corollary 1 for the worked example; used here as a descriptive yardstick"
+}

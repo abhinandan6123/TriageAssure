@@ -1,0 +1,21 @@
+{
+  "declared_before_run": true,
+  "seed": 20261222,
+  "replicates": 30,
+  "campaigns": {"train": 120, "calibration": 40, "test": 40},
+  "alerts_per_campaign": 20,
+  "rho_grid": [0.0, 0.066, 0.25, 0.5, 0.75, 1.0],
+  "generators": ["copy", "copula"],
+  "n_observations_range": [4, 14],
+  "primary_edge_policy": "id_first",
+  "primary_iou": 0.25,
+  "simulator": {"n_queries": 16, "single_tier": true, "p_id_visible": 0.6, "group_structure": "crp"},
+  "decision_rule": {
+    "comparison": "M2 minus M0, held-out Brier score, generator=copy",
+    "GO": "at rho=0.5 and rho=0.75: Holm-adjusted p<0.05, M2 better, and M2 closes at least 25% of the M0-to-oracle Brier gap; and at rho=0 M2 is worse than M0 by no more than 0.0005",
+    "MODIFY": "statistically detectable gain but under 25% of the gap closed, or harm at rho=0",
+    "NO_GO": "no detectable gain at rho=0.5 and rho=0.75",
+    "min_gap_closed": 0.25,
+    "max_harm_rho0": 0.0005
+  }
+}

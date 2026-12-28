@@ -1,0 +1,5 @@
+{
+  "declared_before_run": true, "seed": 20261227, "replicates": 20,
+  "campaigns": {"train": 120, "calibration": 40, "test": 40}, "alerts_per_campaign": 20,
+  "rho": 0.75, "source_alpha": 8.0, "target_alpha": 0.5, "p_id_visible": [0.0, 0.3, 0.6, 0.9], "host_noise": [0.0, 0.1, 0.3], "tau_D": 0.04, "min_certain_pairs": 50
+}

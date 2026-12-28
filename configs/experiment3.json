@@ -1,0 +1,22 @@
+{
+  "declared_before_run": true,
+  "seed": 20261224,
+  "replicates": 30,
+  "campaigns": {"train": 120, "calibration": 40, "test": 40},
+  "alerts_per_campaign": 20,
+  "rho_grid": [0.25, 0.5, 0.75],
+  "generators": ["copy", "copula"],
+  "alpha": {"diverse": 8.0, "redundant": 0.5},
+  "transfers": [["diverse", "diverse"], ["diverse", "redundant"], ["redundant", "redundant"], ["redundant", "diverse"]],
+  "n_observations_range": [4, 14],
+  "edge_policy": "id_first",
+  "iou": 0.25,
+  "tau_D": 0.04,
+  "decision_rule": {
+    "question": "Does the component likelihood (M4) keep its calibration when investigations become more redundant than those it was fitted and calibrated on?",
+    "primary": "transfer diverse->redundant, generator=copy, rho=0.5 and rho=0.75: M4 minus M0 in (a) Brier score and (b) attack share among dismissed alerts at tau_D",
+    "SUPPORTED": "both endpoints lower for M4 with Holm-adjusted p<0.05 at both rho values, AND the M4 advantage in Brier is larger under transfer than without it (diverse->diverse)",
+    "PARTIAL": "Brier only",
+    "NOT_SUPPORTED": "otherwise"
+  }
+}

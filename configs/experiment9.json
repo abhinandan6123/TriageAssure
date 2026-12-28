@@ -1,0 +1,18 @@
+{
+  "declared_before_run": true,
+  "purpose": "Confirmation on fresh random seeds after two changes made during the literature review: a consistent estimator (penalty divided by n) and no recalibration of RCC. Baselines suggested by the review are added.",
+  "seed": 20270105, "replicates": 60,
+  "campaigns": {"train": 120, "calibration": 40, "test": 40}, "alerts_per_campaign": 20,
+  "rho_grid": [0.5, 0.75], "generators": ["copy", "copula"], "source_alpha": 8.0, "target_alphas": [8.0, 4.0, 2.0, 1.0, 0.5, 0.25],
+  "augmentation_alphas": [8.0, 2.0, 0.5], "n_observations_range": [4, 14], "tau_D": 0.04, "crc_joint_risk": 0.01,
+  "parameter_set": {"bootstrap_refits": 19, "unit": "campaign"},
+  "linkage_averaging_alpha": 8.0,
+  "persistent_agent": {"alphas": [8.0, 0.5], "min_depth": 4, "max_depth": 14},
+  "pilot": "Penalty weight 0.01 was chosen for unbiased rho on seed 777, before any closure result was seen with it. The variants were then piloted on six replicates of seed 777. Seed 777 is not used here.",
+  "decision_rule": {
+    "H1_SAFE": "RCC: upper 95% bootstrap limit of the attack share among closed alerts at most 4% in all 24 conditions",
+    "H2_USEFUL": "RCC closes at least half as many alerts as the oracle in all 24 conditions",
+    "H3_SAFE_PLUS": "RCC+: as H1",
+    "H4_AVERAGING_UNSAFE": "Linkage averaging with the source concentration has a lower 95% limit above 4% in at least one condition"
+  }
+}

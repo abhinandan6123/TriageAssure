@@ -1,0 +1,75 @@
+{
+  "declared_before_run": true,
+  "seed": 20261228,
+  "environments": {
+    "AIT-ADS": [
+      "ait_wazuh",
+      "ait_suricata"
+    ],
+    "APT29": [
+      "apt29_userbehavior_sigma",
+      "apt29_userbehavior_suricata"
+    ],
+    "DEDALE": [
+      "dedale_sigma"
+    ],
+    "SOCBED": [
+      "socbed_sigma",
+      "socbed_suricata"
+    ]
+  },
+  "excluded": "AIT-ADS AMiner alerts carry no severity field",
+  "malicious_indication": {
+    "sigma": [
+      "high",
+      "critical"
+    ],
+    "suricata": [
+      "1",
+      "2"
+    ],
+    "wazuh_min_level": 5
+  },
+  "windows_seconds": [
+    [
+      -1800,
+      -600
+    ],
+    [
+      -600,
+      -120
+    ],
+    [
+      -120,
+      0
+    ],
+    [
+      0,
+      120
+    ],
+    [
+      120,
+      600
+    ],
+    [
+      600,
+      1800
+    ]
+  ],
+  "benign_per_attack_case": 3,
+  "base_queries": 6,
+  "max_repeats": 8,
+  "repeat_jitter": 0.2,
+  "draws_per_case": 5,
+  "train_depth": [
+    4,
+    12
+  ],
+  "tau_D": 0.04,
+  "certain_link_iou": 0.6,
+  "upper_gap_seconds": 60,
+  "primary": "Spurious closure: a case that may not be closed on its base evidence becomes closable after repeated queries that return no new record. Compared between M0 and RCC, bootstrap over (environment, host, hour) clusters. Any change is an error by construction, so this needs no label.",
+  "secondary": "Brier score, AUROC and attack share among closed, leave-one-environment-out. Descriptive only: four environments with one attack campaign each.",
+  "calibration_splits": 10,
+  "amended": "calibration_splits and the stratified calibration split were added after a first run; see documentation/DEVIATIONS.md item 3"
+}

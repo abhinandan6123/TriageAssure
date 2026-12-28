@@ -1,0 +1,26 @@
+{
+  "declared_before_run": true,
+  "seed": 20261223,
+  "replicates": 20,
+  "campaigns": {"train": 120, "calibration": 40, "test": 100},
+  "alerts_per_campaign": 20,
+  "rho_primary": 0.5,
+  "rho_secondary": [0.0, 0.75],
+  "budgets": [5.0, 7.5, 10.0, 13.0],
+  "budget_unit": "standard SIEM query equivalents (one tier-1 query = 1.0)",
+  "tau_D": 0.04,
+  "tau_E": 0.60,
+  "loss": {"false_dismissal": 24.0, "false_escalation": 1.0},
+  "edge_policy": "id_first",
+  "iou": 0.25,
+  "tau_D_sweep_for_matched_comparison": {"min": 0.002, "max": 0.5, "n": 40},
+  "matched_fdr": [0.02, 0.05],
+  "matched_escalation_load": [0.5, 0.6, 0.7],
+  "simulator": {"n_queries": 16, "single_tier": false, "p_id_visible": 0.6, "group_structure": "crp"},
+  "decision_rule": {
+    "comparison": "component-DVI against each non-DVI scheduler that uses the same component risk model; investigation cost at matched FDR=0.05",
+    "GO": "cost at least 10% lower than the best non-DVI scheduler with 95% CI excluding zero at 3 or more of 4 budgets",
+    "dependence_claim": "component-DVI must also beat blind-DVI selection paired with the same component risk model (the 'hybrid')",
+    "min_saving": 0.10
+  }
+}
