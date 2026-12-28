@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="docs/assets/hero.svg" alt="TriageAssure: counting is not corroboration" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=TriageAssure&fontSize=64&fontColor=ffffff&animation=fadeIn" width="100%" alt="TriageAssure"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=760&lines=Counting+Is+Not+Corroboration;Alert+closure+under+redundant+evidence;Fail-closed+certification.+Human+decisions." alt="Counting is not corroboration"/>
 
 [![CI](https://github.com/abhinandan6123/TriageAssure/actions/workflows/ci.yml/badge.svg)](https://github.com/abhinandan6123/TriageAssure/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue)](https://www.python.org/)
@@ -46,62 +48,160 @@ The repository combines (1) a reproducible research codebase and experiment evid
 | SOC workspace (`/workspace`) | Supports incident intake, demo triage, specialist analysis, optional Groq LLM assistance, analyst decisions and audit history | Production SOC operations, calibrated risk probabilities or automatic containment |
 | Research certificate route | Attempts RCC/AP-RDC certification only when a compatible validated model bundle and required inputs are available | A certificate when the fitted model/calibration artifact is absent |
 
+## 🧪 Experiment status
+
+| Experiment | Status |
+|---|---|
+| Exp4 (real AIT-ADS alerts) | 🟡 **LIMITED**: linked evidence is correlated (0.60), but M4 is not significantly better than M0 (p = 0.91). Rerun used the official CSV export, not the raw Zenodo JSON |
+| Exp17 rule-based (simulated) | 🔴 B1 **fail** (upper limit 4.7% vs 4%) · 🟢 B2 pass · rerun matches saved files |
+| Exp11 (saved results, not rerun) | 🟢 A1, A3, A5 pass · 🔴 A2 fail · 🟡 A4: 2 pass, 6 not covered |
+| Exp8, Exp17llm (language models) | ⚪ **Not run** with the real models. No results are claimed |
 
 ## 💡 The idea
 
-<img src="docs/assets/idea.svg" alt="Repeated alerts grouped into evidence components" width="100%">
+```mermaid
+flowchart LR
+    A1[Alert 1] --> G
+    A2[Alert 2] --> G
+    A3[Alert 3] --> G
+    A4[Alert 4] --> G[Group by shared record or origin]
+    A5[Other source] --> H[Separate origin]
+    G --> R([2 evidence components, not 5])
+    H --> R
+    classDef a fill:#0e7490,stroke:#22d3ee,color:#fff
+    classDef b fill:#be185d,stroke:#f9a8d4,color:#fff
+    classDef c fill:#047857,stroke:#6ee7b7,color:#fff
+    class A1,A2,A3,A4,G a
+    class A5,H b
+    class R c
+```
 
-## 🔄 Live workflow
+*Illustration only, not a result.*
 
-<img src="docs/assets/workflow.svg" alt="Intake, analysis, specialists, human decision, audit" width="100%">
-
-## 🏗️ Architecture
+## 🏗️ System design and architecture
 
 ```mermaid
 flowchart TB
-    U[Analyst / Researcher] --> UI[Web UI]
-    UI --> API[FastAPI application]
-    API --> RC[Research Console APIs]
-    API --> WS[Workspace APIs]
-    RC --> EV[Metrics / Figures / Submitted Evidence]
-    WS --> DB[(SQLite by default)]
-    WS --> PG[(PostgreSQL when DATABASE_URL is configured)]
-    WS --> AG[Deterministic specialist workflow]
-    AG --> LLM[Optional Groq chat completion]
-    WS --> RCC[RCC / AP-RDC runtime bridge]
-    RCC --> ART[Validated model + calibration artifact]
-    SRC[Research source + experiments] --> RC
-    SRC --> RCC
+    subgraph CL[Clients - untrusted input]
+        RUI[Research console /]
+        WUI[SOC workspace /workspace]
+    end
+    subgraph APP[FastAPI application - one Render service]
+        RR[Research routes - read only]
+        WR[Workspace routes]
+        SP[Five specialist functions]
+        RB[RCC bridge - fail closed]
+    end
+    subgraph DATA[Data and evidence]
+        RES[(results/)]
+        DB[(PostgreSQL or SQLite)]
+        ART[Model and calibration - not included]
+    end
+    GQ[Groq API - optional and external]
+    RUI --> RR --> RES
+    WUI --> WR
+    WR --> SP
+    WR --> DB
+    WR --> RB -.-> ART
+    WR -.-> GQ
     classDef ui fill:#0e7490,stroke:#22d3ee,color:#fff
     classDef core fill:#6d28d9,stroke:#c4b5fd,color:#fff
     classDef data fill:#047857,stroke:#6ee7b7,color:#fff
     classDef guard fill:#b45309,stroke:#fcd34d,color:#fff
-    class U,UI ui
-    class API,RC,WS,AG,LLM core
-    class EV,DB,PG,SRC data
-    class RCC,ART guard
+    class RUI,WUI ui
+    class RR,WR,SP core
+    class RES,DB data
+    class RB,ART,GQ guard
 ```
 
-### Request lifecycle
+| Design choice | Why it matters |
+|---|---|
+| One FastAPI service serves `/` and `/workspace` | Simple deployment; both share one process |
+| Research and product layers are separate | A research algorithm in the repo does not certify workspace alerts |
+| RCC certification fails closed | No certificate without a compatible model, calibration and typed observations |
+| Groq is optional and external | Alert text crosses a trust boundary; use synthetic data |
+
+## 🤖 Agent workflow
+
+```mermaid
+flowchart LR
+    IN([Incident + baseline]) --> A[1 Alert Analyst]
+    A --> B[2 Evidence Investigator]
+    B --> C[3 RCC Specialist]
+    C --> D[4 Challenger]
+    D --> E[5 Response Planner]
+    E --> F([Advisory findings])
+    L[Optional Groq assistant] -.-> F
+    F --> H{{Human analyst decides}}
+    classDef s fill:#6d28d9,stroke:#c4b5fd,color:#fff
+    classDef h fill:#047857,stroke:#6ee7b7,color:#fff
+    classDef o fill:#be185d,stroke:#f9a8d4,color:#fff
+    class A,B,C,D,E s
+    class IN,F,H h
+    class L o
+```
+
+These are five deterministic functions run in a fixed order, not autonomous agents.
+
+| Specialist | Does | Does not |
+|---|---|---|
+| Alert Analyst | Summarises metadata and baseline | Verify the alert origin |
+| Evidence Investigator | Checks indicator format and duplicates | Query threat intelligence |
+| RCC/AP-RDC Specialist | Reports engine and artifact status | Issue a certificate |
+| Challenger | Flags missing evidence and assumptions | Decide the case |
+| Response Planner | Suggests next steps | Execute anything |
+
+## 🔁 End-to-end application
 
 ```mermaid
 sequenceDiagram
     autonumber
     actor A as Analyst
-    participant W as Workspace API
+    participant API as Workspace API
+    participant DB as Database
     participant S as Specialists
-    participant R as RCC bridge
-    A->>W: Create incident
-    A->>W: Run analysis
-    W->>S: Deterministic workflow
-    S-->>A: Advisory recommendation
-    A->>W: Request certificate
-    W->>R: Check model artifact
-    R-->>A: Certificate, or unavailable (fail closed)
-    A->>W: Record human decision
+    participant G as Groq (optional)
+    A->>API: POST /incidents
+    API->>DB: Save incident and audit event
+    A->>API: POST /incidents/{id}/analyze
+    API->>DB: Store baseline analysis
+    A->>API: POST /incidents/{id}/agents/run
+    API->>S: Run five functions
+    opt use_llm = true
+        API->>G: Chat completion
+    end
+    API->>DB: Store agent run
+    API-->>A: Advisory findings
+    A->>API: POST /incidents/{id}/decision
+    API->>DB: Decision, rationale, audit
 ```
 
-The runtime is intentionally guarded. Without a compatible fitted RCC/AP-RDC model and calibration artifact, the research-engine status reports the engine as unavailable and certification requests fail closed. The included synthetic fixtures are for tests and must not be represented as trained production models.
+### Baseline score
+
+`score = min(0.97, 0.28 + 0.13 × high-risk terms + 0.07 × medium terms)`, then adjusted by severity (critical floor 0.88, high floor 0.72, low cap 0.38). It is a transparent heuristic, **not a probability**.
+
+## 🔬 RCC / AP-RDC research pipeline
+
+```mermaid
+flowchart LR
+    O[Typed observations] --> P[Provenance links] --> B[Admissible blocks] --> M[Maximise over partitions] --> U[Upper bound on attack log-odds]
+    U --> T{Below threshold and required observations present?}
+    T -- yes --> L[Risk ledger] --> C[Close]
+    T -- no --> E[Keep for review]
+    classDef a fill:#6d28d9,stroke:#c4b5fd,color:#fff
+    classDef g fill:#047857,stroke:#6ee7b7,color:#fff
+    classDef y fill:#b45309,stroke:#fcd34d,color:#fff
+    class O,P,B,M,U a
+    class C g
+    class T,L,E y
+```
+
+## 🛣️ Production roadmap (planned, not built)
+
+```mermaid
+flowchart LR
+    P0[P0 Identity, RBAC, durable DB] --> P1[P1 Validated RCC model] --> P2[P2 Read-only SIEM and EDR] --> P3[P3 LLM safety and observability] --> P4[P4 Approval-gated response]
+```
 
 ## ✨ Key capabilities
 
@@ -237,8 +337,8 @@ The CI workflow currently runs the three core research test groups. Do not infer
 ### Optional Groq LLM
 
 The current implementation reads:
-- `GROQ_API_KEY` — secret API key (server-side only)
-- `GROQ_MODEL` — optional model identifier; default is `openai/gpt-oss-20b`
+- `GROQ_API_KEY`: secret API key (server-side only)
+- `GROQ_MODEL`: optional model identifier; default is `openai/gpt-oss-20b`
 
 The API client targets `https://api.groq.com/openai/v1`. Configure the key in Render Environment or another secret manager. **Never put the key in frontend JavaScript, commit it to Git, or paste it into an issue.** A configured key only indicates configuration presence; it is not proof that the provider is reachable or that a particular request succeeds. Test with synthetic, non-sensitive data and review provider data-handling terms first.
 
@@ -265,7 +365,7 @@ Deployment steps:
 6. Create a synthetic test incident and verify the workflow; do not use confidential production alerts.
 7. Verify database persistence across a restart if persistence is required.
 
-See [`DEPLOYMENT.md`](DEPLOYMENT.md) and [`documentation/OPERATIONS_RUNBOOK.md`](documentation/OPERATIONS_RUNBOOK.md).
+See [`DEPLOYMENT.md`](DEPLOYMENT.md).
 
 ## 🗺️ Repository map
 
@@ -277,16 +377,16 @@ See [`DEPLOYMENT.md`](DEPLOYMENT.md) and [`documentation/OPERATIONS_RUNBOOK.md`]
 ├── experiments/                # Experiment runners and analysis utilities
 ├── manuscript/                 # Manuscript-related README / submission notes
 ├── product/
-│   ├── api/main.py              # FastAPI app + research console endpoints
-│   ├── web/                     # Research console and SOC workspace frontend
-│   └── workspace/               # Workspace API and RCC runtime bridge
+│   ├── api/main.py             # FastAPI app + research console endpoints
+│   ├── web/                    # Research console and SOC workspace frontend
+│   └── workspace/              # Workspace API and RCC runtime bridge
 ├── results/
-│   ├── metrics/                 # Curated result/decision artifacts
-│   ├── submitted_archives/      # Original submitted experiment archives
-│   ├── submitted_outputs/       # Extracted archive contents
-│   └── figures/                 # Research diagrams and figures
-├── src/triage_assure/            # Research implementation
-├── tests/                       # Research and product tests
+│   ├── metrics/                # Curated result/decision artifacts
+│   ├── submitted_archives/     # Original submitted experiment archives
+│   ├── submitted_outputs/      # Extracted archive contents
+│   └── figures/                # Research diagrams and figures
+├── src/triage_assure/          # Research implementation
+├── tests/                      # Research and product tests
 ├── DEPLOYMENT.md
 ├── MODEL_DEPLOYMENT.md
 ├── PRODUCTION_READINESS_AND_DEPLOYMENT.md
@@ -307,7 +407,9 @@ The evidence index is [`results/EVIDENCE_INDEX.md`](results/EVIDENCE_INDEX.md). 
 
 ## 🔐 Security, safety and deployment boundary
 
-**This repository is not approved for live SOC alert ingestion or automated incident response.**
+> [!WARNING]
+> **This repository is not approved for live SOC alert ingestion or automated incident response.**
+
 - No live SIEM/EDR ingestion connector is included.
 - No live threat-intelligence verification is claimed.
 - The demo risk score is a transparent text/severity heuristic, not a calibrated probability.
@@ -316,8 +418,6 @@ The evidence index is [`results/EVIDENCE_INDEX.md`](results/EVIDENCE_INDEX.md). 
 - Response actions are not executed. Analyst recommendations remain proposals requiring human approval.
 - Do not submit confidential, regulated or customer security data to a publicly accessible demo.
 - Review CORS, access control, secrets, database durability, retention, logging and provider data handling before any broader deployment.
-
-See [`SECURITY_AND_LIMITATIONS.md`](SECURITY_AND_LIMITATIONS.md).
 
 ## 📚 Documentation index
 
@@ -328,10 +428,9 @@ See [`SECURITY_AND_LIMITATIONS.md`](SECURITY_AND_LIMITATIONS.md).
 | [`PRODUCTION_READINESS_AND_DEPLOYMENT.md`](PRODUCTION_READINESS_AND_DEPLOYMENT.md) | Production gates and hardening plan |
 | [`PRODUCTION_RELEASE_STATUS.md`](PRODUCTION_RELEASE_STATUS.md) | Implemented vs. not implemented release status |
 | [`PRODUCT_RELEASE_NOTES.md`](PRODUCT_RELEASE_NOTES.md) | Product workspace release notes |
-| [`documentation/ARCHITECTURE.md`](documentation/ARCHITECTURE.md) | System components and data flow |
-| [`documentation/API_REFERENCE.md`](documentation/API_REFERENCE.md) | API route reference |
-| [`documentation/RESEARCH_AND_EVIDENCE_GUIDE.md`](documentation/RESEARCH_AND_EVIDENCE_GUIDE.md) | Research workflow and evidence map |
-| [`documentation/OPERATIONS_RUNBOOK.md`](documentation/OPERATIONS_RUNBOOK.md) | Deployment verification and routine operations |
-| [`documentation/SECURITY_AND_LIMITATIONS.md`](documentation/SECURITY_AND_LIMITATIONS.md) | Security boundaries and risk controls |
-| [`documentation/RELEASE_CHECKLIST.md`](documentation/RELEASE_CHECKLIST.md) | Release and handover checklist |
-| [`documentation/CONTRIBUTING.md`](documentation/CONTRIBUTING.md) | Contribution and reproducibility expectations |
+
+## 📝 Citation, authorship and licensing
+
+Use the authorship, acknowledgement and citation details approved by the responsible research author and project guide. Do not infer authorship from repository packaging. The repository does not assert a blanket open-source license or permission to redistribute every upstream dataset/model. Review source-data licenses, third-party model terms and institutional requirements before public redistribution. See `documentation/SUBMISSION_DOSSIER.md` and `manuscript/README.md`.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%" alt=""/>
