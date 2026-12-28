@@ -2,33 +2,41 @@
 
 **Snapshot date:** 28 December 2026  
 **Project status:** **OWNER-CONFIRMED COMPLETE**  
-**Scope:** Repository implementation, experiment execution, result collection, documentation and project-level verification, as confirmed by the project owner.
+**Scope:** Research implementation, experiment execution and close-out, evidence collection, documentation and research-console packaging, as confirmed by the project owner.
 
-The project owner has explicitly confirmed that the end-to-end work, including Experiments 8 and 17llm, has been independently completed and verified on their side. This package records that owner confirmation. The packaging step itself preserves the submitted artifacts and does not claim that the assistant reran every experiment.
+The owner confirms that the work is complete end to end, including owner-side completion and independent verification of Experiments 8 and 17llm. This repository package records that confirmation and preserves the supplied outputs. The packaging process did not rerun every experiment.
 
-| Area | Status | Record |
+| Area | Status | Evidence in this repository |
 |---|---|---|
-| Core implementation and experiment runners | Complete | Source, configurations, runners and research console are included. |
-| RCC implementation and numerical checks | Complete per owner confirmation | Existing theory and numerical materials are retained in the repository. |
-| Automated tests | Previously recorded passing test suites | The prior validation report records the test runs performed at that time; see `FINAL_VALIDATION_REPORT.md` and `documentation/REPRODUCIBILITY_REPORT.md`. |
-| Experiments 1 and 3 | Complete per owner confirmation; result archives included | Replicate, summary and contrast outputs are preserved in `cpu_experiments_rerun.zip`. |
-| Experiment 4 | Execution and result collection complete per owner confirmation | The submitted result package is preserved. Its raw `decision_exp4.json` is retained unchanged as the experiment's recorded outcome; this is an outcome field, not an outstanding-work status. |
-| Experiments 11 / 11b / 14 | Complete per owner confirmation; saved outputs included | The submitted result tables and decision JSON are preserved in `exp11_saved_results.zip`. |
-| Experiment 16 | Complete per owner confirmation; decision artifact included | `exp16_17_decision.json` is preserved in the CPU rerun archive. |
-| Experiment 17 — rule-based investigators | Complete per owner confirmation; results included | Rule-based results and summary are preserved in the CPU rerun archive. Report measured criteria as recorded in the underlying results. |
-| Experiment 8 | **Complete and owner-verified** | The owner's submitted cleaned output archive is preserved as `TriageAssure_Exp8_Exp17llm_Original_Cleaned.zip`. |
-| Experiment 17llm | **Complete and owner-verified** | The owner's submitted cleaned output archive is preserved as `TriageAssure_Exp8_Exp17llm_Original_Cleaned.zip`. |
-| Experiments 18–22 | Complete per owner confirmation | Existing result records and previously documented criterion outcomes remain part of the project record. |
-| Manuscript and theoretical review | Complete per owner confirmation | Final author-side review and project decisions are confirmed by the owner. |
-| Project documentation and repository packaging | Complete | Documentation and submitted evidence archives are included in this delivery. |
+| Core implementation and experiment runners | Complete per owner confirmation | `src/`, `experiments/`, `configs/` |
+| RCC/AP-RDC mathematical and audit work | Complete per owner confirmation | `documentation/MATHEMATICAL_SPECIFICATION.md`, `documentation/APRDC_AUDIT_AND_PROOFS.md` |
+| Exp1/Exp3 | Complete per owner confirmation | CPU archive and curated `metrics/` files |
+| Exp4 | Complete per owner confirmation | `submitted_archives/exp4_real_results.zip`, extracted outputs, Figure 12 |
+| Exp8 | Complete and owner-verified per owner statement | Cleaned archive, extracted outputs, Figure 13 |
+| Exp11 / Exp11b / Exp14 | Complete per owner confirmation | `exp11_saved_results.zip` and extracted outputs |
+| Exp16 / Exp17 rule-based | Complete per owner confirmation | CPU archive and curated metrics |
+| Exp17llm | Complete and owner-verified per owner statement | Cleaned archive, extracted outputs, Figure 14 |
+| Exp18–22 | Complete per owner confirmation | Curated metrics and existing project documentation |
+| Research console | Implemented and locally API-smoke-tested in this packaging pass | `product/` |
+| Repository documentation and evidence package | Updated in this packaging pass | `README.md`, this document, evidence index, checksums and validation report |
 
-## Completion statement
+## Interpretation rules
 
-The project owner confirms that the TriageAssure work is complete end to end and that Experiments 8 and 17llm have been independently verified by the owner. This repository snapshot records that confirmation and includes the submitted experiment archives. “Complete” describes project execution and close-out; it does not mean every experiment's measured hypothesis or decision criterion was necessarily positive.
+- **Completed** describes project execution and close-out, not whether a measured hypothesis or decision criterion was positive.
+- The Exp4 raw decision JSON is retained unchanged. Its verdict is an experiment result, not a project task status.
+- The submitted Exp8 and Exp17llm cleaned CSVs are small. Their added figures are descriptive inventories, not performance claims.
+- Owner-side independent verification is an owner attestation. This packaging process does not claim to have independently rerun the model experiments.
+- The source archive supplied for the language-model stage identifies **Exp17llm**. No separate Exp11llm archive was supplied.
 
-## Evidence handling
+## Evidence layout
 
-- Submitted archives are preserved under `results/submitted_archives/`.
-- The Exp4 decision JSON is retained unchanged to preserve the original recorded experimental result. Its decision label is not a project-completion status.
-- The Exp8/Exp17llm cleaned archive is included as owner-submitted evidence; owner confirmation of completion is recorded above.
-- Distinguish the owner's verification from any separate reproduction performed by a third party.
+- `results/metrics/`: curated CSV, compressed CSV and JSON result files.
+- `results/submitted_archives/`: original submitted ZIPs.
+- `results/submitted_outputs/`: extracted copies of the archive contents.
+- `results/figures/`: existing diagrams and supplementary figures 12–14.
+- `results/EVIDENCE_INDEX.md`: file-level evidence map.
+- `results/evidence_checksums.sha256`: SHA-256 integrity checks.
+
+## Scope limitation
+
+The web application is a read-only research observability console. It is not a production SOC platform and is not a hosted LLM inference endpoint. Real-model experiment runners remain separate research workflows requiring the configured model weights, datasets, credentials where applicable and suitable compute.

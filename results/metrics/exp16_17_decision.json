@@ -1,0 +1,20 @@
+{
+ "E16": {
+  "conditions": 6,
+  "adjusted_safe": 6,
+  "adjusted_closes_more": 6,
+  "adopted": true,
+  "mean_ratio": 1.1232712118029935,
+  "adjusted_worst_upper": 0.035103170415150674,
+  "original_worst_upper": 0.02992646582412517
+ },
+ "B1_RULES": {
+  "pass": false,
+  "worst_upper": 0.047058823529411764,
+  "arms": 6
+ },
+ "B2_NEEDED": {
+  "pass": true,
+  "largest_lower": 0.06612199102118457
+ }
+}

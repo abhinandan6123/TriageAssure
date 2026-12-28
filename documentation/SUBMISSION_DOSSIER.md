@@ -191,3 +191,14 @@ If only the first is possible, a journal that accepts simulation-based method pa
 | RACE-SOC | OpenAlex lists the year 2027, the identifier says 2026. Check the final year before submission |
 
 **Your three images.** The Cisco workflow, the figure from Nature Communications and the attack-graph screenshot belong to their publishers. They were not copied or redrawn. The new diagrams show the content of this paper and only take up general ideas: a staged workflow, an uncertainty ball and a graph of host activity.
+
+
+---
+
+## 4. Current evidence-package addendum — 28 December 2026
+
+The historical tables above describe the research state at the time of that dossier revision. The project owner subsequently confirmed completion of the Exp8 and Exp17llm workflows and owner-side independent verification. The submitted cleaned archive is now included in `results/submitted_archives/Exp8_Exp17llm_cleaned.zip`, with extracted outputs under `results/submitted_outputs/Exp8_Exp17llm/`.
+
+This later execution/close-out statement must not be conflated with a new statistical result: the supplied cleaned Exp8 tables contain 12 rows across the CSV files, and the Exp17llm compressed CSV contains 4 rows. Figures 13 and 14 summarize those submitted records descriptively. The package does not claim a fresh full-scale model evaluation or an independent rerun by the packager.
+
+The row “closure safety with language-model investigators” concerns the scope of the formal safety claim and remains distinct from whether the LLM experiment workflows were completed. The owner attestation and raw submitted files are recorded in `documentation/COMPLETION_STATUS.md` and `results/EVIDENCE_INDEX.md`.

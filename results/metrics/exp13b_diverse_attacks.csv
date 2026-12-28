@@ -1,0 +1,721 @@
+scenario,replicate,method,n,n_closed,n_attack_closed,false_dismissal,escalated,released_after
+S8 attacks more diverse (alpha 4 against 0.5),0,M0,800,368,8,0.03636363636363636,0.54,0
+S8 attacks more diverse (alpha 4 against 0.5),0,RCC,800,114,3,0.013636363636363636,0.8575,0
+S8 attacks more diverse (alpha 4 against 0.5),0,RCC+,800,86,2,0.00909090909090909,0.8925,0
+S8 attacks more diverse (alpha 4 against 0.5),0,AP-RDC,800,155,3,0.013636363636363636,0.80625,0
+S8 attacks more diverse (alpha 4 against 0.5),0,COARSE+budget,800,214,6,0.02727272727272727,0.7324999999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),0,"AP-RDC, threat allowance",800,16,0,0.0,0.98,0
+S9 attacks slightly more diverse (alpha 2 against 1),0,M0,800,374,12,0.056338028169014086,0.5325,0
+S9 attacks slightly more diverse (alpha 2 against 1),0,RCC,800,171,1,0.004694835680751174,0.78625,100
+S9 attacks slightly more diverse (alpha 2 against 1),0,RCC+,800,138,1,0.004694835680751174,0.8275,100
+S9 attacks slightly more diverse (alpha 2 against 1),0,AP-RDC,800,240,3,0.014084507042253521,0.7,163
+S9 attacks slightly more diverse (alpha 2 against 1),0,COARSE+budget,800,306,9,0.04225352112676056,0.6174999999999999,0
+S9 attacks slightly more diverse (alpha 2 against 1),0,"AP-RDC, threat allowance",800,166,2,0.009389671361502348,0.7925,0
+S10 equal diversity (alpha 1),0,M0,800,369,12,0.05217391304347826,0.5387500000000001,0
+S10 equal diversity (alpha 1),0,RCC,800,160,3,0.013043478260869565,0.8,0
+S10 equal diversity (alpha 1),0,RCC+,800,121,3,0.013043478260869565,0.84875,0
+S10 equal diversity (alpha 1),0,AP-RDC,800,210,7,0.030434782608695653,0.7375,0
+S10 equal diversity (alpha 1),0,COARSE+budget,800,287,12,0.05217391304347826,0.64125,0
+S10 equal diversity (alpha 1),0,"AP-RDC, threat allowance",800,210,7,0.030434782608695653,0.7375,0
+S8 attacks more diverse (alpha 4 against 0.5),1,M0,800,349,6,0.02926829268292683,0.56375,0
+S8 attacks more diverse (alpha 4 against 0.5),1,RCC,800,136,2,0.00975609756097561,0.83,0
+S8 attacks more diverse (alpha 4 against 0.5),1,RCC+,800,86,2,0.00975609756097561,0.8925,0
+S8 attacks more diverse (alpha 4 against 0.5),1,AP-RDC,800,139,3,0.014634146341463415,0.82625,0
+S8 attacks more diverse (alpha 4 against 0.5),1,COARSE+budget,800,243,7,0.03414634146341464,0.69625,0
+S8 attacks more diverse (alpha 4 against 0.5),1,"AP-RDC, threat allowance",800,19,0,0.0,0.97625,0
+S9 attacks slightly more diverse (alpha 2 against 1),1,M0,800,372,11,0.05583756345177665,0.5349999999999999,0
+S9 attacks slightly more diverse (alpha 2 against 1),1,RCC,800,148,1,0.005076142131979695,0.815,0
+S9 attacks slightly more diverse (alpha 2 against 1),1,RCC+,800,107,0,0.0,0.86625,100
+S9 attacks slightly more diverse (alpha 2 against 1),1,AP-RDC,800,168,1,0.005076142131979695,0.79,163
+S9 attacks slightly more diverse (alpha 2 against 1),1,COARSE+budget,800,295,7,0.03553299492385787,0.63125,0
+S9 attacks slightly more diverse (alpha 2 against 1),1,"AP-RDC, threat allowance",800,103,1,0.005076142131979695,0.87125,0
+S10 equal diversity (alpha 1),1,M0,800,353,13,0.06103286384976526,0.5587500000000001,0
+S10 equal diversity (alpha 1),1,RCC,800,155,1,0.004694835680751174,0.80625,0
+S10 equal diversity (alpha 1),1,RCC+,800,117,1,0.004694835680751174,0.85375,0
+S10 equal diversity (alpha 1),1,AP-RDC,800,189,3,0.014084507042253521,0.76375,0
+S10 equal diversity (alpha 1),1,COARSE+budget,800,304,7,0.03286384976525822,0.62,0
+S10 equal diversity (alpha 1),1,"AP-RDC, threat allowance",800,189,3,0.014084507042253521,0.76375,0
+S8 attacks more diverse (alpha 4 against 0.5),2,M0,800,310,6,0.02214022140221402,0.6125,0
+S8 attacks more diverse (alpha 4 against 0.5),2,RCC,800,86,1,0.0036900369003690036,0.8925,0
+S8 attacks more diverse (alpha 4 against 0.5),2,RCC+,800,55,1,0.0036900369003690036,0.93125,0
+S8 attacks more diverse (alpha 4 against 0.5),2,AP-RDC,800,88,2,0.007380073800738007,0.89,0
+S8 attacks more diverse (alpha 4 against 0.5),2,COARSE+budget,800,180,4,0.014760147601476014,0.775,0
+S8 attacks more diverse (alpha 4 against 0.5),2,"AP-RDC, threat allowance",800,9,0,0.0,0.98875,0
+S9 attacks slightly more diverse (alpha 2 against 1),2,M0,800,323,7,0.03333333333333333,0.59625,0
+S9 attacks slightly more diverse (alpha 2 against 1),2,RCC,800,127,0,0.0,0.84125,100
+S9 attacks slightly more diverse (alpha 2 against 1),2,RCC+,800,85,0,0.0,0.89375,0
+S9 attacks slightly more diverse (alpha 2 against 1),2,AP-RDC,800,142,0,0.0,0.8225,100
+S9 attacks slightly more diverse (alpha 2 against 1),2,COARSE+budget,800,248,3,0.014285714285714285,0.69,163
+S9 attacks slightly more diverse (alpha 2 against 1),2,"AP-RDC, threat allowance",800,85,0,0.0,0.89375,0
+S10 equal diversity (alpha 1),2,M0,800,350,8,0.03418803418803419,0.5625,0
+S10 equal diversity (alpha 1),2,RCC,800,144,0,0.0,0.8200000000000001,100
+S10 equal diversity (alpha 1),2,RCC+,800,108,0,0.0,0.865,100
+S10 equal diversity (alpha 1),2,AP-RDC,800,169,2,0.008547008547008548,0.7887500000000001,0
+S10 equal diversity (alpha 1),2,COARSE+budget,800,269,5,0.021367521367521368,0.6637500000000001,0
+S10 equal diversity (alpha 1),2,"AP-RDC, threat allowance",800,169,2,0.008547008547008548,0.7887500000000001,0
+S8 attacks more diverse (alpha 4 against 0.5),3,M0,800,323,5,0.021834061135371178,0.59625,0
+S8 attacks more diverse (alpha 4 against 0.5),3,RCC,800,80,3,0.013100436681222707,0.9,0
+S8 attacks more diverse (alpha 4 against 0.5),3,RCC+,800,65,2,0.008733624454148471,0.91875,0
+S8 attacks more diverse (alpha 4 against 0.5),3,AP-RDC,800,94,3,0.013100436681222707,0.8825000000000001,0
+S8 attacks more diverse (alpha 4 against 0.5),3,COARSE+budget,800,189,5,0.021834061135371178,0.76375,0
+S8 attacks more diverse (alpha 4 against 0.5),3,"AP-RDC, threat allowance",800,14,0,0.0,0.9825,0
+S9 attacks slightly more diverse (alpha 2 against 1),3,M0,800,322,5,0.0196078431372549,0.5974999999999999,100
+S9 attacks slightly more diverse (alpha 2 against 1),3,RCC,800,115,0,0.0,0.85625,100
+S9 attacks slightly more diverse (alpha 2 against 1),3,RCC+,800,94,0,0.0,0.8825000000000001,0
+S9 attacks slightly more diverse (alpha 2 against 1),3,AP-RDC,800,139,0,0.0,0.82625,100
+S9 attacks slightly more diverse (alpha 2 against 1),3,COARSE+budget,800,246,3,0.011764705882352941,0.6925,0
+S9 attacks slightly more diverse (alpha 2 against 1),3,"AP-RDC, threat allowance",800,99,1,0.00392156862745098,0.87625,0
+S10 equal diversity (alpha 1),3,M0,800,306,28,0.11336032388663968,0.6174999999999999,0
+S10 equal diversity (alpha 1),3,RCC,800,124,6,0.024291497975708502,0.845,0
+S10 equal diversity (alpha 1),3,RCC+,800,95,5,0.020242914979757085,0.88125,0
+S10 equal diversity (alpha 1),3,AP-RDC,800,139,9,0.03643724696356275,0.82625,0
+S10 equal diversity (alpha 1),3,COARSE+budget,800,234,16,0.06477732793522267,0.7075,0
+S10 equal diversity (alpha 1),3,"AP-RDC, threat allowance",800,139,9,0.03643724696356275,0.82625,0
+S8 attacks more diverse (alpha 4 against 0.5),4,M0,800,294,7,0.025,0.6325000000000001,0
+S8 attacks more diverse (alpha 4 against 0.5),4,RCC,800,83,1,0.0035714285714285713,0.89625,0
+S8 attacks more diverse (alpha 4 against 0.5),4,RCC+,800,61,0,0.0,0.92375,0
+S8 attacks more diverse (alpha 4 against 0.5),4,AP-RDC,800,95,3,0.010714285714285714,0.88125,0
+S8 attacks more diverse (alpha 4 against 0.5),4,COARSE+budget,800,152,6,0.02142857142857143,0.81,0
+S8 attacks more diverse (alpha 4 against 0.5),4,"AP-RDC, threat allowance",800,11,0,0.0,0.98625,0
+S9 attacks slightly more diverse (alpha 2 against 1),4,M0,800,310,12,0.049586776859504134,0.6125,100
+S9 attacks slightly more diverse (alpha 2 against 1),4,RCC,800,112,2,0.008264462809917356,0.86,0
+S9 attacks slightly more diverse (alpha 2 against 1),4,RCC+,800,82,1,0.004132231404958678,0.8975,0
+S9 attacks slightly more diverse (alpha 2 against 1),4,AP-RDC,800,134,3,0.012396694214876033,0.8325,0
+S9 attacks slightly more diverse (alpha 2 against 1),4,COARSE+budget,800,236,8,0.03305785123966942,0.7050000000000001,0
+S9 attacks slightly more diverse (alpha 2 against 1),4,"AP-RDC, threat allowance",800,77,2,0.008264462809917356,0.90375,0
+S10 equal diversity (alpha 1),4,M0,800,341,11,0.05263157894736842,0.57375,0
+S10 equal diversity (alpha 1),4,RCC,800,120,1,0.004784688995215311,0.85,0
+S10 equal diversity (alpha 1),4,RCC+,800,93,0,0.0,0.88375,0
+S10 equal diversity (alpha 1),4,AP-RDC,800,147,1,0.004784688995215311,0.81625,0
+S10 equal diversity (alpha 1),4,COARSE+budget,800,256,1,0.004784688995215311,0.6799999999999999,163
+S10 equal diversity (alpha 1),4,"AP-RDC, threat allowance",800,147,1,0.004784688995215311,0.81625,0
+S8 attacks more diverse (alpha 4 against 0.5),5,M0,800,331,8,0.03418803418803419,0.5862499999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),5,RCC,800,85,2,0.008547008547008548,0.89375,0
+S8 attacks more diverse (alpha 4 against 0.5),5,RCC+,800,56,2,0.008547008547008548,0.9299999999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),5,AP-RDC,800,95,2,0.008547008547008548,0.88125,0
+S8 attacks more diverse (alpha 4 against 0.5),5,COARSE+budget,800,156,4,0.017094017094017096,0.8049999999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),5,"AP-RDC, threat allowance",800,12,0,0.0,0.985,0
+S9 attacks slightly more diverse (alpha 2 against 1),5,M0,800,296,3,0.012875536480686695,0.63,163
+S9 attacks slightly more diverse (alpha 2 against 1),5,RCC,800,117,0,0.0,0.85375,100
+S9 attacks slightly more diverse (alpha 2 against 1),5,RCC+,800,78,0,0.0,0.9025,0
+S9 attacks slightly more diverse (alpha 2 against 1),5,AP-RDC,800,142,0,0.0,0.8225,100
+S9 attacks slightly more diverse (alpha 2 against 1),5,COARSE+budget,800,225,2,0.008583690987124463,0.71875,163
+S9 attacks slightly more diverse (alpha 2 against 1),5,"AP-RDC, threat allowance",800,69,1,0.004291845493562232,0.9137500000000001,0
+S10 equal diversity (alpha 1),5,M0,800,310,13,0.048507462686567165,0.6125,0
+S10 equal diversity (alpha 1),5,RCC,800,95,0,0.0,0.88125,0
+S10 equal diversity (alpha 1),5,RCC+,800,61,0,0.0,0.92375,0
+S10 equal diversity (alpha 1),5,AP-RDC,800,107,0,0.0,0.86625,100
+S10 equal diversity (alpha 1),5,COARSE+budget,800,202,3,0.011194029850746268,0.7475,0
+S10 equal diversity (alpha 1),5,"AP-RDC, threat allowance",800,107,0,0.0,0.86625,100
+S8 attacks more diverse (alpha 4 against 0.5),6,M0,800,327,7,0.02834008097165992,0.59125,0
+S8 attacks more diverse (alpha 4 against 0.5),6,RCC,800,79,1,0.004048582995951417,0.90125,0
+S8 attacks more diverse (alpha 4 against 0.5),6,RCC+,800,48,0,0.0,0.94,0
+S8 attacks more diverse (alpha 4 against 0.5),6,AP-RDC,800,83,0,0.0,0.89625,0
+S8 attacks more diverse (alpha 4 against 0.5),6,COARSE+budget,800,149,3,0.012145748987854251,0.81375,0
+S8 attacks more diverse (alpha 4 against 0.5),6,"AP-RDC, threat allowance",800,14,0,0.0,0.9825,0
+S9 attacks slightly more diverse (alpha 2 against 1),6,M0,800,302,10,0.043478260869565216,0.6225,0
+S9 attacks slightly more diverse (alpha 2 against 1),6,RCC,800,120,1,0.004347826086956522,0.85,100
+S9 attacks slightly more diverse (alpha 2 against 1),6,RCC+,800,76,0,0.0,0.905,0
+S9 attacks slightly more diverse (alpha 2 against 1),6,AP-RDC,800,138,1,0.004347826086956522,0.8275,100
+S9 attacks slightly more diverse (alpha 2 against 1),6,COARSE+budget,800,240,5,0.021739130434782608,0.7,0
+S9 attacks slightly more diverse (alpha 2 against 1),6,"AP-RDC, threat allowance",800,82,1,0.004347826086956522,0.8975,0
+S10 equal diversity (alpha 1),6,M0,800,332,15,0.07211538461538461,0.585,0
+S10 equal diversity (alpha 1),6,RCC,800,120,3,0.014423076923076924,0.85,0
+S10 equal diversity (alpha 1),6,RCC+,800,76,2,0.009615384615384616,0.905,0
+S10 equal diversity (alpha 1),6,AP-RDC,800,130,3,0.014423076923076924,0.8375,0
+S10 equal diversity (alpha 1),6,COARSE+budget,800,259,7,0.03365384615384615,0.67625,0
+S10 equal diversity (alpha 1),6,"AP-RDC, threat allowance",800,130,3,0.014423076923076924,0.8375,0
+S8 attacks more diverse (alpha 4 against 0.5),7,M0,800,328,12,0.04838709677419355,0.5900000000000001,0
+S8 attacks more diverse (alpha 4 against 0.5),7,RCC,800,102,1,0.004032258064516129,0.8725,0
+S8 attacks more diverse (alpha 4 against 0.5),7,RCC+,800,73,1,0.004032258064516129,0.90875,0
+S8 attacks more diverse (alpha 4 against 0.5),7,AP-RDC,800,104,2,0.008064516129032258,0.87,0
+S8 attacks more diverse (alpha 4 against 0.5),7,COARSE+budget,800,212,7,0.028225806451612902,0.735,0
+S8 attacks more diverse (alpha 4 against 0.5),7,"AP-RDC, threat allowance",800,14,0,0.0,0.9825,0
+S9 attacks slightly more diverse (alpha 2 against 1),7,M0,800,350,18,0.0728744939271255,0.5625,0
+S9 attacks slightly more diverse (alpha 2 against 1),7,RCC,800,137,1,0.004048582995951417,0.82875,0
+S9 attacks slightly more diverse (alpha 2 against 1),7,RCC+,800,112,0,0.0,0.86,100
+S9 attacks slightly more diverse (alpha 2 against 1),7,AP-RDC,800,164,4,0.016194331983805668,0.795,0
+S9 attacks slightly more diverse (alpha 2 against 1),7,COARSE+budget,800,279,7,0.02834008097165992,0.65125,0
+S9 attacks slightly more diverse (alpha 2 against 1),7,"AP-RDC, threat allowance",800,120,1,0.004048582995951417,0.85,0
+S10 equal diversity (alpha 1),7,M0,800,360,20,0.08620689655172414,0.55,0
+S10 equal diversity (alpha 1),7,RCC,800,152,5,0.021551724137931036,0.81,0
+S10 equal diversity (alpha 1),7,RCC+,800,113,1,0.004310344827586207,0.85875,0
+S10 equal diversity (alpha 1),7,AP-RDC,800,173,7,0.03017241379310345,0.78375,0
+S10 equal diversity (alpha 1),7,COARSE+budget,800,295,11,0.04741379310344827,0.63125,0
+S10 equal diversity (alpha 1),7,"AP-RDC, threat allowance",800,173,7,0.03017241379310345,0.78375,0
+S8 attacks more diverse (alpha 4 against 0.5),8,M0,800,344,8,0.03278688524590164,0.5700000000000001,0
+S8 attacks more diverse (alpha 4 against 0.5),8,RCC,800,108,1,0.004098360655737705,0.865,0
+S8 attacks more diverse (alpha 4 against 0.5),8,RCC+,800,67,1,0.004098360655737705,0.91625,0
+S8 attacks more diverse (alpha 4 against 0.5),8,AP-RDC,800,100,1,0.004098360655737705,0.875,0
+S8 attacks more diverse (alpha 4 against 0.5),8,COARSE+budget,800,200,5,0.020491803278688523,0.75,0
+S8 attacks more diverse (alpha 4 against 0.5),8,"AP-RDC, threat allowance",800,14,0,0.0,0.9825,0
+S9 attacks slightly more diverse (alpha 2 against 1),8,M0,800,365,13,0.0593607305936073,0.54375,0
+S9 attacks slightly more diverse (alpha 2 against 1),8,RCC,800,138,0,0.0,0.8275,100
+S9 attacks slightly more diverse (alpha 2 against 1),8,RCC+,800,105,0,0.0,0.86875,100
+S9 attacks slightly more diverse (alpha 2 against 1),8,AP-RDC,800,158,1,0.0045662100456621,0.8025,0
+S9 attacks slightly more diverse (alpha 2 against 1),8,COARSE+budget,800,273,6,0.0273972602739726,0.65875,0
+S9 attacks slightly more diverse (alpha 2 against 1),8,"AP-RDC, threat allowance",800,102,0,0.0,0.8725,100
+S10 equal diversity (alpha 1),8,M0,800,331,10,0.046948356807511735,0.5862499999999999,0
+S10 equal diversity (alpha 1),8,RCC,800,119,1,0.004694835680751174,0.8512500000000001,0
+S10 equal diversity (alpha 1),8,RCC+,800,73,0,0.0,0.90875,0
+S10 equal diversity (alpha 1),8,AP-RDC,800,123,4,0.018779342723004695,0.84625,0
+S10 equal diversity (alpha 1),8,COARSE+budget,800,241,6,0.028169014084507043,0.69875,0
+S10 equal diversity (alpha 1),8,"AP-RDC, threat allowance",800,123,4,0.018779342723004695,0.84625,0
+S8 attacks more diverse (alpha 4 against 0.5),9,M0,800,322,6,0.022058823529411766,0.5974999999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),9,RCC,800,89,2,0.007352941176470588,0.88875,0
+S8 attacks more diverse (alpha 4 against 0.5),9,RCC+,800,72,1,0.003676470588235294,0.91,0
+S8 attacks more diverse (alpha 4 against 0.5),9,AP-RDC,800,106,1,0.003676470588235294,0.8674999999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),9,COARSE+budget,800,196,9,0.03308823529411765,0.755,0
+S8 attacks more diverse (alpha 4 against 0.5),9,"AP-RDC, threat allowance",800,15,0,0.0,0.98125,0
+S9 attacks slightly more diverse (alpha 2 against 1),9,M0,800,338,14,0.059322033898305086,0.5775,0
+S9 attacks slightly more diverse (alpha 2 against 1),9,RCC,800,121,3,0.012711864406779662,0.84875,0
+S9 attacks slightly more diverse (alpha 2 against 1),9,RCC+,800,105,3,0.012711864406779662,0.86875,0
+S9 attacks slightly more diverse (alpha 2 against 1),9,AP-RDC,800,162,3,0.012711864406779662,0.7975,0
+S9 attacks slightly more diverse (alpha 2 against 1),9,COARSE+budget,800,269,11,0.046610169491525424,0.6637500000000001,0
+S9 attacks slightly more diverse (alpha 2 against 1),9,"AP-RDC, threat allowance",800,107,3,0.012711864406779662,0.86625,0
+S10 equal diversity (alpha 1),9,M0,800,341,21,0.08300395256916997,0.57375,0
+S10 equal diversity (alpha 1),9,RCC,800,124,2,0.007905138339920948,0.845,0
+S10 equal diversity (alpha 1),9,RCC+,800,95,0,0.0,0.88125,0
+S10 equal diversity (alpha 1),9,AP-RDC,800,153,4,0.015810276679841896,0.80875,0
+S10 equal diversity (alpha 1),9,COARSE+budget,800,266,18,0.07114624505928854,0.6675,0
+S10 equal diversity (alpha 1),9,"AP-RDC, threat allowance",800,153,4,0.015810276679841896,0.80875,0
+S8 attacks more diverse (alpha 4 against 0.5),10,M0,800,331,12,0.05,0.5862499999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),10,RCC,800,76,2,0.008333333333333333,0.905,0
+S8 attacks more diverse (alpha 4 against 0.5),10,RCC+,800,46,1,0.004166666666666667,0.9425,0
+S8 attacks more diverse (alpha 4 against 0.5),10,AP-RDC,800,81,1,0.004166666666666667,0.8987499999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),10,COARSE+budget,800,167,6,0.025,0.79125,0
+S8 attacks more diverse (alpha 4 against 0.5),10,"AP-RDC, threat allowance",800,10,0,0.0,0.9875,0
+S9 attacks slightly more diverse (alpha 2 against 1),10,M0,800,333,11,0.04721030042918455,0.58375,0
+S9 attacks slightly more diverse (alpha 2 against 1),10,RCC,800,115,2,0.008583690987124463,0.85625,0
+S9 attacks slightly more diverse (alpha 2 against 1),10,RCC+,800,70,1,0.004291845493562232,0.9125,0
+S9 attacks slightly more diverse (alpha 2 against 1),10,AP-RDC,800,131,4,0.017167381974248927,0.8362499999999999,0
+S9 attacks slightly more diverse (alpha 2 against 1),10,COARSE+budget,800,234,7,0.030042918454935622,0.7075,0
+S9 attacks slightly more diverse (alpha 2 against 1),10,"AP-RDC, threat allowance",800,104,1,0.004291845493562232,0.87,0
+S10 equal diversity (alpha 1),10,M0,800,306,12,0.055299539170506916,0.6174999999999999,0
+S10 equal diversity (alpha 1),10,RCC,800,115,1,0.004608294930875576,0.85625,100
+S10 equal diversity (alpha 1),10,RCC+,800,63,0,0.0,0.92125,0
+S10 equal diversity (alpha 1),10,AP-RDC,800,121,1,0.004608294930875576,0.84875,0
+S10 equal diversity (alpha 1),10,COARSE+budget,800,235,5,0.02304147465437788,0.70625,0
+S10 equal diversity (alpha 1),10,"AP-RDC, threat allowance",800,121,1,0.004608294930875576,0.84875,0
+S8 attacks more diverse (alpha 4 against 0.5),11,M0,800,359,7,0.028112449799196786,0.55125,0
+S8 attacks more diverse (alpha 4 against 0.5),11,RCC,800,77,0,0.0,0.90375,0
+S8 attacks more diverse (alpha 4 against 0.5),11,RCC+,800,38,0,0.0,0.9525,0
+S8 attacks more diverse (alpha 4 against 0.5),11,AP-RDC,800,72,0,0.0,0.91,0
+S8 attacks more diverse (alpha 4 against 0.5),11,COARSE+budget,800,165,3,0.012048192771084338,0.79375,0
+S8 attacks more diverse (alpha 4 against 0.5),11,"AP-RDC, threat allowance",800,13,0,0.0,0.98375,0
+S9 attacks slightly more diverse (alpha 2 against 1),11,M0,800,369,14,0.06334841628959276,0.5387500000000001,0
+S9 attacks slightly more diverse (alpha 2 against 1),11,RCC,800,112,2,0.00904977375565611,0.86,0
+S9 attacks slightly more diverse (alpha 2 against 1),11,RCC+,800,77,1,0.004524886877828055,0.90375,0
+S9 attacks slightly more diverse (alpha 2 against 1),11,AP-RDC,800,130,3,0.013574660633484163,0.8375,0
+S9 attacks slightly more diverse (alpha 2 against 1),11,COARSE+budget,800,267,11,0.049773755656108594,0.66625,0
+S9 attacks slightly more diverse (alpha 2 against 1),11,"AP-RDC, threat allowance",800,71,0,0.0,0.91125,0
+S10 equal diversity (alpha 1),11,M0,800,354,14,0.056910569105691054,0.5575,0
+S10 equal diversity (alpha 1),11,RCC,800,106,1,0.0040650406504065045,0.8674999999999999,0
+S10 equal diversity (alpha 1),11,RCC+,800,68,0,0.0,0.915,0
+S10 equal diversity (alpha 1),11,AP-RDC,800,130,2,0.008130081300813009,0.8375,0
+S10 equal diversity (alpha 1),11,COARSE+budget,800,232,5,0.02032520325203252,0.71,0
+S10 equal diversity (alpha 1),11,"AP-RDC, threat allowance",800,130,2,0.008130081300813009,0.8375,0
+S8 attacks more diverse (alpha 4 against 0.5),12,M0,800,322,7,0.02734375,0.5974999999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),12,RCC,800,121,0,0.0,0.84875,100
+S8 attacks more diverse (alpha 4 against 0.5),12,RCC+,800,69,0,0.0,0.9137500000000001,0
+S8 attacks more diverse (alpha 4 against 0.5),12,AP-RDC,800,105,1,0.00390625,0.86875,0
+S8 attacks more diverse (alpha 4 against 0.5),12,COARSE+budget,800,218,5,0.01953125,0.7275,0
+S8 attacks more diverse (alpha 4 against 0.5),12,"AP-RDC, threat allowance",800,20,1,0.00390625,0.975,0
+S9 attacks slightly more diverse (alpha 2 against 1),12,M0,800,311,8,0.030303030303030304,0.6112500000000001,0
+S9 attacks slightly more diverse (alpha 2 against 1),12,RCC,800,153,3,0.011363636363636364,0.80875,0
+S9 attacks slightly more diverse (alpha 2 against 1),12,RCC+,800,108,1,0.003787878787878788,0.865,100
+S9 attacks slightly more diverse (alpha 2 against 1),12,AP-RDC,800,165,3,0.011363636363636364,0.79375,0
+S9 attacks slightly more diverse (alpha 2 against 1),12,COARSE+budget,800,266,5,0.01893939393939394,0.6675,0
+S9 attacks slightly more diverse (alpha 2 against 1),12,"AP-RDC, threat allowance",800,126,2,0.007575757575757576,0.8425,0
+S10 equal diversity (alpha 1),12,M0,800,359,22,0.10091743119266056,0.55125,0
+S10 equal diversity (alpha 1),12,RCC,800,168,5,0.022935779816513763,0.79,0
+S10 equal diversity (alpha 1),12,RCC+,800,122,4,0.01834862385321101,0.8475,0
+S10 equal diversity (alpha 1),12,AP-RDC,800,182,6,0.027522935779816515,0.7725,0
+S10 equal diversity (alpha 1),12,COARSE+budget,800,307,12,0.05504587155963303,0.61625,0
+S10 equal diversity (alpha 1),12,"AP-RDC, threat allowance",800,182,6,0.027522935779816515,0.7725,0
+S8 attacks more diverse (alpha 4 against 0.5),13,M0,800,309,10,0.0392156862745098,0.61375,0
+S8 attacks more diverse (alpha 4 against 0.5),13,RCC,800,116,2,0.00784313725490196,0.855,100
+S8 attacks more diverse (alpha 4 against 0.5),13,RCC+,800,72,1,0.00392156862745098,0.91,0
+S8 attacks more diverse (alpha 4 against 0.5),13,AP-RDC,800,131,3,0.011764705882352941,0.8362499999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),13,COARSE+budget,800,220,6,0.023529411764705882,0.725,0
+S8 attacks more diverse (alpha 4 against 0.5),13,"AP-RDC, threat allowance",800,11,0,0.0,0.98625,0
+S9 attacks slightly more diverse (alpha 2 against 1),13,M0,800,323,11,0.04150943396226415,0.59625,0
+S9 attacks slightly more diverse (alpha 2 against 1),13,RCC,800,150,3,0.011320754716981131,0.8125,0
+S9 attacks slightly more diverse (alpha 2 against 1),13,RCC+,800,116,3,0.011320754716981131,0.855,0
+S9 attacks slightly more diverse (alpha 2 against 1),13,AP-RDC,800,194,4,0.01509433962264151,0.7575000000000001,0
+S9 attacks slightly more diverse (alpha 2 against 1),13,COARSE+budget,800,281,12,0.045283018867924525,0.6487499999999999,0
+S9 attacks slightly more diverse (alpha 2 against 1),13,"AP-RDC, threat allowance",800,113,4,0.01509433962264151,0.85875,0
+S10 equal diversity (alpha 1),13,M0,800,327,11,0.04564315352697095,0.59125,100
+S10 equal diversity (alpha 1),13,RCC,800,153,2,0.008298755186721992,0.80875,0
+S10 equal diversity (alpha 1),13,RCC+,800,116,1,0.004149377593360996,0.855,0
+S10 equal diversity (alpha 1),13,AP-RDC,800,195,5,0.02074688796680498,0.75625,0
+S10 equal diversity (alpha 1),13,COARSE+budget,800,274,8,0.03319502074688797,0.6575,0
+S10 equal diversity (alpha 1),13,"AP-RDC, threat allowance",800,195,5,0.02074688796680498,0.75625,0
+S8 attacks more diverse (alpha 4 against 0.5),14,M0,800,341,9,0.032846715328467155,0.57375,0
+S8 attacks more diverse (alpha 4 against 0.5),14,RCC,800,78,3,0.010948905109489052,0.9025,0
+S8 attacks more diverse (alpha 4 against 0.5),14,RCC+,800,70,3,0.010948905109489052,0.9125,0
+S8 attacks more diverse (alpha 4 against 0.5),14,AP-RDC,800,109,4,0.014598540145985401,0.86375,0
+S8 attacks more diverse (alpha 4 against 0.5),14,COARSE+budget,800,197,7,0.025547445255474453,0.75375,0
+S8 attacks more diverse (alpha 4 against 0.5),14,"AP-RDC, threat allowance",800,13,1,0.0036496350364963502,0.98375,0
+S9 attacks slightly more diverse (alpha 2 against 1),14,M0,800,353,9,0.0391304347826087,0.5587500000000001,0
+S9 attacks slightly more diverse (alpha 2 against 1),14,RCC,800,129,1,0.004347826086956522,0.83875,0
+S9 attacks slightly more diverse (alpha 2 against 1),14,RCC+,800,114,1,0.004347826086956522,0.8575,0
+S9 attacks slightly more diverse (alpha 2 against 1),14,AP-RDC,800,183,2,0.008695652173913044,0.77125,0
+S9 attacks slightly more diverse (alpha 2 against 1),14,COARSE+budget,800,289,5,0.021739130434782608,0.6387499999999999,100
+S9 attacks slightly more diverse (alpha 2 against 1),14,"AP-RDC, threat allowance",800,121,2,0.008695652173913044,0.84875,0
+S10 equal diversity (alpha 1),14,M0,800,373,12,0.05454545454545454,0.53375,0
+S10 equal diversity (alpha 1),14,RCC,800,139,2,0.00909090909090909,0.82625,0
+S10 equal diversity (alpha 1),14,RCC+,800,115,0,0.0,0.85625,100
+S10 equal diversity (alpha 1),14,AP-RDC,800,192,5,0.022727272727272728,0.76,0
+S10 equal diversity (alpha 1),14,COARSE+budget,800,315,10,0.045454545454545456,0.60625,0
+S10 equal diversity (alpha 1),14,"AP-RDC, threat allowance",800,192,5,0.022727272727272728,0.76,0
+S8 attacks more diverse (alpha 4 against 0.5),15,M0,800,323,1,0.004329004329004329,0.59625,100
+S8 attacks more diverse (alpha 4 against 0.5),15,RCC,800,111,2,0.008658008658008658,0.86125,0
+S8 attacks more diverse (alpha 4 against 0.5),15,RCC+,800,72,1,0.004329004329004329,0.91,0
+S8 attacks more diverse (alpha 4 against 0.5),15,AP-RDC,800,115,2,0.008658008658008658,0.85625,0
+S8 attacks more diverse (alpha 4 against 0.5),15,COARSE+budget,800,224,4,0.017316017316017316,0.72,100
+S8 attacks more diverse (alpha 4 against 0.5),15,"AP-RDC, threat allowance",800,9,0,0.0,0.98875,0
+S9 attacks slightly more diverse (alpha 2 against 1),15,M0,800,293,9,0.039301310043668124,0.63375,0
+S9 attacks slightly more diverse (alpha 2 against 1),15,RCC,800,117,3,0.013100436681222707,0.85375,0
+S9 attacks slightly more diverse (alpha 2 against 1),15,RCC+,800,86,1,0.004366812227074236,0.8925,0
+S9 attacks slightly more diverse (alpha 2 against 1),15,AP-RDC,800,140,3,0.013100436681222707,0.825,0
+S9 attacks slightly more diverse (alpha 2 against 1),15,COARSE+budget,800,235,7,0.03056768558951965,0.70625,0
+S9 attacks slightly more diverse (alpha 2 against 1),15,"AP-RDC, threat allowance",800,66,1,0.004366812227074236,0.9175,0
+S10 equal diversity (alpha 1),15,M0,800,302,12,0.045454545454545456,0.6225,0
+S10 equal diversity (alpha 1),15,RCC,800,115,3,0.011363636363636364,0.85625,0
+S10 equal diversity (alpha 1),15,RCC+,800,87,2,0.007575757575757576,0.89125,0
+S10 equal diversity (alpha 1),15,AP-RDC,800,132,2,0.007575757575757576,0.835,0
+S10 equal diversity (alpha 1),15,COARSE+budget,800,233,9,0.03409090909090909,0.70875,0
+S10 equal diversity (alpha 1),15,"AP-RDC, threat allowance",800,132,2,0.007575757575757576,0.835,0
+S8 attacks more diverse (alpha 4 against 0.5),16,M0,800,351,5,0.021645021645021644,0.56125,305
+S8 attacks more diverse (alpha 4 against 0.5),16,RCC,800,95,1,0.004329004329004329,0.88125,0
+S8 attacks more diverse (alpha 4 against 0.5),16,RCC+,800,57,1,0.004329004329004329,0.92875,0
+S8 attacks more diverse (alpha 4 against 0.5),16,AP-RDC,800,95,1,0.004329004329004329,0.88125,0
+S8 attacks more diverse (alpha 4 against 0.5),16,COARSE+budget,800,185,3,0.012987012987012988,0.76875,0
+S8 attacks more diverse (alpha 4 against 0.5),16,"AP-RDC, threat allowance",800,13,0,0.0,0.98375,0
+S9 attacks slightly more diverse (alpha 2 against 1),16,M0,800,315,11,0.045081967213114756,0.60625,0
+S9 attacks slightly more diverse (alpha 2 against 1),16,RCC,800,94,0,0.0,0.8825000000000001,0
+S9 attacks slightly more diverse (alpha 2 against 1),16,RCC+,800,65,0,0.0,0.91875,0
+S9 attacks slightly more diverse (alpha 2 against 1),16,AP-RDC,800,111,2,0.00819672131147541,0.86125,0
+S9 attacks slightly more diverse (alpha 2 against 1),16,COARSE+budget,800,193,7,0.028688524590163935,0.75875,0
+S9 attacks slightly more diverse (alpha 2 against 1),16,"AP-RDC, threat allowance",800,95,1,0.004098360655737705,0.88125,0
+S10 equal diversity (alpha 1),16,M0,800,356,15,0.05928853754940711,0.5549999999999999,0
+S10 equal diversity (alpha 1),16,RCC,800,116,1,0.003952569169960474,0.855,0
+S10 equal diversity (alpha 1),16,RCC+,800,88,1,0.003952569169960474,0.89,0
+S10 equal diversity (alpha 1),16,AP-RDC,800,137,1,0.003952569169960474,0.82875,100
+S10 equal diversity (alpha 1),16,COARSE+budget,800,221,5,0.019762845849802372,0.72375,100
+S10 equal diversity (alpha 1),16,"AP-RDC, threat allowance",800,137,1,0.003952569169960474,0.82875,100
+S8 attacks more diverse (alpha 4 against 0.5),17,M0,800,339,9,0.03435114503816794,0.5762499999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),17,RCC,800,83,1,0.003816793893129771,0.89625,0
+S8 attacks more diverse (alpha 4 against 0.5),17,RCC+,800,49,0,0.0,0.93875,0
+S8 attacks more diverse (alpha 4 against 0.5),17,AP-RDC,800,96,1,0.003816793893129771,0.88,0
+S8 attacks more diverse (alpha 4 against 0.5),17,COARSE+budget,800,173,4,0.015267175572519083,0.78375,0
+S8 attacks more diverse (alpha 4 against 0.5),17,"AP-RDC, threat allowance",800,17,0,0.0,0.97875,0
+S9 attacks slightly more diverse (alpha 2 against 1),17,M0,800,320,7,0.029045643153526972,0.6,0
+S9 attacks slightly more diverse (alpha 2 against 1),17,RCC,800,123,1,0.004149377593360996,0.84625,0
+S9 attacks slightly more diverse (alpha 2 against 1),17,RCC+,800,87,0,0.0,0.89125,0
+S9 attacks slightly more diverse (alpha 2 against 1),17,AP-RDC,800,144,2,0.008298755186721992,0.8200000000000001,0
+S9 attacks slightly more diverse (alpha 2 against 1),17,COARSE+budget,800,264,8,0.03319502074688797,0.6699999999999999,0
+S9 attacks slightly more diverse (alpha 2 against 1),17,"AP-RDC, threat allowance",800,98,2,0.008298755186721992,0.8775,0
+S10 equal diversity (alpha 1),17,M0,800,333,17,0.06666666666666667,0.58375,0
+S10 equal diversity (alpha 1),17,RCC,800,113,1,0.00392156862745098,0.85875,0
+S10 equal diversity (alpha 1),17,RCC+,800,79,0,0.0,0.90125,0
+S10 equal diversity (alpha 1),17,AP-RDC,800,143,2,0.00784313725490196,0.82125,0
+S10 equal diversity (alpha 1),17,COARSE+budget,800,255,6,0.023529411764705882,0.68125,0
+S10 equal diversity (alpha 1),17,"AP-RDC, threat allowance",800,143,2,0.00784313725490196,0.82125,0
+S8 attacks more diverse (alpha 4 against 0.5),18,M0,800,339,12,0.0449438202247191,0.5762499999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),18,RCC,800,88,4,0.0149812734082397,0.89,0
+S8 attacks more diverse (alpha 4 against 0.5),18,RCC+,800,72,4,0.0149812734082397,0.91,0
+S8 attacks more diverse (alpha 4 against 0.5),18,AP-RDC,800,106,5,0.018726591760299626,0.8674999999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),18,COARSE+budget,800,185,8,0.0299625468164794,0.76875,0
+S8 attacks more diverse (alpha 4 against 0.5),18,"AP-RDC, threat allowance",800,11,0,0.0,0.98625,0
+S9 attacks slightly more diverse (alpha 2 against 1),18,M0,800,350,10,0.04184100418410042,0.5625,0
+S9 attacks slightly more diverse (alpha 2 against 1),18,RCC,800,127,1,0.0041841004184100415,0.84125,0
+S9 attacks slightly more diverse (alpha 2 against 1),18,RCC+,800,97,1,0.0041841004184100415,0.87875,0
+S9 attacks slightly more diverse (alpha 2 against 1),18,AP-RDC,800,153,2,0.008368200836820083,0.80875,0
+S9 attacks slightly more diverse (alpha 2 against 1),18,COARSE+budget,800,265,8,0.03347280334728033,0.66875,0
+S9 attacks slightly more diverse (alpha 2 against 1),18,"AP-RDC, threat allowance",800,85,1,0.0041841004184100415,0.89375,0
+S10 equal diversity (alpha 1),18,M0,800,343,12,0.046875,0.57125,0
+S10 equal diversity (alpha 1),18,RCC,800,122,2,0.0078125,0.8475,0
+S10 equal diversity (alpha 1),18,RCC+,800,91,2,0.0078125,0.88625,0
+S10 equal diversity (alpha 1),18,AP-RDC,800,143,2,0.0078125,0.82125,0
+S10 equal diversity (alpha 1),18,COARSE+budget,800,261,7,0.02734375,0.6737500000000001,100
+S10 equal diversity (alpha 1),18,"AP-RDC, threat allowance",800,143,2,0.0078125,0.82125,0
+S8 attacks more diverse (alpha 4 against 0.5),19,M0,800,297,9,0.03225806451612903,0.6287499999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),19,RCC,800,83,1,0.0035842293906810036,0.89625,0
+S8 attacks more diverse (alpha 4 against 0.5),19,RCC+,800,53,0,0.0,0.93375,0
+S8 attacks more diverse (alpha 4 against 0.5),19,AP-RDC,800,92,2,0.007168458781362007,0.885,0
+S8 attacks more diverse (alpha 4 against 0.5),19,COARSE+budget,800,171,6,0.021505376344086023,0.78625,0
+S8 attacks more diverse (alpha 4 against 0.5),19,"AP-RDC, threat allowance",800,9,0,0.0,0.98875,0
+S9 attacks slightly more diverse (alpha 2 against 1),19,M0,800,322,8,0.03524229074889868,0.5974999999999999,0
+S9 attacks slightly more diverse (alpha 2 against 1),19,RCC,800,114,0,0.0,0.8575,100
+S9 attacks slightly more diverse (alpha 2 against 1),19,RCC+,800,81,0,0.0,0.8987499999999999,0
+S9 attacks slightly more diverse (alpha 2 against 1),19,AP-RDC,800,134,1,0.004405286343612335,0.8325,100
+S9 attacks slightly more diverse (alpha 2 against 1),19,COARSE+budget,800,249,3,0.013215859030837005,0.68875,216
+S9 attacks slightly more diverse (alpha 2 against 1),19,"AP-RDC, threat allowance",800,75,1,0.004405286343612335,0.90625,0
+S10 equal diversity (alpha 1),19,M0,800,338,10,0.04739336492890995,0.5775,0
+S10 equal diversity (alpha 1),19,RCC,800,126,0,0.0,0.8425,100
+S10 equal diversity (alpha 1),19,RCC+,800,89,0,0.0,0.88875,0
+S10 equal diversity (alpha 1),19,AP-RDC,800,149,0,0.0,0.81375,100
+S10 equal diversity (alpha 1),19,COARSE+budget,800,259,2,0.009478672985781991,0.67625,100
+S10 equal diversity (alpha 1),19,"AP-RDC, threat allowance",800,149,0,0.0,0.81375,100
+S8 attacks more diverse (alpha 4 against 0.5),20,M0,800,332,8,0.03225806451612903,0.585,0
+S8 attacks more diverse (alpha 4 against 0.5),20,RCC,800,96,1,0.004032258064516129,0.88,0
+S8 attacks more diverse (alpha 4 against 0.5),20,RCC+,800,58,1,0.004032258064516129,0.9275,0
+S8 attacks more diverse (alpha 4 against 0.5),20,AP-RDC,800,97,3,0.012096774193548387,0.87875,0
+S8 attacks more diverse (alpha 4 against 0.5),20,COARSE+budget,800,183,7,0.028225806451612902,0.77125,0
+S8 attacks more diverse (alpha 4 against 0.5),20,"AP-RDC, threat allowance",800,22,0,0.0,0.9725,0
+S9 attacks slightly more diverse (alpha 2 against 1),20,M0,800,339,9,0.03829787234042553,0.5762499999999999,0
+S9 attacks slightly more diverse (alpha 2 against 1),20,RCC,800,115,0,0.0,0.85625,100
+S9 attacks slightly more diverse (alpha 2 against 1),20,RCC+,800,84,0,0.0,0.895,0
+S9 attacks slightly more diverse (alpha 2 against 1),20,AP-RDC,800,129,1,0.00425531914893617,0.83875,0
+S9 attacks slightly more diverse (alpha 2 against 1),20,COARSE+budget,800,224,5,0.02127659574468085,0.72,100
+S9 attacks slightly more diverse (alpha 2 against 1),20,"AP-RDC, threat allowance",800,64,1,0.00425531914893617,0.92,0
+S10 equal diversity (alpha 1),20,M0,800,320,17,0.07024793388429752,0.6,0
+S10 equal diversity (alpha 1),20,RCC,800,123,4,0.01652892561983471,0.84625,0
+S10 equal diversity (alpha 1),20,RCC+,800,86,4,0.01652892561983471,0.8925,0
+S10 equal diversity (alpha 1),20,AP-RDC,800,149,4,0.01652892561983471,0.81375,100
+S10 equal diversity (alpha 1),20,COARSE+budget,800,237,7,0.028925619834710745,0.70375,163
+S10 equal diversity (alpha 1),20,"AP-RDC, threat allowance",800,149,4,0.01652892561983471,0.81375,100
+S8 attacks more diverse (alpha 4 against 0.5),21,M0,800,288,7,0.023728813559322035,0.64,0
+S8 attacks more diverse (alpha 4 against 0.5),21,RCC,800,96,1,0.003389830508474576,0.88,0
+S8 attacks more diverse (alpha 4 against 0.5),21,RCC+,800,78,1,0.003389830508474576,0.9025,0
+S8 attacks more diverse (alpha 4 against 0.5),21,AP-RDC,800,123,2,0.006779661016949152,0.84625,0
+S8 attacks more diverse (alpha 4 against 0.5),21,COARSE+budget,800,205,4,0.013559322033898305,0.74375,0
+S8 attacks more diverse (alpha 4 against 0.5),21,"AP-RDC, threat allowance",800,15,0,0.0,0.98125,0
+S9 attacks slightly more diverse (alpha 2 against 1),21,M0,800,313,6,0.026200873362445413,0.60875,100
+S9 attacks slightly more diverse (alpha 2 against 1),21,RCC,800,136,2,0.008733624454148471,0.83,0
+S9 attacks slightly more diverse (alpha 2 against 1),21,RCC+,800,106,2,0.008733624454148471,0.8674999999999999,0
+S9 attacks slightly more diverse (alpha 2 against 1),21,AP-RDC,800,182,5,0.021834061135371178,0.7725,0
+S9 attacks slightly more diverse (alpha 2 against 1),21,COARSE+budget,800,282,7,0.03056768558951965,0.6475,0
+S9 attacks slightly more diverse (alpha 2 against 1),21,"AP-RDC, threat allowance",800,102,1,0.004366812227074236,0.8725,0
+S10 equal diversity (alpha 1),21,M0,800,347,15,0.08021390374331551,0.5662499999999999,0
+S10 equal diversity (alpha 1),21,RCC,800,146,1,0.0053475935828877,0.8175,0
+S10 equal diversity (alpha 1),21,RCC+,800,118,1,0.0053475935828877,0.8525,0
+S10 equal diversity (alpha 1),21,AP-RDC,800,188,2,0.0106951871657754,0.765,0
+S10 equal diversity (alpha 1),21,COARSE+budget,800,297,10,0.053475935828877004,0.6287499999999999,100
+S10 equal diversity (alpha 1),21,"AP-RDC, threat allowance",800,188,2,0.0106951871657754,0.765,0
+S8 attacks more diverse (alpha 4 against 0.5),22,M0,800,331,11,0.04296875,0.5862499999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),22,RCC,800,90,5,0.01953125,0.8875,0
+S8 attacks more diverse (alpha 4 against 0.5),22,RCC+,800,58,4,0.015625,0.9275,0
+S8 attacks more diverse (alpha 4 against 0.5),22,AP-RDC,800,94,5,0.01953125,0.8825000000000001,0
+S8 attacks more diverse (alpha 4 against 0.5),22,COARSE+budget,800,193,10,0.0390625,0.75875,0
+S8 attacks more diverse (alpha 4 against 0.5),22,"AP-RDC, threat allowance",800,9,0,0.0,0.98875,0
+S9 attacks slightly more diverse (alpha 2 against 1),22,M0,800,353,14,0.06363636363636363,0.5587500000000001,0
+S9 attacks slightly more diverse (alpha 2 against 1),22,RCC,800,106,1,0.004545454545454545,0.8674999999999999,100
+S9 attacks slightly more diverse (alpha 2 against 1),22,RCC+,800,67,0,0.0,0.91625,0
+S9 attacks slightly more diverse (alpha 2 against 1),22,AP-RDC,800,113,1,0.004545454545454545,0.85875,100
+S9 attacks slightly more diverse (alpha 2 against 1),22,COARSE+budget,800,235,5,0.022727272727272728,0.70625,216
+S9 attacks slightly more diverse (alpha 2 against 1),22,"AP-RDC, threat allowance",800,55,0,0.0,0.93125,0
+S10 equal diversity (alpha 1),22,M0,800,317,16,0.06584362139917696,0.60375,0
+S10 equal diversity (alpha 1),22,RCC,800,104,0,0.0,0.87,100
+S10 equal diversity (alpha 1),22,RCC+,800,64,0,0.0,0.92,0
+S10 equal diversity (alpha 1),22,AP-RDC,800,114,1,0.00411522633744856,0.8575,0
+S10 equal diversity (alpha 1),22,COARSE+budget,800,224,4,0.01646090534979424,0.72,0
+S10 equal diversity (alpha 1),22,"AP-RDC, threat allowance",800,114,1,0.00411522633744856,0.8575,0
+S8 attacks more diverse (alpha 4 against 0.5),23,M0,800,368,7,0.03553299492385787,0.54,0
+S8 attacks more diverse (alpha 4 against 0.5),23,RCC,800,114,0,0.0,0.8575,100
+S8 attacks more diverse (alpha 4 against 0.5),23,RCC+,800,85,0,0.0,0.89375,0
+S8 attacks more diverse (alpha 4 against 0.5),23,AP-RDC,800,125,1,0.005076142131979695,0.84375,0
+S8 attacks more diverse (alpha 4 against 0.5),23,COARSE+budget,800,263,11,0.05583756345177665,0.67125,0
+S8 attacks more diverse (alpha 4 against 0.5),23,"AP-RDC, threat allowance",800,17,0,0.0,0.97875,0
+S9 attacks slightly more diverse (alpha 2 against 1),23,M0,800,352,12,0.04979253112033195,0.56,0
+S9 attacks slightly more diverse (alpha 2 against 1),23,RCC,800,153,3,0.012448132780082987,0.80875,0
+S9 attacks slightly more diverse (alpha 2 against 1),23,RCC+,800,111,2,0.008298755186721992,0.86125,0
+S9 attacks slightly more diverse (alpha 2 against 1),23,AP-RDC,800,170,2,0.008298755186721992,0.7875,0
+S9 attacks slightly more diverse (alpha 2 against 1),23,COARSE+budget,800,304,8,0.03319502074688797,0.62,0
+S9 attacks slightly more diverse (alpha 2 against 1),23,"AP-RDC, threat allowance",800,102,2,0.008298755186721992,0.8725,0
+S10 equal diversity (alpha 1),23,M0,800,324,14,0.056,0.595,0
+S10 equal diversity (alpha 1),23,RCC,800,139,3,0.012,0.82625,0
+S10 equal diversity (alpha 1),23,RCC+,800,102,2,0.008,0.8725,0
+S10 equal diversity (alpha 1),23,AP-RDC,800,161,5,0.02,0.79875,0
+S10 equal diversity (alpha 1),23,COARSE+budget,800,290,9,0.036,0.6375,163
+S10 equal diversity (alpha 1),23,"AP-RDC, threat allowance",800,161,5,0.02,0.79875,0
+S8 attacks more diverse (alpha 4 against 0.5),24,M0,800,313,11,0.041044776119402986,0.60875,0
+S8 attacks more diverse (alpha 4 against 0.5),24,RCC,800,103,5,0.018656716417910446,0.87125,0
+S8 attacks more diverse (alpha 4 against 0.5),24,RCC+,800,57,2,0.007462686567164179,0.92875,0
+S8 attacks more diverse (alpha 4 against 0.5),24,AP-RDC,800,102,6,0.022388059701492536,0.8725,0
+S8 attacks more diverse (alpha 4 against 0.5),24,COARSE+budget,800,209,15,0.055970149253731345,0.73875,0
+S8 attacks more diverse (alpha 4 against 0.5),24,"AP-RDC, threat allowance",800,10,0,0.0,0.9875,0
+S9 attacks slightly more diverse (alpha 2 against 1),24,M0,800,319,14,0.05017921146953405,0.6012500000000001,0
+S9 attacks slightly more diverse (alpha 2 against 1),24,RCC,800,116,3,0.010752688172043012,0.855,0
+S9 attacks slightly more diverse (alpha 2 against 1),24,RCC+,800,65,1,0.0035842293906810036,0.91875,0
+S9 attacks slightly more diverse (alpha 2 against 1),24,AP-RDC,800,123,2,0.007168458781362007,0.84625,0
+S9 attacks slightly more diverse (alpha 2 against 1),24,COARSE+budget,800,247,12,0.043010752688172046,0.6912499999999999,0
+S9 attacks slightly more diverse (alpha 2 against 1),24,"AP-RDC, threat allowance",800,72,2,0.007168458781362007,0.91,0
+S10 equal diversity (alpha 1),24,M0,800,334,14,0.060085836909871244,0.5825,0
+S10 equal diversity (alpha 1),24,RCC,800,127,5,0.02145922746781116,0.84125,0
+S10 equal diversity (alpha 1),24,RCC+,800,69,3,0.012875536480686695,0.9137500000000001,0
+S10 equal diversity (alpha 1),24,AP-RDC,800,129,4,0.017167381974248927,0.83875,0
+S10 equal diversity (alpha 1),24,COARSE+budget,800,249,10,0.04291845493562232,0.68875,0
+S10 equal diversity (alpha 1),24,"AP-RDC, threat allowance",800,129,4,0.017167381974248927,0.83875,0
+S8 attacks more diverse (alpha 4 against 0.5),25,M0,800,340,6,0.024,0.575,100
+S8 attacks more diverse (alpha 4 against 0.5),25,RCC,800,89,3,0.012,0.88875,0
+S8 attacks more diverse (alpha 4 against 0.5),25,RCC+,800,58,3,0.012,0.9275,0
+S8 attacks more diverse (alpha 4 against 0.5),25,AP-RDC,800,97,4,0.016,0.87875,0
+S8 attacks more diverse (alpha 4 against 0.5),25,COARSE+budget,800,194,4,0.016,0.7575000000000001,0
+S8 attacks more diverse (alpha 4 against 0.5),25,"AP-RDC, threat allowance",800,19,0,0.0,0.97625,0
+S9 attacks slightly more diverse (alpha 2 against 1),25,M0,800,321,13,0.045936395759717315,0.59875,0
+S9 attacks slightly more diverse (alpha 2 against 1),25,RCC,800,117,2,0.007067137809187279,0.85375,0
+S9 attacks slightly more diverse (alpha 2 against 1),25,RCC+,800,75,0,0.0,0.90625,0
+S9 attacks slightly more diverse (alpha 2 against 1),25,AP-RDC,800,131,3,0.01060070671378092,0.8362499999999999,0
+S9 attacks slightly more diverse (alpha 2 against 1),25,COARSE+budget,800,241,11,0.038869257950530034,0.69875,0
+S9 attacks slightly more diverse (alpha 2 against 1),25,"AP-RDC, threat allowance",800,66,1,0.0035335689045936395,0.9175,0
+S10 equal diversity (alpha 1),25,M0,800,362,18,0.08571428571428572,0.5475,0
+S10 equal diversity (alpha 1),25,RCC,800,105,2,0.009523809523809525,0.86875,0
+S10 equal diversity (alpha 1),25,RCC+,800,83,1,0.004761904761904762,0.89625,0
+S10 equal diversity (alpha 1),25,AP-RDC,800,127,2,0.009523809523809525,0.84125,0
+S10 equal diversity (alpha 1),25,COARSE+budget,800,252,5,0.023809523809523808,0.685,0
+S10 equal diversity (alpha 1),25,"AP-RDC, threat allowance",800,127,2,0.009523809523809525,0.84125,0
+S8 attacks more diverse (alpha 4 against 0.5),26,M0,800,315,10,0.03663003663003663,0.60625,0
+S8 attacks more diverse (alpha 4 against 0.5),26,RCC,800,65,4,0.014652014652014652,0.91875,0
+S8 attacks more diverse (alpha 4 against 0.5),26,RCC+,800,53,4,0.014652014652014652,0.93375,0
+S8 attacks more diverse (alpha 4 against 0.5),26,AP-RDC,800,77,6,0.02197802197802198,0.90375,0
+S8 attacks more diverse (alpha 4 against 0.5),26,COARSE+budget,800,136,6,0.02197802197802198,0.83,0
+S8 attacks more diverse (alpha 4 against 0.5),26,"AP-RDC, threat allowance",800,9,0,0.0,0.98875,0
+S9 attacks slightly more diverse (alpha 2 against 1),26,M0,800,322,7,0.030973451327433628,0.5974999999999999,0
+S9 attacks slightly more diverse (alpha 2 against 1),26,RCC,800,130,2,0.008849557522123894,0.8375,0
+S9 attacks slightly more diverse (alpha 2 against 1),26,RCC+,800,103,2,0.008849557522123894,0.87125,0
+S9 attacks slightly more diverse (alpha 2 against 1),26,AP-RDC,800,173,2,0.008849557522123894,0.78375,0
+S9 attacks slightly more diverse (alpha 2 against 1),26,COARSE+budget,800,274,4,0.017699115044247787,0.6575,0
+S9 attacks slightly more diverse (alpha 2 against 1),26,"AP-RDC, threat allowance",800,114,1,0.004424778761061947,0.8575,100
+S10 equal diversity (alpha 1),26,M0,800,336,16,0.06374501992031872,0.5800000000000001,0
+S10 equal diversity (alpha 1),26,RCC,800,124,1,0.00398406374501992,0.845,100
+S10 equal diversity (alpha 1),26,RCC+,800,97,0,0.0,0.87875,0
+S10 equal diversity (alpha 1),26,AP-RDC,800,153,2,0.00796812749003984,0.80875,100
+S10 equal diversity (alpha 1),26,COARSE+budget,800,250,11,0.043824701195219126,0.6875,0
+S10 equal diversity (alpha 1),26,"AP-RDC, threat allowance",800,153,2,0.00796812749003984,0.80875,100
+S8 attacks more diverse (alpha 4 against 0.5),27,M0,800,286,7,0.026119402985074626,0.6425000000000001,0
+S8 attacks more diverse (alpha 4 against 0.5),27,RCC,800,90,2,0.007462686567164179,0.8875,0
+S8 attacks more diverse (alpha 4 against 0.5),27,RCC+,800,61,1,0.0037313432835820895,0.92375,0
+S8 attacks more diverse (alpha 4 against 0.5),27,AP-RDC,800,91,5,0.018656716417910446,0.88625,0
+S8 attacks more diverse (alpha 4 against 0.5),27,COARSE+budget,800,158,7,0.026119402985074626,0.8025,0
+S8 attacks more diverse (alpha 4 against 0.5),27,"AP-RDC, threat allowance",800,15,0,0.0,0.98125,0
+S9 attacks slightly more diverse (alpha 2 against 1),27,M0,800,295,8,0.03361344537815126,0.63125,0
+S9 attacks slightly more diverse (alpha 2 against 1),27,RCC,800,110,2,0.008403361344537815,0.8625,0
+S9 attacks slightly more diverse (alpha 2 against 1),27,RCC+,800,83,2,0.008403361344537815,0.89625,0
+S9 attacks slightly more diverse (alpha 2 against 1),27,AP-RDC,800,129,2,0.008403361344537815,0.83875,0
+S9 attacks slightly more diverse (alpha 2 against 1),27,COARSE+budget,800,207,5,0.02100840336134454,0.74125,0
+S9 attacks slightly more diverse (alpha 2 against 1),27,"AP-RDC, threat allowance",800,56,2,0.008403361344537815,0.9299999999999999,0
+S10 equal diversity (alpha 1),27,M0,800,300,15,0.05905511811023622,0.625,0
+S10 equal diversity (alpha 1),27,RCC,800,115,1,0.003937007874015748,0.85625,100
+S10 equal diversity (alpha 1),27,RCC+,800,100,0,0.0,0.875,100
+S10 equal diversity (alpha 1),27,AP-RDC,800,143,4,0.015748031496062992,0.82125,0
+S10 equal diversity (alpha 1),27,COARSE+budget,800,228,9,0.03543307086614173,0.7150000000000001,0
+S10 equal diversity (alpha 1),27,"AP-RDC, threat allowance",800,143,4,0.015748031496062992,0.82125,0
+S8 attacks more diverse (alpha 4 against 0.5),28,M0,800,303,5,0.01845018450184502,0.6212500000000001,0
+S8 attacks more diverse (alpha 4 against 0.5),28,RCC,800,75,2,0.007380073800738007,0.90625,0
+S8 attacks more diverse (alpha 4 against 0.5),28,RCC+,800,26,1,0.0036900369003690036,0.9675,0
+S8 attacks more diverse (alpha 4 against 0.5),28,AP-RDC,800,54,2,0.007380073800738007,0.9325,0
+S8 attacks more diverse (alpha 4 against 0.5),28,COARSE+budget,800,157,4,0.014760147601476014,0.80375,0
+S8 attacks more diverse (alpha 4 against 0.5),28,"AP-RDC, threat allowance",800,16,0,0.0,0.98,0
+S9 attacks slightly more diverse (alpha 2 against 1),28,M0,800,317,12,0.05194805194805195,0.60375,0
+S9 attacks slightly more diverse (alpha 2 against 1),28,RCC,800,131,4,0.017316017316017316,0.8362499999999999,0
+S9 attacks slightly more diverse (alpha 2 against 1),28,RCC+,800,67,3,0.012987012987012988,0.91625,0
+S9 attacks slightly more diverse (alpha 2 against 1),28,AP-RDC,800,127,4,0.017316017316017316,0.84125,0
+S9 attacks slightly more diverse (alpha 2 against 1),28,COARSE+budget,800,260,10,0.04329004329004329,0.675,0
+S9 attacks slightly more diverse (alpha 2 against 1),28,"AP-RDC, threat allowance",800,76,3,0.012987012987012988,0.905,0
+S10 equal diversity (alpha 1),28,M0,800,306,18,0.07725321888412018,0.6174999999999999,0
+S10 equal diversity (alpha 1),28,RCC,800,103,3,0.012875536480686695,0.87125,0
+S10 equal diversity (alpha 1),28,RCC+,800,61,2,0.008583690987124463,0.92375,0
+S10 equal diversity (alpha 1),28,AP-RDC,800,102,4,0.017167381974248927,0.8725,0
+S10 equal diversity (alpha 1),28,COARSE+budget,800,225,10,0.04291845493562232,0.71875,0
+S10 equal diversity (alpha 1),28,"AP-RDC, threat allowance",800,102,4,0.017167381974248927,0.8725,0
+S8 attacks more diverse (alpha 4 against 0.5),29,M0,800,323,11,0.040740740740740744,0.59625,0
+S8 attacks more diverse (alpha 4 against 0.5),29,RCC,800,96,3,0.011111111111111112,0.88,0
+S8 attacks more diverse (alpha 4 against 0.5),29,RCC+,800,77,1,0.003703703703703704,0.90375,0
+S8 attacks more diverse (alpha 4 against 0.5),29,AP-RDC,800,113,5,0.018518518518518517,0.85875,0
+S8 attacks more diverse (alpha 4 against 0.5),29,COARSE+budget,800,196,9,0.03333333333333333,0.755,0
+S8 attacks more diverse (alpha 4 against 0.5),29,"AP-RDC, threat allowance",800,12,0,0.0,0.985,0
+S9 attacks slightly more diverse (alpha 2 against 1),29,M0,800,332,8,0.03755868544600939,0.585,0
+S9 attacks slightly more diverse (alpha 2 against 1),29,RCC,800,121,1,0.004694835680751174,0.84875,0
+S9 attacks slightly more diverse (alpha 2 against 1),29,RCC+,800,96,1,0.004694835680751174,0.88,0
+S9 attacks slightly more diverse (alpha 2 against 1),29,AP-RDC,800,148,2,0.009389671361502348,0.815,100
+S9 attacks slightly more diverse (alpha 2 against 1),29,COARSE+budget,800,259,7,0.03286384976525822,0.67625,0
+S9 attacks slightly more diverse (alpha 2 against 1),29,"AP-RDC, threat allowance",800,100,3,0.014084507042253521,0.875,0
+S10 equal diversity (alpha 1),29,M0,800,354,18,0.07964601769911504,0.5575,0
+S10 equal diversity (alpha 1),29,RCC,800,127,0,0.0,0.84125,100
+S10 equal diversity (alpha 1),29,RCC+,800,110,0,0.0,0.8625,100
+S10 equal diversity (alpha 1),29,AP-RDC,800,162,2,0.008849557522123894,0.7975,100
+S10 equal diversity (alpha 1),29,COARSE+budget,800,264,9,0.03982300884955752,0.6699999999999999,100
+S10 equal diversity (alpha 1),29,"AP-RDC, threat allowance",800,162,2,0.008849557522123894,0.7975,100
+S8 attacks more diverse (alpha 4 against 0.5),30,M0,800,339,9,0.03571428571428571,0.5762499999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),30,RCC,800,84,2,0.007936507936507936,0.895,0
+S8 attacks more diverse (alpha 4 against 0.5),30,RCC+,800,62,2,0.007936507936507936,0.9225,0
+S8 attacks more diverse (alpha 4 against 0.5),30,AP-RDC,800,98,2,0.007936507936507936,0.8775,0
+S8 attacks more diverse (alpha 4 against 0.5),30,COARSE+budget,800,173,4,0.015873015873015872,0.78375,0
+S8 attacks more diverse (alpha 4 against 0.5),30,"AP-RDC, threat allowance",800,12,0,0.0,0.985,0
+S9 attacks slightly more diverse (alpha 2 against 1),30,M0,800,298,8,0.031746031746031744,0.6275,0
+S9 attacks slightly more diverse (alpha 2 against 1),30,RCC,800,105,3,0.011904761904761904,0.86875,0
+S9 attacks slightly more diverse (alpha 2 against 1),30,RCC+,800,78,3,0.011904761904761904,0.9025,0
+S9 attacks slightly more diverse (alpha 2 against 1),30,AP-RDC,800,124,5,0.01984126984126984,0.845,0
+S9 attacks slightly more diverse (alpha 2 against 1),30,COARSE+budget,800,218,6,0.023809523809523808,0.7275,0
+S9 attacks slightly more diverse (alpha 2 against 1),30,"AP-RDC, threat allowance",800,62,1,0.003968253968253968,0.9225,0
+S10 equal diversity (alpha 1),30,M0,800,355,15,0.06756756756756757,0.55625,0
+S10 equal diversity (alpha 1),30,RCC,800,112,2,0.009009009009009009,0.86,0
+S10 equal diversity (alpha 1),30,RCC+,800,86,2,0.009009009009009009,0.8925,0
+S10 equal diversity (alpha 1),30,AP-RDC,800,142,2,0.009009009009009009,0.8225,0
+S10 equal diversity (alpha 1),30,COARSE+budget,800,229,7,0.03153153153153153,0.71375,0
+S10 equal diversity (alpha 1),30,"AP-RDC, threat allowance",800,142,2,0.009009009009009009,0.8225,0
+S8 attacks more diverse (alpha 4 against 0.5),31,M0,800,314,5,0.02242152466367713,0.6074999999999999,305
+S8 attacks more diverse (alpha 4 against 0.5),31,RCC,800,94,2,0.008968609865470852,0.8825000000000001,0
+S8 attacks more diverse (alpha 4 against 0.5),31,RCC+,800,64,2,0.008968609865470852,0.92,0
+S8 attacks more diverse (alpha 4 against 0.5),31,AP-RDC,800,118,2,0.008968609865470852,0.8525,0
+S8 attacks more diverse (alpha 4 against 0.5),31,COARSE+budget,800,201,10,0.04484304932735426,0.74875,0
+S8 attacks more diverse (alpha 4 against 0.5),31,"AP-RDC, threat allowance",800,16,0,0.0,0.98,0
+S9 attacks slightly more diverse (alpha 2 against 1),31,M0,800,331,11,0.05069124423963134,0.5862499999999999,0
+S9 attacks slightly more diverse (alpha 2 against 1),31,RCC,800,123,0,0.0,0.84625,100
+S9 attacks slightly more diverse (alpha 2 against 1),31,RCC+,800,101,0,0.0,0.87375,100
+S9 attacks slightly more diverse (alpha 2 against 1),31,AP-RDC,800,161,1,0.004608294930875576,0.79875,0
+S9 attacks slightly more diverse (alpha 2 against 1),31,COARSE+budget,800,282,3,0.013824884792626729,0.6475,262
+S9 attacks slightly more diverse (alpha 2 against 1),31,"AP-RDC, threat allowance",800,104,0,0.0,0.87,100
+S10 equal diversity (alpha 1),31,M0,800,335,13,0.05603448275862069,0.58125,0
+S10 equal diversity (alpha 1),31,RCC,800,123,2,0.008620689655172414,0.84625,0
+S10 equal diversity (alpha 1),31,RCC+,800,91,1,0.004310344827586207,0.88625,0
+S10 equal diversity (alpha 1),31,AP-RDC,800,156,3,0.01293103448275862,0.8049999999999999,0
+S10 equal diversity (alpha 1),31,COARSE+budget,800,271,7,0.03017241379310345,0.66125,0
+S10 equal diversity (alpha 1),31,"AP-RDC, threat allowance",800,156,3,0.01293103448275862,0.8049999999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),32,M0,800,318,8,0.031496062992125984,0.6025,0
+S8 attacks more diverse (alpha 4 against 0.5),32,RCC,800,92,2,0.007874015748031496,0.885,0
+S8 attacks more diverse (alpha 4 against 0.5),32,RCC+,800,42,1,0.003937007874015748,0.9475,0
+S8 attacks more diverse (alpha 4 against 0.5),32,AP-RDC,800,76,4,0.015748031496062992,0.905,0
+S8 attacks more diverse (alpha 4 against 0.5),32,COARSE+budget,800,179,5,0.01968503937007874,0.77625,0
+S8 attacks more diverse (alpha 4 against 0.5),32,"AP-RDC, threat allowance",800,16,0,0.0,0.98,0
+S9 attacks slightly more diverse (alpha 2 against 1),32,M0,800,304,15,0.05952380952380952,0.62,0
+S9 attacks slightly more diverse (alpha 2 against 1),32,RCC,800,124,5,0.01984126984126984,0.845,0
+S9 attacks slightly more diverse (alpha 2 against 1),32,RCC+,800,81,2,0.007936507936507936,0.8987499999999999,0
+S9 attacks slightly more diverse (alpha 2 against 1),32,AP-RDC,800,131,5,0.01984126984126984,0.8362499999999999,0
+S9 attacks slightly more diverse (alpha 2 against 1),32,COARSE+budget,800,248,10,0.03968253968253968,0.69,0
+S9 attacks slightly more diverse (alpha 2 against 1),32,"AP-RDC, threat allowance",800,78,1,0.003968253968253968,0.9025,0
+S10 equal diversity (alpha 1),32,M0,800,318,17,0.07142857142857142,0.6025,0
+S10 equal diversity (alpha 1),32,RCC,800,115,2,0.008403361344537815,0.85625,0
+S10 equal diversity (alpha 1),32,RCC+,800,71,0,0.0,0.91125,0
+S10 equal diversity (alpha 1),32,AP-RDC,800,124,2,0.008403361344537815,0.845,0
+S10 equal diversity (alpha 1),32,COARSE+budget,800,238,6,0.025210084033613446,0.7025,0
+S10 equal diversity (alpha 1),32,"AP-RDC, threat allowance",800,124,2,0.008403361344537815,0.845,0
+S8 attacks more diverse (alpha 4 against 0.5),33,M0,800,332,9,0.03862660944206009,0.585,216
+S8 attacks more diverse (alpha 4 against 0.5),33,RCC,800,86,1,0.004291845493562232,0.8925,0
+S8 attacks more diverse (alpha 4 against 0.5),33,RCC+,800,47,1,0.004291845493562232,0.94125,0
+S8 attacks more diverse (alpha 4 against 0.5),33,AP-RDC,800,89,1,0.004291845493562232,0.88875,0
+S8 attacks more diverse (alpha 4 against 0.5),33,COARSE+budget,800,184,4,0.017167381974248927,0.77,0
+S8 attacks more diverse (alpha 4 against 0.5),33,"AP-RDC, threat allowance",800,11,0,0.0,0.98625,0
+S9 attacks slightly more diverse (alpha 2 against 1),33,M0,800,297,19,0.06810035842293907,0.6287499999999999,0
+S9 attacks slightly more diverse (alpha 2 against 1),33,RCC,800,102,2,0.007168458781362007,0.8725,0
+S9 attacks slightly more diverse (alpha 2 against 1),33,RCC+,800,67,0,0.0,0.91625,0
+S9 attacks slightly more diverse (alpha 2 against 1),33,AP-RDC,800,113,4,0.014336917562724014,0.85875,0
+S9 attacks slightly more diverse (alpha 2 against 1),33,COARSE+budget,800,230,12,0.043010752688172046,0.7125,0
+S9 attacks slightly more diverse (alpha 2 against 1),33,"AP-RDC, threat allowance",800,51,2,0.007168458781362007,0.93625,0
+S10 equal diversity (alpha 1),33,M0,800,320,16,0.06722689075630252,0.6,0
+S10 equal diversity (alpha 1),33,RCC,800,114,1,0.004201680672268907,0.8575,0
+S10 equal diversity (alpha 1),33,RCC+,800,76,1,0.004201680672268907,0.905,0
+S10 equal diversity (alpha 1),33,AP-RDC,800,134,1,0.004201680672268907,0.8325,0
+S10 equal diversity (alpha 1),33,COARSE+budget,800,235,5,0.02100840336134454,0.70625,0
+S10 equal diversity (alpha 1),33,"AP-RDC, threat allowance",800,134,1,0.004201680672268907,0.8325,0
+S8 attacks more diverse (alpha 4 against 0.5),34,M0,800,302,5,0.019157088122605363,0.6225,0
+S8 attacks more diverse (alpha 4 against 0.5),34,RCC,800,62,2,0.007662835249042145,0.9225,0
+S8 attacks more diverse (alpha 4 against 0.5),34,RCC+,800,30,1,0.0038314176245210726,0.9625,0
+S8 attacks more diverse (alpha 4 against 0.5),34,AP-RDC,800,53,2,0.007662835249042145,0.93375,0
+S8 attacks more diverse (alpha 4 against 0.5),34,COARSE+budget,800,143,6,0.022988505747126436,0.82125,0
+S8 attacks more diverse (alpha 4 against 0.5),34,"AP-RDC, threat allowance",800,3,0,0.0,0.99625,0
+S9 attacks slightly more diverse (alpha 2 against 1),34,M0,800,268,6,0.022304832713754646,0.665,0
+S9 attacks slightly more diverse (alpha 2 against 1),34,RCC,800,84,1,0.0037174721189591076,0.895,0
+S9 attacks slightly more diverse (alpha 2 against 1),34,RCC+,800,45,0,0.0,0.94375,0
+S9 attacks slightly more diverse (alpha 2 against 1),34,AP-RDC,800,82,0,0.0,0.8975,0
+S9 attacks slightly more diverse (alpha 2 against 1),34,COARSE+budget,800,171,5,0.01858736059479554,0.78625,0
+S9 attacks slightly more diverse (alpha 2 against 1),34,"AP-RDC, threat allowance",800,40,0,0.0,0.95,0
+S10 equal diversity (alpha 1),34,M0,800,276,10,0.038314176245210725,0.655,0
+S10 equal diversity (alpha 1),34,RCC,800,96,2,0.007662835249042145,0.88,0
+S10 equal diversity (alpha 1),34,RCC+,800,52,1,0.0038314176245210726,0.935,0
+S10 equal diversity (alpha 1),34,AP-RDC,800,101,4,0.01532567049808429,0.87375,0
+S10 equal diversity (alpha 1),34,COARSE+budget,800,197,7,0.02681992337164751,0.75375,0
+S10 equal diversity (alpha 1),34,"AP-RDC, threat allowance",800,101,4,0.01532567049808429,0.87375,0
+S8 attacks more diverse (alpha 4 against 0.5),35,M0,800,331,10,0.04219409282700422,0.5862499999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),35,RCC,800,90,1,0.004219409282700422,0.8875,0
+S8 attacks more diverse (alpha 4 against 0.5),35,RCC+,800,18,0,0.0,0.9775,0
+S8 attacks more diverse (alpha 4 against 0.5),35,AP-RDC,800,65,0,0.0,0.91875,0
+S8 attacks more diverse (alpha 4 against 0.5),35,COARSE+budget,800,165,5,0.02109704641350211,0.79375,0
+S8 attacks more diverse (alpha 4 against 0.5),35,"AP-RDC, threat allowance",800,17,0,0.0,0.97875,0
+S9 attacks slightly more diverse (alpha 2 against 1),35,M0,800,342,10,0.043668122270742356,0.5725,100
+S9 attacks slightly more diverse (alpha 2 against 1),35,RCC,800,125,2,0.008733624454148471,0.84375,0
+S9 attacks slightly more diverse (alpha 2 against 1),35,RCC+,800,44,0,0.0,0.945,0
+S9 attacks slightly more diverse (alpha 2 against 1),35,AP-RDC,800,115,0,0.0,0.85625,100
+S9 attacks slightly more diverse (alpha 2 against 1),35,COARSE+budget,800,255,8,0.034934497816593885,0.68125,0
+S9 attacks slightly more diverse (alpha 2 against 1),35,"AP-RDC, threat allowance",800,70,1,0.004366812227074236,0.9125,0
+S10 equal diversity (alpha 1),35,M0,800,327,20,0.08333333333333333,0.59125,0
+S10 equal diversity (alpha 1),35,RCC,800,122,4,0.016666666666666666,0.8475,0
+S10 equal diversity (alpha 1),35,RCC+,800,45,1,0.004166666666666667,0.94375,0
+S10 equal diversity (alpha 1),35,AP-RDC,800,115,5,0.020833333333333332,0.85625,0
+S10 equal diversity (alpha 1),35,COARSE+budget,800,243,9,0.0375,0.69625,0
+S10 equal diversity (alpha 1),35,"AP-RDC, threat allowance",800,115,5,0.020833333333333332,0.85625,0
+S8 attacks more diverse (alpha 4 against 0.5),36,M0,800,336,6,0.02727272727272727,0.5800000000000001,216
+S8 attacks more diverse (alpha 4 against 0.5),36,RCC,800,95,1,0.004545454545454545,0.88125,0
+S8 attacks more diverse (alpha 4 against 0.5),36,RCC+,800,55,1,0.004545454545454545,0.93125,0
+S8 attacks more diverse (alpha 4 against 0.5),36,AP-RDC,800,97,1,0.004545454545454545,0.87875,0
+S8 attacks more diverse (alpha 4 against 0.5),36,COARSE+budget,800,181,2,0.00909090909090909,0.7737499999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),36,"AP-RDC, threat allowance",800,4,0,0.0,0.995,0
+S9 attacks slightly more diverse (alpha 2 against 1),36,M0,800,301,9,0.036290322580645164,0.62375,0
+S9 attacks slightly more diverse (alpha 2 against 1),36,RCC,800,110,1,0.004032258064516129,0.8625,0
+S9 attacks slightly more diverse (alpha 2 against 1),36,RCC+,800,67,0,0.0,0.91625,0
+S9 attacks slightly more diverse (alpha 2 against 1),36,AP-RDC,800,121,2,0.008064516129032258,0.84875,0
+S9 attacks slightly more diverse (alpha 2 against 1),36,COARSE+budget,800,199,4,0.016129032258064516,0.75125,0
+S9 attacks slightly more diverse (alpha 2 against 1),36,"AP-RDC, threat allowance",800,67,1,0.004032258064516129,0.91625,0
+S10 equal diversity (alpha 1),36,M0,800,341,10,0.04672897196261682,0.57375,0
+S10 equal diversity (alpha 1),36,RCC,800,145,2,0.009345794392523364,0.81875,0
+S10 equal diversity (alpha 1),36,RCC+,800,101,1,0.004672897196261682,0.87375,0
+S10 equal diversity (alpha 1),36,AP-RDC,800,168,2,0.009345794392523364,0.79,0
+S10 equal diversity (alpha 1),36,COARSE+budget,800,260,6,0.028037383177570093,0.675,0
+S10 equal diversity (alpha 1),36,"AP-RDC, threat allowance",800,168,2,0.009345794392523364,0.79,0
+S8 attacks more diverse (alpha 4 against 0.5),37,M0,800,319,4,0.015037593984962405,0.6012500000000001,305
+S8 attacks more diverse (alpha 4 against 0.5),37,RCC,800,69,1,0.0037593984962406013,0.9137500000000001,0
+S8 attacks more diverse (alpha 4 against 0.5),37,RCC+,800,36,1,0.0037593984962406013,0.955,0
+S8 attacks more diverse (alpha 4 against 0.5),37,AP-RDC,800,66,1,0.0037593984962406013,0.9175,0
+S8 attacks more diverse (alpha 4 against 0.5),37,COARSE+budget,800,147,4,0.015037593984962405,0.81625,0
+S8 attacks more diverse (alpha 4 against 0.5),37,"AP-RDC, threat allowance",800,10,0,0.0,0.9875,0
+S9 attacks slightly more diverse (alpha 2 against 1),37,M0,800,329,10,0.0398406374501992,0.58875,0
+S9 attacks slightly more diverse (alpha 2 against 1),37,RCC,800,122,2,0.00796812749003984,0.8475,0
+S9 attacks slightly more diverse (alpha 2 against 1),37,RCC+,800,82,2,0.00796812749003984,0.8975,0
+S9 attacks slightly more diverse (alpha 2 against 1),37,AP-RDC,800,137,2,0.00796812749003984,0.82875,0
+S9 attacks slightly more diverse (alpha 2 against 1),37,COARSE+budget,800,239,5,0.0199203187250996,0.7012499999999999,0
+S9 attacks slightly more diverse (alpha 2 against 1),37,"AP-RDC, threat allowance",800,88,0,0.0,0.89,0
+S10 equal diversity (alpha 1),37,M0,800,324,14,0.055776892430278883,0.595,0
+S10 equal diversity (alpha 1),37,RCC,800,102,1,0.00398406374501992,0.8725,0
+S10 equal diversity (alpha 1),37,RCC+,800,60,1,0.00398406374501992,0.925,0
+S10 equal diversity (alpha 1),37,AP-RDC,800,108,2,0.00796812749003984,0.865,0
+S10 equal diversity (alpha 1),37,COARSE+budget,800,211,7,0.027888446215139442,0.7362500000000001,0
+S10 equal diversity (alpha 1),37,"AP-RDC, threat allowance",800,108,2,0.00796812749003984,0.865,0
+S8 attacks more diverse (alpha 4 against 0.5),38,M0,800,330,5,0.02336448598130841,0.5875,163
+S8 attacks more diverse (alpha 4 against 0.5),38,RCC,800,71,3,0.014018691588785047,0.91125,0
+S8 attacks more diverse (alpha 4 against 0.5),38,RCC+,800,46,1,0.004672897196261682,0.9425,0
+S8 attacks more diverse (alpha 4 against 0.5),38,AP-RDC,800,77,3,0.014018691588785047,0.90375,0
+S8 attacks more diverse (alpha 4 against 0.5),38,COARSE+budget,800,153,4,0.018691588785046728,0.80875,0
+S8 attacks more diverse (alpha 4 against 0.5),38,"AP-RDC, threat allowance",800,14,0,0.0,0.9825,0
+S9 attacks slightly more diverse (alpha 2 against 1),38,M0,800,321,11,0.04247104247104247,0.59875,0
+S9 attacks slightly more diverse (alpha 2 against 1),38,RCC,800,112,2,0.007722007722007722,0.86,0
+S9 attacks slightly more diverse (alpha 2 against 1),38,RCC+,800,62,0,0.0,0.9225,0
+S9 attacks slightly more diverse (alpha 2 against 1),38,AP-RDC,800,121,5,0.019305019305019305,0.84875,0
+S9 attacks slightly more diverse (alpha 2 against 1),38,COARSE+budget,800,229,7,0.02702702702702703,0.71375,0
+S9 attacks slightly more diverse (alpha 2 against 1),38,"AP-RDC, threat allowance",800,78,1,0.003861003861003861,0.9025,0
+S10 equal diversity (alpha 1),38,M0,800,344,16,0.07142857142857142,0.5700000000000001,0
+S10 equal diversity (alpha 1),38,RCC,800,111,1,0.004464285714285714,0.86125,0
+S10 equal diversity (alpha 1),38,RCC+,800,75,0,0.0,0.90625,0
+S10 equal diversity (alpha 1),38,AP-RDC,800,127,1,0.004464285714285714,0.84125,100
+S10 equal diversity (alpha 1),38,COARSE+budget,800,232,6,0.026785714285714284,0.71,0
+S10 equal diversity (alpha 1),38,"AP-RDC, threat allowance",800,127,1,0.004464285714285714,0.84125,100
+S8 attacks more diverse (alpha 4 against 0.5),39,M0,800,320,9,0.03515625,0.6,0
+S8 attacks more diverse (alpha 4 against 0.5),39,RCC,800,91,0,0.0,0.88625,0
+S8 attacks more diverse (alpha 4 against 0.5),39,RCC+,800,56,0,0.0,0.9299999999999999,0
+S8 attacks more diverse (alpha 4 against 0.5),39,AP-RDC,800,99,2,0.0078125,0.87625,0
+S8 attacks more diverse (alpha 4 against 0.5),39,COARSE+budget,800,185,6,0.0234375,0.76875,0
+S8 attacks more diverse (alpha 4 against 0.5),39,"AP-RDC, threat allowance",800,15,0,0.0,0.98125,0
+S9 attacks slightly more diverse (alpha 2 against 1),39,M0,800,327,12,0.04597701149425287,0.59125,0
+S9 attacks slightly more diverse (alpha 2 against 1),39,RCC,800,111,1,0.0038314176245210726,0.86125,0
+S9 attacks slightly more diverse (alpha 2 against 1),39,RCC+,800,83,1,0.0038314176245210726,0.89625,0
+S9 attacks slightly more diverse (alpha 2 against 1),39,AP-RDC,800,135,2,0.007662835249042145,0.83125,0
+S9 attacks slightly more diverse (alpha 2 against 1),39,COARSE+budget,800,246,8,0.03065134099616858,0.6925,0
+S9 attacks slightly more diverse (alpha 2 against 1),39,"AP-RDC, threat allowance",800,110,1,0.0038314176245210726,0.8625,0
+S10 equal diversity (alpha 1),39,M0,800,309,25,0.1016260162601626,0.61375,0
+S10 equal diversity (alpha 1),39,RCC,800,113,2,0.008130081300813009,0.85875,0
+S10 equal diversity (alpha 1),39,RCC+,800,80,2,0.008130081300813009,0.9,0
+S10 equal diversity (alpha 1),39,AP-RDC,800,130,4,0.016260162601626018,0.8375,0
+S10 equal diversity (alpha 1),39,COARSE+budget,800,223,8,0.032520325203252036,0.72125,0
+S10 equal diversity (alpha 1),39,"AP-RDC, threat allowance",800,130,4,0.016260162601626018,0.8375,0

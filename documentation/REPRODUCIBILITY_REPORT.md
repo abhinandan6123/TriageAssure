@@ -26,3 +26,27 @@ Checked from a clean unzip of the archive: the first-version test suite (61 pass
 The project owner confirms that TriageAssure is complete end to end and that Experiments 8 and 17llm have been independently verified on the owner's side. The cleaned Exp8/Exp17llm submission has been included in `results/submitted_archives/` alongside the CPU, Exp4 and Exp11-family archives. This is an owner attestation; this packaging step did not rerun all experiments.
 
 The Exp4 raw decision artifact remains unchanged to preserve the recorded experimental outcome. Its decision label is not used as a project-completion status. See `documentation/COMPLETION_STATUS.md` for the owner-confirmed close-out record.
+
+
+---
+
+## Final repository packaging addendum — 28 December 2026
+
+This addendum supersedes older statements in earlier project snapshots that described the submitted Exp4, Exp8 or Exp17llm outputs as absent from the package. The current repository includes four owner-submitted source archives, extracted output copies, 89 curated metrics from the comprehensive result package, and eight convenience copies of Exp4/Exp8/Exp17llm files under `results/metrics/`.
+
+### Packaging checks performed in this pass
+
+- All four submitted source ZIP archives were opened and passed `ZipFile.testzip()`.
+- The archives were extracted into `results/submitted_outputs/`; 39 files were extracted.
+- Supplementary Figures 12–14 were generated from the submitted Exp4, Exp8 and Exp17llm CSV data. The figure catalogue states the data source and sample-size limitation.
+- The research-console FastAPI routes `/`, `/api/health`, `/api/overview`, `/api/experiments` and `/api/metrics` returned HTTP 200 in an in-process test client.
+- One metric file, one extracted output, one figure and one original ZIP archive were each downloaded through their API route and returned HTTP 200.
+- Freshly rerun tests in this pass: `tests/test_all.py` (61 passed), `tests/test_investigators.py` (9 passed), and `tests/test_equations.py` (14 passed), total 84 passed. A full-suite run exceeded the execution time window; no claim is made that all test modules passed in this pass.
+
+### Model-experiment evidence caveat
+
+The submitted cleaned Exp8 tables contain 12 rows across the supplied CSV files, and the submitted Exp17llm compressed CSV contains 4 rows. These files are preserved as supplied. Figures 13 and 14 are descriptive artifact inventories only. The owner confirms independent verification on their side; this package does not independently rerun the real-model workloads or certify their execution environment.
+
+### Live hosting caveat
+
+The API and frontend were tested locally/in-process during packaging. The live Render deployment was not accessed or tested from this packaging environment. Render deployment status must be confirmed from the Render dashboard and deployed URL after pushing this repository.

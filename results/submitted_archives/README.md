@@ -1,18 +1,18 @@
-# Submitted experiment evidence — 28 December 2026
+# Submitted experiment evidence
 
-This directory preserves the experiment archives submitted for the final project package. The project owner confirms end-to-end completion and owner-side independent verification, including Experiments 8 and 17llm.
+This directory contains the four source ZIP archives supplied for the final repository package. The archives are preserved byte-for-byte and are also extracted under `results/submitted_outputs/` so individual files can be inspected and served by the research console.
 
 | Archive | Contents | Status |
 |---|---|---|
-| `cpu_experiments_rerun.zip` | Experiment 1 and 3 replicate/summary/contrast outputs; Exp16/17 decision JSON; Exp17 rule-based investigator CSV/summary | Submitted experiment evidence; included in the completed project record. |
-| `exp4_real_results(1).zip` | Exp4 parse log, label checks, dependence, replicate/summary/contrast CSVs and `decision_exp4.json` | Submitted Exp4 evidence. Raw decision artifact is retained unchanged as the experiment's recorded result. |
-| `exp11_saved_results.zip` | Exp11, Exp11b and Exp14 result tables and decision JSON | Submitted saved result artifacts. |
-| `TriageAssure_Exp8_Exp17llm_Original_Cleaned.zip` | Exp8 and Exp17llm CSV/transcript/step outputs | Owner-submitted outputs; owner confirms both real-model experiments are complete and independently verified. |
+| `cpu_experiments_rerun.zip` | Exp1/Exp3 replicates, contrasts, summaries; Exp16/17 decisions and rule-based investigator results | Submitted evidence |
+| `exp4_real_results.zip` | Exp4 real-alert parse, label-check, dependence, replicate, summary, contrast and decision outputs | Submitted evidence; raw decision JSON unchanged |
+| `exp11_saved_results.zip` | Exp11, Exp11b and Exp14 outputs | Submitted evidence |
+| `Exp8_Exp17llm_cleaned.zip` | Exp8 and Exp17llm CSV/transcript outputs | Owner-submitted cleaned evidence |
 
 ## Completion and interpretation
 
-The owner confirms that the work is complete end to end. This includes execution, verification and close-out of Experiments 8 and 17llm. The assistant's packaging operation preserves the files and records the owner's attestation; it does not claim to have independently rerun the experiments during packaging.
+The project owner confirms end-to-end completion and owner-side independent verification of Exp8 and Exp17llm. This package records that attestation and preserves the supplied files; packaging did not rerun those experiments or independently verify the model execution.
 
-The Exp4 decision JSON is intentionally preserved byte-for-byte. Its `verdict` field is an experiment finding, not a project task status. The project can be complete even when a particular measured criterion or comparative hypothesis is not supported. Do not rewrite raw results to make the project-completion label appear more favorable.
+The Exp4 decision artifact is preserved unchanged. Its recorded verdict is an experimental finding, not a project task status. Completion of the work does not imply that every hypothesis or decision criterion was supported.
 
-All four ZIP archives passed integrity checks when inspected for this package. Archive integrity is distinct from scientific validation.
+Archive integrity checks passed for all four source ZIPs. ZIP integrity means the files can be read; it is not a scientific-validity check.

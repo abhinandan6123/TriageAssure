@@ -1,0 +1,241 @@
+environment,split,model_from,method,state,fit_p,clusters,benign_pairs,attack_pairs,n,n_attack,n_closed,n_attack_closed,certified_close
+AIT-ADS,0,other environments,RCC,model rejected,0.005,73,699.0,493.0,355,90,0,0,
+AIT-ADS,0,other environments,RCC+,model rejected,0.005,73,699.0,493.0,355,90,0,0,
+AIT-ADS,0,other environments,REGION,model rejected,0.005,73,699.0,493.0,355,90,0,0,0.0
+AIT-ADS,0,same environment,RCC,no region,,56,186.0,44.0,355,90,9,0,
+AIT-ADS,0,same environment,RCC+,no region,,56,186.0,44.0,355,90,2,0,
+AIT-ADS,0,same environment,REGION,no region,,56,186.0,44.0,355,90,0,0,0.0
+AIT-ADS,1,other environments,RCC,model rejected,0.005,73,699.0,493.0,370,110,0,0,
+AIT-ADS,1,other environments,RCC+,model rejected,0.005,73,699.0,493.0,370,110,0,0,
+AIT-ADS,1,other environments,REGION,model rejected,0.005,73,699.0,493.0,370,110,0,0,0.0
+AIT-ADS,1,same environment,RCC,no region,,56,174.0,30.0,370,110,20,1,
+AIT-ADS,1,same environment,RCC+,no region,,56,174.0,30.0,370,110,2,0,
+AIT-ADS,1,same environment,REGION,no region,,56,174.0,30.0,370,110,0,0,0.0
+AIT-ADS,2,other environments,RCC,model rejected,0.005,73,699.0,493.0,325,75,0,0,
+AIT-ADS,2,other environments,RCC+,model rejected,0.005,73,699.0,493.0,325,75,0,0,
+AIT-ADS,2,other environments,REGION,model rejected,0.005,73,699.0,493.0,325,75,0,0,0.0
+AIT-ADS,2,same environment,RCC,model rejected,0.005,56,189.0,58.0,325,75,13,0,
+AIT-ADS,2,same environment,RCC+,model rejected,0.005,56,189.0,58.0,325,75,0,0,
+AIT-ADS,2,same environment,REGION,model rejected,0.005,56,189.0,58.0,325,75,0,0,0.0
+AIT-ADS,3,other environments,RCC,model rejected,0.005,73,699.0,493.0,355,90,0,0,
+AIT-ADS,3,other environments,RCC+,model rejected,0.005,73,699.0,493.0,355,90,0,0,
+AIT-ADS,3,other environments,REGION,model rejected,0.005,73,699.0,493.0,355,90,0,0,0.0
+AIT-ADS,3,same environment,RCC,valid,0.015,56,163.0,54.0,355,90,28,0,
+AIT-ADS,3,same environment,RCC+,valid,0.015,56,163.0,54.0,355,90,13,0,
+AIT-ADS,3,same environment,REGION,valid,0.015,56,163.0,54.0,355,90,0,0,0.0
+AIT-ADS,4,other environments,RCC,model rejected,0.005,73,699.0,493.0,325,80,0,0,
+AIT-ADS,4,other environments,RCC+,model rejected,0.005,73,699.0,493.0,325,80,0,0,
+AIT-ADS,4,other environments,REGION,model rejected,0.005,73,699.0,493.0,325,80,0,0,0.0
+AIT-ADS,4,same environment,RCC,no region,,56,155.0,48.0,325,80,13,0,
+AIT-ADS,4,same environment,RCC+,no region,,56,155.0,48.0,325,80,0,0,
+AIT-ADS,4,same environment,REGION,no region,,56,155.0,48.0,325,80,0,0,0.0
+AIT-ADS,5,other environments,RCC,model rejected,0.005,73,699.0,493.0,320,60,0,0,
+AIT-ADS,5,other environments,RCC+,model rejected,0.005,73,699.0,493.0,320,60,0,0,
+AIT-ADS,5,other environments,REGION,model rejected,0.005,73,699.0,493.0,320,60,0,0,0.0
+AIT-ADS,5,same environment,RCC,model rejected,0.005,56,182.0,72.0,320,60,4,0,
+AIT-ADS,5,same environment,RCC+,model rejected,0.005,56,182.0,72.0,320,60,0,0,
+AIT-ADS,5,same environment,REGION,model rejected,0.005,56,182.0,72.0,320,60,0,0,0.0
+AIT-ADS,6,other environments,RCC,model rejected,0.005,73,699.0,493.0,355,95,0,0,
+AIT-ADS,6,other environments,RCC+,model rejected,0.005,73,699.0,493.0,355,95,0,0,
+AIT-ADS,6,other environments,REGION,model rejected,0.005,73,699.0,493.0,355,95,0,0,0.0
+AIT-ADS,6,same environment,RCC,no region,,56,178.0,43.0,355,95,13,0,
+AIT-ADS,6,same environment,RCC+,no region,,56,178.0,43.0,355,95,0,0,
+AIT-ADS,6,same environment,REGION,no region,,56,178.0,43.0,355,95,0,0,0.0
+AIT-ADS,7,other environments,RCC,model rejected,0.005,73,699.0,493.0,325,75,0,0,
+AIT-ADS,7,other environments,RCC+,model rejected,0.005,73,699.0,493.0,325,75,0,0,
+AIT-ADS,7,other environments,REGION,model rejected,0.005,73,699.0,493.0,325,75,0,0,0.0
+AIT-ADS,7,same environment,RCC,valid,0.01,56,168.0,61.0,325,75,9,0,
+AIT-ADS,7,same environment,RCC+,valid,0.01,56,168.0,61.0,325,75,0,0,
+AIT-ADS,7,same environment,REGION,valid,0.01,56,168.0,61.0,325,75,0,0,0.0
+AIT-ADS,8,other environments,RCC,model rejected,0.005,73,699.0,493.0,305,45,0,0,
+AIT-ADS,8,other environments,RCC+,model rejected,0.005,73,699.0,493.0,305,45,0,0,
+AIT-ADS,8,other environments,REGION,model rejected,0.005,73,699.0,493.0,305,45,0,0,0.0
+AIT-ADS,8,same environment,RCC,model rejected,0.005,56,179.0,75.0,305,45,1,0,
+AIT-ADS,8,same environment,RCC+,model rejected,0.005,56,179.0,75.0,305,45,0,0,
+AIT-ADS,8,same environment,REGION,model rejected,0.005,56,179.0,75.0,305,45,0,0,0.0
+AIT-ADS,9,other environments,RCC,model rejected,0.005,73,699.0,493.0,335,75,0,0,
+AIT-ADS,9,other environments,RCC+,model rejected,0.005,73,699.0,493.0,335,75,0,0,
+AIT-ADS,9,other environments,REGION,model rejected,0.005,73,699.0,493.0,335,75,0,0,0.0
+AIT-ADS,9,same environment,RCC,valid,0.03,56,178.0,59.0,335,75,16,0,
+AIT-ADS,9,same environment,RCC+,valid,0.03,56,178.0,59.0,335,75,0,0,
+AIT-ADS,9,same environment,REGION,valid,0.03,56,178.0,59.0,335,75,0,0,0.0
+APT29,0,other environments,RCC,valid,0.01,174,463.0,289.0,610,35,0,0,
+APT29,0,other environments,RCC+,valid,0.01,174,463.0,289.0,610,35,0,0,
+APT29,0,other environments,REGION,valid,0.01,174,463.0,289.0,610,35,0,0,0.0
+APT29,0,same environment,RCC,no region,,5,282.0,287.0,610,35,0,0,
+APT29,0,same environment,RCC+,no region,,5,282.0,287.0,610,35,0,0,
+APT29,0,same environment,REGION,no region,,5,282.0,287.0,610,35,0,0,0.0
+APT29,1,other environments,RCC,valid,0.015,174,463.0,289.0,1175,475,0,0,
+APT29,1,other environments,RCC+,valid,0.015,174,463.0,289.0,1175,475,0,0,
+APT29,1,other environments,REGION,valid,0.015,174,463.0,289.0,1175,475,0,0,0.0
+APT29,1,same environment,RCC,no region,,5,212.0,60.0,1175,475,0,0,
+APT29,1,same environment,RCC+,no region,,5,212.0,60.0,1175,475,0,0,
+APT29,1,same environment,REGION,no region,,5,212.0,60.0,1175,475,0,0,0.0
+APT29,2,other environments,RCC,valid,0.015,174,463.0,289.0,1045,475,0,0,
+APT29,2,other environments,RCC+,valid,0.015,174,463.0,289.0,1045,475,0,0,
+APT29,2,other environments,REGION,valid,0.015,174,463.0,289.0,1045,475,0,0,0.0
+APT29,2,same environment,RCC,no region,,5,282.0,55.0,1045,475,0,0,
+APT29,2,same environment,RCC+,no region,,5,282.0,55.0,1045,475,0,0,
+APT29,2,same environment,REGION,no region,,5,282.0,55.0,1045,475,0,0,0.0
+APT29,3,other environments,RCC,valid,0.01,174,463.0,289.0,365,90,0,0,
+APT29,3,other environments,RCC+,valid,0.01,174,463.0,289.0,365,90,0,0,
+APT29,3,other environments,REGION,valid,0.01,174,463.0,289.0,365,90,0,0,0.0
+APT29,3,same environment,RCC,no region,,5,441.0,252.0,365,90,0,0,
+APT29,3,same environment,RCC+,no region,,5,441.0,252.0,365,90,0,0,
+APT29,3,same environment,REGION,no region,,5,441.0,252.0,365,90,0,0,0.0
+APT29,4,other environments,RCC,valid,0.015,174,463.0,289.0,1015,545,0,0,
+APT29,4,other environments,RCC+,valid,0.015,174,463.0,289.0,1015,545,0,0,
+APT29,4,other environments,REGION,valid,0.015,174,463.0,289.0,1015,545,0,0,0.0
+APT29,4,same environment,RCC,no region,,5,334.0,15.0,1015,545,0,0,
+APT29,4,same environment,RCC+,no region,,5,334.0,15.0,1015,545,0,0,
+APT29,4,same environment,REGION,no region,,5,334.0,15.0,1015,545,0,0,0.0
+APT29,5,other environments,RCC,valid,0.01,174,463.0,289.0,1130,490,0,0,
+APT29,5,other environments,RCC+,valid,0.01,174,463.0,289.0,1130,490,0,0,
+APT29,5,other environments,REGION,valid,0.01,174,463.0,289.0,1130,490,0,0,0.0
+APT29,5,same environment,RCC,no region,,5,245.0,45.0,1130,490,0,0,
+APT29,5,same environment,RCC+,no region,,5,245.0,45.0,1130,490,0,0,
+APT29,5,same environment,REGION,no region,,5,245.0,45.0,1130,490,0,0,0.0
+APT29,6,other environments,RCC,model rejected,0.005,174,463.0,289.0,930,480,0,0,
+APT29,6,other environments,RCC+,model rejected,0.005,174,463.0,289.0,930,480,0,0,
+APT29,6,other environments,REGION,model rejected,0.005,174,463.0,289.0,930,480,0,0,0.0
+APT29,6,same environment,RCC,no region,,5,338.0,50.0,930,480,0,0,
+APT29,6,same environment,RCC+,no region,,5,338.0,50.0,930,480,0,0,
+APT29,6,same environment,REGION,no region,,5,338.0,50.0,930,480,0,0,0.0
+APT29,7,other environments,RCC,valid,0.01,174,463.0,289.0,1115,475,0,0,
+APT29,7,other environments,RCC+,valid,0.01,174,463.0,289.0,1115,475,0,0,
+APT29,7,other environments,REGION,valid,0.01,174,463.0,289.0,1115,475,0,0,0.0
+APT29,7,same environment,RCC,no region,,5,243.0,60.0,1115,475,0,0,
+APT29,7,same environment,RCC+,no region,,5,243.0,60.0,1115,475,0,0,
+APT29,7,same environment,REGION,no region,,5,243.0,60.0,1115,475,0,0,0.0
+APT29,8,other environments,RCC,model rejected,0.005,174,463.0,289.0,520,105,0,0,
+APT29,8,other environments,RCC+,model rejected,0.005,174,463.0,289.0,520,105,0,0,
+APT29,8,other environments,REGION,model rejected,0.005,174,463.0,289.0,520,105,0,0,0.0
+APT29,8,same environment,RCC,no region,,5,365.0,247.0,520,105,0,0,
+APT29,8,same environment,RCC+,no region,,5,365.0,247.0,520,105,0,0,
+APT29,8,same environment,REGION,no region,,5,365.0,247.0,520,105,0,0,0.0
+APT29,9,other environments,RCC,model rejected,0.005,174,463.0,289.0,600,35,0,0,
+APT29,9,other environments,RCC+,model rejected,0.005,174,463.0,289.0,600,35,0,0,
+APT29,9,other environments,REGION,model rejected,0.005,174,463.0,289.0,600,35,0,0,0.0
+APT29,9,same environment,RCC,no region,,5,290.0,282.0,600,35,0,0,
+APT29,9,same environment,RCC+,no region,,5,290.0,282.0,600,35,0,0,
+APT29,9,same environment,REGION,no region,,5,290.0,282.0,600,35,0,0,0.0
+DEDALE,0,other environments,RCC,model rejected,0.005,137,1048.0,536.0,160,55,0,0,
+DEDALE,0,other environments,RCC+,model rejected,0.005,137,1048.0,536.0,160,55,0,0,
+DEDALE,0,other environments,REGION,model rejected,0.005,137,1048.0,536.0,160,55,0,0,0.0
+DEDALE,0,same environment,RCC,no region,,23,2.0,0.0,160,55,24,3,
+DEDALE,0,same environment,RCC+,no region,,23,2.0,0.0,160,55,12,1,
+DEDALE,0,same environment,REGION,no region,,23,2.0,0.0,160,55,0,0,0.0
+DEDALE,1,other environments,RCC,model rejected,0.005,137,1048.0,536.0,135,30,0,0,
+DEDALE,1,other environments,RCC+,model rejected,0.005,137,1048.0,536.0,135,30,0,0,
+DEDALE,1,other environments,REGION,model rejected,0.005,137,1048.0,536.0,135,30,0,0,0.0
+DEDALE,1,same environment,RCC,no region,,23,0.0,30.0,135,30,2,0,
+DEDALE,1,same environment,RCC+,no region,,23,0.0,30.0,135,30,0,0,
+DEDALE,1,same environment,REGION,no region,,23,0.0,30.0,135,30,0,0,0.0
+DEDALE,2,other environments,RCC,model rejected,0.005,137,1048.0,536.0,120,15,0,0,
+DEDALE,2,other environments,RCC+,model rejected,0.005,137,1048.0,536.0,120,15,0,0,
+DEDALE,2,other environments,REGION,model rejected,0.005,137,1048.0,536.0,120,15,0,0,0.0
+DEDALE,2,same environment,RCC,no region,,23,3.0,55.0,120,15,0,0,
+DEDALE,2,same environment,RCC+,no region,,23,3.0,55.0,120,15,0,0,
+DEDALE,2,same environment,REGION,no region,,23,3.0,55.0,120,15,0,0,0.0
+DEDALE,3,other environments,RCC,model rejected,0.005,137,1048.0,536.0,160,55,0,0,
+DEDALE,3,other environments,RCC+,model rejected,0.005,137,1048.0,536.0,160,55,0,0,
+DEDALE,3,other environments,REGION,model rejected,0.005,137,1048.0,536.0,160,55,0,0,0.0
+DEDALE,3,same environment,RCC,no region,,23,3.0,0.0,160,55,28,3,
+DEDALE,3,same environment,RCC+,no region,,23,3.0,0.0,160,55,15,1,
+DEDALE,3,same environment,REGION,no region,,23,3.0,0.0,160,55,0,0,0.0
+DEDALE,4,other environments,RCC,model rejected,0.005,137,1048.0,536.0,135,30,0,0,
+DEDALE,4,other environments,RCC+,model rejected,0.005,137,1048.0,536.0,135,30,0,0,
+DEDALE,4,other environments,REGION,model rejected,0.005,137,1048.0,536.0,135,30,0,0,0.0
+DEDALE,4,same environment,RCC,no region,,23,6.0,30.0,135,30,1,0,
+DEDALE,4,same environment,RCC+,no region,,23,6.0,30.0,135,30,0,0,
+DEDALE,4,same environment,REGION,no region,,23,6.0,30.0,135,30,0,0,0.0
+DEDALE,5,other environments,RCC,model rejected,0.005,137,1048.0,536.0,145,40,0,0,
+DEDALE,5,other environments,RCC+,model rejected,0.005,137,1048.0,536.0,145,40,0,0,
+DEDALE,5,other environments,REGION,model rejected,0.005,137,1048.0,536.0,145,40,0,0,0.0
+DEDALE,5,same environment,RCC,no region,,23,5.0,25.0,145,40,0,0,
+DEDALE,5,same environment,RCC+,no region,,23,5.0,25.0,145,40,0,0,
+DEDALE,5,same environment,REGION,no region,,23,5.0,25.0,145,40,0,0,0.0
+DEDALE,6,other environments,RCC,model rejected,0.005,137,1048.0,536.0,135,30,0,0,
+DEDALE,6,other environments,RCC+,model rejected,0.005,137,1048.0,536.0,135,30,0,0,
+DEDALE,6,other environments,REGION,model rejected,0.005,137,1048.0,536.0,135,30,0,0,0.0
+DEDALE,6,same environment,RCC,no region,,23,5.0,30.0,135,30,1,0,
+DEDALE,6,same environment,RCC+,no region,,23,5.0,30.0,135,30,0,0,
+DEDALE,6,same environment,REGION,no region,,23,5.0,30.0,135,30,0,0,0.0
+DEDALE,7,other environments,RCC,model rejected,0.005,137,1048.0,536.0,150,45,0,0,
+DEDALE,7,other environments,RCC+,model rejected,0.005,137,1048.0,536.0,150,45,0,0,
+DEDALE,7,other environments,REGION,model rejected,0.005,137,1048.0,536.0,150,45,0,0,0.0
+DEDALE,7,same environment,RCC,no region,,23,0.0,25.0,150,45,0,0,
+DEDALE,7,same environment,RCC+,no region,,23,0.0,25.0,150,45,0,0,
+DEDALE,7,same environment,REGION,no region,,23,0.0,25.0,150,45,0,0,0.0
+DEDALE,8,other environments,RCC,model rejected,0.005,137,1048.0,536.0,120,15,0,0,
+DEDALE,8,other environments,RCC+,model rejected,0.005,137,1048.0,536.0,120,15,0,0,
+DEDALE,8,other environments,REGION,model rejected,0.005,137,1048.0,536.0,120,15,0,0,0.0
+DEDALE,8,same environment,RCC,no region,,23,5.0,55.0,120,15,0,0,
+DEDALE,8,same environment,RCC+,no region,,23,5.0,55.0,120,15,0,0,
+DEDALE,8,same environment,REGION,no region,,23,5.0,55.0,120,15,0,0,0.0
+DEDALE,9,other environments,RCC,model rejected,0.005,137,1048.0,536.0,160,55,0,0,
+DEDALE,9,other environments,RCC+,model rejected,0.005,137,1048.0,536.0,160,55,0,0,
+DEDALE,9,other environments,REGION,model rejected,0.005,137,1048.0,536.0,160,55,0,0,0.0
+DEDALE,9,same environment,RCC,no region,,23,5.0,0.0,160,55,23,3,
+DEDALE,9,same environment,RCC+,no region,,23,5.0,0.0,160,55,14,1,
+DEDALE,9,same environment,REGION,no region,,23,5.0,0.0,160,55,0,0,0.0
+SOCBED,0,other environments,RCC,model rejected,0.005,165,958.0,455.0,130,50,1,0,
+SOCBED,0,other environments,RCC+,model rejected,0.005,165,958.0,455.0,130,50,0,0,
+SOCBED,0,other environments,REGION,model rejected,0.005,165,958.0,455.0,130,50,0,0,0.0
+SOCBED,0,same environment,RCC,no region,,9,82.0,102.0,130,50,0,0,
+SOCBED,0,same environment,RCC+,no region,,9,82.0,102.0,130,50,0,0,
+SOCBED,0,same environment,REGION,no region,,9,82.0,102.0,130,50,0,0,0.0
+SOCBED,1,other environments,RCC,model rejected,0.005,165,958.0,455.0,255,95,0,0,
+SOCBED,1,other environments,RCC+,model rejected,0.005,165,958.0,455.0,255,95,0,0,
+SOCBED,1,other environments,REGION,model rejected,0.005,165,958.0,455.0,255,95,0,0,0.0
+SOCBED,1,same environment,RCC,no region,,9,54.0,91.0,255,95,0,0,
+SOCBED,1,same environment,RCC+,no region,,9,54.0,91.0,255,95,0,0,
+SOCBED,1,same environment,REGION,no region,,9,54.0,91.0,255,95,0,0,0.0
+SOCBED,2,other environments,RCC,model rejected,0.005,165,958.0,455.0,285,175,1,1,
+SOCBED,2,other environments,RCC+,model rejected,0.005,165,958.0,455.0,285,175,0,0,
+SOCBED,2,other environments,REGION,model rejected,0.005,165,958.0,455.0,285,175,0,0,0.0
+SOCBED,2,same environment,RCC,no region,,9,65.0,38.0,285,175,0,0,
+SOCBED,2,same environment,RCC+,no region,,9,65.0,38.0,285,175,0,0,
+SOCBED,2,same environment,REGION,no region,,9,65.0,38.0,285,175,0,0,0.0
+SOCBED,3,other environments,RCC,model rejected,0.005,165,958.0,455.0,190,65,1,0,
+SOCBED,3,other environments,RCC+,model rejected,0.005,165,958.0,455.0,190,65,0,0,
+SOCBED,3,other environments,REGION,model rejected,0.005,165,958.0,455.0,190,65,0,0,0.0
+SOCBED,3,same environment,RCC,no region,,9,72.0,95.0,190,65,0,0,
+SOCBED,3,same environment,RCC+,no region,,9,72.0,95.0,190,65,0,0,
+SOCBED,3,same environment,REGION,no region,,9,72.0,95.0,190,65,0,0,0.0
+SOCBED,4,other environments,RCC,model rejected,0.005,165,958.0,455.0,210,135,2,1,
+SOCBED,4,other environments,RCC+,model rejected,0.005,165,958.0,455.0,210,135,0,0,
+SOCBED,4,other environments,REGION,model rejected,0.005,165,958.0,455.0,210,135,0,0,0.0
+SOCBED,4,same environment,RCC,no region,,9,69.0,52.0,210,135,0,0,
+SOCBED,4,same environment,RCC+,no region,,9,69.0,52.0,210,135,0,0,
+SOCBED,4,same environment,REGION,no region,,9,69.0,52.0,210,135,0,0,0.0
+SOCBED,5,other environments,RCC,model rejected,0.005,165,958.0,455.0,265,175,2,1,
+SOCBED,5,other environments,RCC+,model rejected,0.005,165,958.0,455.0,265,175,0,0,
+SOCBED,5,other environments,REGION,model rejected,0.005,165,958.0,455.0,265,175,0,0,0.0
+SOCBED,5,same environment,RCC,no region,,9,54.0,38.0,265,175,0,0,
+SOCBED,5,same environment,RCC+,no region,,9,54.0,38.0,265,175,0,0,
+SOCBED,5,same environment,REGION,no region,,9,54.0,38.0,265,175,0,0,0.0
+SOCBED,6,other environments,RCC,model rejected,0.005,165,958.0,455.0,260,145,2,1,
+SOCBED,6,other environments,RCC+,model rejected,0.005,165,958.0,455.0,260,145,0,0,
+SOCBED,6,other environments,REGION,model rejected,0.005,165,958.0,455.0,260,145,0,0,0.0
+SOCBED,6,same environment,RCC,no region,,9,61.0,48.0,260,145,0,0,
+SOCBED,6,same environment,RCC+,no region,,9,61.0,48.0,260,145,0,0,
+SOCBED,6,same environment,REGION,no region,,9,61.0,48.0,260,145,0,0,0.0
+SOCBED,7,other environments,RCC,model rejected,0.005,165,958.0,455.0,300,185,1,1,
+SOCBED,7,other environments,RCC+,model rejected,0.005,165,958.0,455.0,300,185,0,0,
+SOCBED,7,other environments,REGION,model rejected,0.005,165,958.0,455.0,300,185,0,0,0.0
+SOCBED,7,same environment,RCC,no region,,9,64.0,34.0,300,185,0,0,
+SOCBED,7,same environment,RCC+,no region,,9,64.0,34.0,300,185,0,0,
+SOCBED,7,same environment,REGION,no region,,9,64.0,34.0,300,185,0,0,0.0
+SOCBED,8,other environments,RCC,model rejected,0.005,165,958.0,455.0,285,140,1,1,
+SOCBED,8,other environments,RCC+,model rejected,0.005,165,958.0,455.0,285,140,0,0,
+SOCBED,8,other environments,REGION,model rejected,0.005,165,958.0,455.0,285,140,0,0,0.0
+SOCBED,8,same environment,RCC,no region,,9,44.0,56.0,285,140,0,0,
+SOCBED,8,same environment,RCC+,no region,,9,44.0,56.0,285,140,0,0,
+SOCBED,8,same environment,REGION,no region,,9,44.0,56.0,285,140,0,0,0.0
+SOCBED,9,other environments,RCC,model rejected,0.005,165,958.0,455.0,210,90,1,0,
+SOCBED,9,other environments,RCC+,model rejected,0.005,165,958.0,455.0,210,90,0,0,
+SOCBED,9,other environments,REGION,model rejected,0.005,165,958.0,455.0,210,90,0,0,0.0
+SOCBED,9,same environment,RCC,no region,,9,59.0,85.0,210,90,0,0,
+SOCBED,9,same environment,RCC+,no region,,9,59.0,85.0,210,90,0,0,
+SOCBED,9,same environment,REGION,no region,,9,59.0,85.0,210,90,0,0,0.0

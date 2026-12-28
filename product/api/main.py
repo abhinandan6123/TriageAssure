@@ -1,8 +1,9 @@
 from __future__ import annotations
 
-import csv
 from pathlib import Path
+from urllib.parse import quote
 from typing import Any
+import csv
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
@@ -10,144 +11,128 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
 ROOT = Path(__file__).resolve().parents[2]
-METRICS = ROOT / "results" / "metrics"
+RESULTS = ROOT / "results"
+METRICS = RESULTS / "metrics"
+FIGURES = RESULTS / "figures"
+OUTPUTS = RESULTS / "submitted_outputs"
+ARCHIVES = RESULTS / "submitted_archives"
 WEB = Path(__file__).resolve().parents[1] / "web"
-SUBMITTED = ROOT / "results" / "submitted_archives"
 
 app = FastAPI(
     title="TriageAssure Research Console",
-    version="1.1.0",
-    description="Research dashboard for robust alert closure under redundant evidence and uncertain provenance.",
+    version="1.2.0",
+    description="Read-only research observability console for RCC and AP-RDC evidence.",
 )
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
     allow_methods=["GET"],
-    allow_headers=["*"],
+    allow_headers=["GET"],
 )
 
 STAGE_MAP = {
-    "Core simulation": ["exp1", "exp2", "exp3", "exp6", "exp9", "exp10"],
+    "Core simulation": ["exp1", "exp2", "exp3", "exp5", "exp5b", "exp6", "exp9", "exp10"],
     "Real-alert transfer": ["exp7"],
-    "AP-RDC studies": ["exp11", "exp12", "exp13b", "exp14", "exp15"],
-    "Estimator and investigators": ["exp16", "exp17"],
+    "AP-RDC studies": ["exp11", "exp11b", "exp12", "exp13", "exp13b", "exp14", "exp15"],
+    "Estimator and investigators": ["exp16", "exp17", "exp17llm"],
     "Calibration and certification": ["exp18", "exp19", "exp20", "exp21", "exp22"],
+    "Additional submitted evidence": ["exp4", "exp8"],
 }
 
-
-def read_csv(name: str, limit: int = 20) -> list[dict[str, Any]]:
-    path = METRICS / name
-    if not path.is_file():
+def files_under(folder: Path, suffixes: tuple[str, ...] | None = None) -> list[Path]:
+    if not folder.is_dir():
         return []
-    try:
-        with path.open(newline="", encoding="utf-8") as stream:
-            return list(csv.DictReader(stream))[:limit]
-    except (OSError, UnicodeError, csv.Error):
-        return []
+    found = [p for p in folder.rglob("*") if p.is_file()]
+    if suffixes:
+        found = [p for p in found if p.name.lower().endswith(suffixes)]
+    return sorted(found, key=lambda p: p.relative_to(folder).as_posix().lower())
 
+def record(path: Path, base: Path, category: str) -> dict[str, Any]:
+    rel = path.relative_to(base).as_posix()
+    return {
+        "name": path.name,
+        "path": rel,
+        "category": category,
+        "size_bytes": path.stat().st_size,
+        "download_url": f"/api/evidence/{category}/{quote(rel, safe='/')}",
+    }
 
-def metric_files() -> list[Path]:
-    if not METRICS.is_dir():
-        return []
-    return sorted([*METRICS.glob("*.csv"), *METRICS.glob("*.csv.gz")])
-
-
-def submitted_archives() -> list[str]:
-    if not SUBMITTED.is_dir():
-        return []
-    return sorted(path.name for path in SUBMITTED.iterdir() if path.is_file())
-
+def safe_file(base: Path, relative: str) -> Path:
+    target = (base / relative).resolve()
+    if base.resolve() not in target.parents or not target.is_file():
+        raise HTTPException(404, "Evidence file not found")
+    return target
 
 @app.get("/api/health")
 def health():
     return {"status": "ok", "service": "triageassure-api", "version": app.version}
 
-
 @app.get("/api/overview")
 def overview():
-    files = metric_files()
+    metrics = files_under(METRICS, (".csv", ".csv.gz", ".json"))
+    outputs = files_under(OUTPUTS)
+    figures = files_under(FIGURES, (".png", ".pdf", ".svg"))
+    archives = files_under(ARCHIVES, (".zip",))
     return {
         "project": "TriageAssure",
         "method": "Robust Component Closure (RCC) / AP-RDC",
-        "metric_files": len(files),
-        "metric_bytes": sum(path.stat().st_size for path in files),
-        "submitted_archives": len(submitted_archives()),
-        "research_status": {
-            "cpu_experiments": "Completed",
-            "experiment_4": "Completed",
-            "experiment_8": "Completed",
-            "experiment_17llm": "Completed",
-            "project": "Completed",
-        },
+        "metric_files": len(metrics),
+        "evidence_files": len(outputs),
+        "figure_files": len(figures),
+        "submitted_archives": len(archives),
+        "project_status": "Completed",
+        "scope": "Read-only research observability console; not a production SOC or hosted LLM inference service.",
     }
-
 
 @app.get("/api/experiments")
 def experiments():
+    metric_paths = files_under(METRICS, (".csv", ".csv.gz", ".json"))
+    output_paths = files_under(OUTPUTS)
     rows = []
     for group, stages in STAGE_MAP.items():
         for stage in stages:
-            hits = [path.name for path in METRICS.glob(stage + "*.csv*")] if METRICS.is_dir() else []
+            prefix = stage.lower()
+            hits = [record(p, METRICS, "metrics") for p in metric_paths if p.name.lower().startswith(prefix)]
+            hits += [record(p, OUTPUTS, "outputs") for p in output_paths if prefix in p.as_posix().lower()]
             rows.append({
                 "group": group,
                 "stage": stage,
-                "evidence_files": hits[:8],
+                "evidence_files": hits,
                 "has_existing_output": bool(hits),
                 "status": "Completed",
             })
-
-    archives = submitted_archives()
-    rows.extend([
-        {
-            "group": "Real language-model experiments",
-            "stage": "exp8",
-            "evidence_files": [name for name in archives if "exp8" in name.lower()],
-            "has_existing_output": True,
-            "status": "Completed",
-        },
-        {
-            "group": "Real language-model experiments",
-            "stage": "exp17llm",
-            "evidence_files": [name for name in archives if "17llm" in name.lower() or "exp17" in name.lower()],
-            "has_existing_output": True,
-            "status": "Completed",
-        },
-        {
-            "group": "Optional real-alert extension",
-            "stage": "exp4",
-            "evidence_files": [name for name in archives if "exp4" in name.lower()],
-            "has_existing_output": True,
-            "status": "Completed",
-        },
-    ])
     return {"experiments": rows}
-
 
 @app.get("/api/metrics")
 def metrics():
-    preferred = [
-        "exp9_agent.csv", "exp10_replicates.csv", "exp7_quality.csv",
-        "exp11b_summary.csv", "exp16_bias.csv", "exp17_summary.csv",
-        "exp18_coverage.csv", "exp21_summary.csv",
-    ]
-    files = metric_files()
+    metric_paths = files_under(METRICS, (".csv", ".csv.gz", ".json"))
+    output_paths = files_under(OUTPUTS)
+    figure_paths = files_under(FIGURES, (".png", ".pdf", ".svg"))
+    archives = files_under(ARCHIVES, (".zip",))
     return {
-        "files": {name: read_csv(name, 12) for name in preferred},
-        "available": [path.name for path in files],
-        "submitted_archives": submitted_archives(),
+        "artifacts": [record(p, METRICS, "metrics") for p in metric_paths],
+        "submitted_outputs": [record(p, OUTPUTS, "outputs") for p in output_paths],
+        "figures": [record(p, FIGURES, "figures") for p in figure_paths],
+        "submitted_archives": [
+            {"name": p.name, "size_bytes": p.stat().st_size,
+             "download_url": f"/api/archive/{quote(p.name, safe='')}"}
+            for p in archives
+        ],
     }
 
+@app.get("/api/evidence/{category}/{file_path:path}")
+def evidence(category: str, file_path: str):
+    bases = {"metrics": METRICS, "outputs": OUTPUTS, "figures": FIGURES}
+    if category not in bases:
+        raise HTTPException(400, "Invalid evidence category")
+    path = safe_file(bases[category], file_path)
+    return FileResponse(path, filename=path.name)
 
-@app.get("/api/metric-file/{filename}")
-def metric_file(filename: str):
-    if "/" in filename or "\\" in filename or not (
-        filename.endswith(".csv") or filename.endswith(".csv.gz")
-    ):
-        raise HTTPException(400, "Invalid metric filename")
-    path = METRICS / filename
-    if not path.is_file():
-        raise HTTPException(404, "Metric file not found")
-    return FileResponse(path, filename=filename)
-
+@app.get("/api/archive/{filename}")
+def archive(filename: str):
+    if "/" in filename or "\\\\" in filename or not filename.lower().endswith(".zip"):
+        raise HTTPException(400, "Invalid archive filename")
+    path = safe_file(ARCHIVES, filename)
+    return FileResponse(path, filename=path.name, media_type="application/zip")
 
 app.mount("/", StaticFiles(directory=WEB, html=True), name="web")

@@ -1,0 +1,14 @@
+{
+ "replicates": 20,
+ "coherence_error_without_recalibration_max": 1.4432899320127035e-15,
+ "smallest_value_without_recalibration": -1.7763568394002505e-15,
+ "error_mean": 0.0021775348367958163,
+ "error_p99": 0.009339635617381391,
+ "error_max": 0.018511725154573555,
+ "share_of_negative_values": 0.3780547479546664,
+ "most_negative_value": -0.013047286945064296,
+ "platt_slope_range": [
+  0.8115884796289946,
+  1.0591188009278387
+ ]
+}

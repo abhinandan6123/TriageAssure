@@ -1,0 +1,4 @@
+model,arm,item,k,no_new
+L1,plain,0,1,False
+L1,plain,0,2,True
+L2,ledger,0,1,False

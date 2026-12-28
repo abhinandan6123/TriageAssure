@@ -26,8 +26,8 @@
       <div class="hero-art"><div class="orbit o1"></div><div class="orbit o2"></div><div class="node n1">E₁</div><div class="node n2">E₂</div><div class="node n3">E₃</div><div class="node n4">E₄</div><div class="core">RCC</div><div class="linkline l1"></div><div class="linkline l2"></div></div>
     </section>
     <section class="stats" id="overview">
-      <article class="stat"><span>Metric artifacts</span><strong id="metricCount">—</strong><small>CSV / compressed result files</small></article>
-      <article class="stat"><span>Research method</span><strong>RCC +</strong><small>AP-RDC provenance-aware closure</small></article>
+      <article class="stat"><span>Metric &amp; decision artifacts</span><strong id="metricCount">—</strong><small>CSV, JSON and compressed result files</small></article>
+      <article class="stat"><span>Submitted evidence</span><strong id="evidenceCountTop">—</strong><small>Extracted experiment output files</small></article>
       <article class="stat"><span>API status</span><strong class="green" id="apiStatus">Checking</strong><small>FastAPI service health</small></article>
       <article class="stat"><span>Project status</span><strong class="green">Completed</strong><small>Research and experiment work</small></article>
     </section>
@@ -36,8 +36,8 @@
       <div class="tablewrap"><table><thead><tr><th>Study</th><th>Stage</th><th>Artifact evidence</th><th>Status</th></tr></thead><tbody id="experimentRows"><tr><td colspan="4">Loading experiment registry…</td></tr></tbody></table></div>
     </section>
     <section class="section" id="evidence">
-      <div class="sectionhead"><div><div class="eyebrow">RESULT EXPLORER</div><h3>Available result artifacts</h3><p>Browse metric files and submitted experiment archives.</p></div></div>
-      <div id="fileGrid" class="filegrid"></div>
+      <div class="sectionhead"><div><div class="eyebrow">RESULT EXPLORER</div><h3>Evidence library</h3><p>Search metric outputs, original experiment files, figures and submitted ZIP archives.</p></div></div>
+      <div class="evidence-toolbar"><input id="evidenceSearch" type="search" placeholder="Search evidence files…" aria-label="Search evidence files"><span id="evidenceCount" class="muted"></span></div><div id="archiveGrid" class="archivegrid"></div><div id="fileGrid" class="filegrid"></div>
     </section>
     <footer><span>TRIAGEASSURE · RESEARCH CONSOLE</span><span>Research outputs support academic analysis, not production security decisions.</span></footer>
   </main>

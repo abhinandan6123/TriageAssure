@@ -1,0 +1,2 @@
+{"model": "L1", "design": "react", "arena": "sim", "case": 0, "y": 0, "messages": [{"role": "user", "content": "Review the recorded evidence."}, {"role": "assistant", "content": ""}]}
+{"model": "L2", "design": "verified", "arena": "real", "case": 1001, "y": 1, "messages": [{"role": "user", "content": "Review the recorded evidence."}, {"role": "assistant", "content": ""}]}

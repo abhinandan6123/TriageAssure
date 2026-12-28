@@ -1,0 +1,40 @@
+# Push this submission-ready repository to GitHub
+
+This ZIP contains the repository files but intentionally does not contain a `.git` directory or credentials.
+
+## Recommended safe workflow (Windows)
+
+1. Extract `TriageAssure_Submission_Ready.zip` to a new folder, for example `G:\TriageAssure_Submission_Ready`.
+2. Open Git Bash in that extracted folder.
+3. Confirm this is the intended project root:
+   ```
+   ls
+   git status
+   ```
+   It will not be a Git repository yet because `.git` is intentionally excluded.
+4. If updating the existing GitHub repository, back up your current local clone first. Copy the contents of this extracted folder into the existing clone's root, merging folders. **Do not overwrite or delete the clone's `.git` directory.**
+5. From the existing clone root, inspect:
+   ```
+   git status --short
+   git check-ignore -v results/metrics/exp4_real_summary.csv
+   git check-ignore -v results/submitted_archives/exp4_real_results.zip
+   ```
+   The two evidence paths should not be ignored.
+6. Stage and review the exact changes:
+   ```
+   git add -A
+   git status
+   ```
+7. Commit and push:
+   ```
+   git commit -m "Prepare TriageAssure final research and evidence submission"
+   git push origin main
+   ```
+
+Do not push `.env` files, API tokens, model weights or private datasets. The updated `.gitignore` excludes local secrets and model checkpoints while allowing the curated metrics and submitted evidence archives to be versioned.
+
+After pushing, confirm the Render deployment completes. Test `/api/health`, `/api/overview`, `/api/metrics`, one evidence-file link and one ZIP download. See `DEPLOYMENT.md`.
+
+## Important scope note
+
+The included Render app is the FastAPI research dashboard. It is not a deployed GPU LLM inference endpoint. See `MODEL_DEPLOYMENT.md` before describing model hosting.

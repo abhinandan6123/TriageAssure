@@ -1,0 +1,9 @@
+scenario,delta_needed,rule_judged,attack_share,share_high,closure_rate,verdict
+S0 as trained,0.3983769951612892,not covered by a tested allowance,,,,not covered
+S1 attacks look benign more often (channel),2.044647730210076,not covered by a tested allowance,,,,not covered
+S2 stealthier attacks (theta 0.70),0.771000985228242,not covered by a tested allowance,,,,not covered
+S3 stronger dependence (rho 0.95),0.9499152602613216,not covered by a tested allowance,,,,not covered
+S4 dependence differs by source,,not covered by a tested allowance,,,,not covered
+S5 prevalence 0.5,0.4213134720056493,"AP-RDC, prior 0.5",0.017027863777089782,0.026294836123410457,0.040375,pass
+"S6 redundant attacks, diverse benign",0.320914223622919,"AP-RDC, threat allowance",0.0064995357474466105,0.007952377534061238,0.30290625,pass
+S7 decoys (theta 0.56),1.0251598091981775,not covered by a tested allowance,,,,not covered

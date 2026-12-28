@@ -1,0 +1,2 @@
+{"model": "L1", "arm": "plain", "env": "", "case": 1001, "transcript": {"queries": ["recent activity", "process lineage"], "answers": ["benign event", "repeat of previously observed event"]}}
+{"model": "L2", "arm": "ledger", "env": "", "case": 1002, "transcript": {"queries": ["authentication events", "network connections"], "answers": ["benign event", "malicious indication"]}}

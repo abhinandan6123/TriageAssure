@@ -1,0 +1,41 @@
+{
+ "C1_COVERAGE": {
+  "pass": true,
+  "cells": 10,
+  "cells_reaching_95": 10,
+  "lowest": 0.95,
+  "highest": 0.9875,
+  "pooled": 0.9716666666666667
+ },
+ "C2_CONDITIONAL": {
+  "pass": false,
+  "by_campaigns": {
+   "60": 0.8942,
+   "120": 0.8531,
+   "250": 1.0,
+   "500": 1.0,
+   "1000": 1.0
+  }
+ },
+ "C3_VIOLATIONS": {
+  "pass": true,
+  "largest": 0.010309278350515464,
+  "largest_over_all_alerts": 0.00016666666666666666
+ },
+ "C4_SAFETY": {
+  "pass": false,
+  "worst_upper": 0.040229885057471264
+ },
+ "C5_USEFUL": {
+  "pass": false,
+  "ratio_exp19_at_500": 0.4638403990024938,
+  "ratio_exp20_matched_worlds": 0.5355329949238579
+ },
+ "C6_OPTIMISER": {
+  "pass": true,
+  "invalid": 0,
+  "runs": 180,
+  "node_limit_share_exp19": 0.0009178990311065783,
+  "finite_set_below_continuous": 0.6815495677524859
+ }
+}

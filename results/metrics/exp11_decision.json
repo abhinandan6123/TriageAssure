@@ -1,0 +1,33 @@
+{
+  "A1_SAFE": {
+    "pass": true,
+    "conditions_with_upper_limit_at_most_tau": 24,
+    "conditions_with_estimate_at_most_tau": 24,
+    "of": 24,
+    "worst_estimate": 0.02689075630252101,
+    "worst_upper": 0.03249020511416143
+  },
+  "A2_MORE_USEFUL": {
+    "pass": false,
+    "conditions_above_RCC": 20,
+    "mean_ratio": 1.161675054351137,
+    "min_ratio": 0.8137309292649099,
+    "max_ratio": 1.3443849279645363,
+    "mean_ratio_to_RCC+": 1.6675121778370616
+  },
+  "A3_ADAPTIVE": {
+    "pass": true,
+    "worst_estimate": 0.023071852340145024,
+    "worst_upper": 0.02699548316645126
+  },
+  "A4_ALLOWANCE": {
+    "pass": 2,
+    "not covered": 6
+  },
+  "A5_AUDIT": {
+    "pass": true,
+    "unsafe_rules": 21,
+    "false_releases": 6,
+    "replicates": 840
+  }
+}

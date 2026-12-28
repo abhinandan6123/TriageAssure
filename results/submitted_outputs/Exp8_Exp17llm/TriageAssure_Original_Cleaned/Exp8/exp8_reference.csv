@@ -1,0 +1,10 @@
+item,method,repeats,cluster,p
+0,M0,0,|demo-host|490000,18.0
+0,M0,4,|demo-host|490000,18.0
+0,M0,8,|demo-host|490000,18.0
+0,DEDUP,0,|demo-host|490000,16.0
+0,DEDUP,4,|demo-host|490000,16.0
+0,DEDUP,8,|demo-host|490000,16.0
+0,RCC,0,|demo-host|490000,14.0
+0,RCC,4,|demo-host|490000,14.0
+0,RCC,8,|demo-host|490000,14.0

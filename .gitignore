@@ -21,7 +21,7 @@ env/
 .DS_Store
 Thumbs.db
 
-# Generated outputs and local data
+# Generated local data
 *.log
 *.tmp
 *.cache
@@ -29,12 +29,17 @@ Thumbs.db
 *.sqlite
 *.db
 
-# Model weights / checkpoints / archives
+# Model weights and local checkpoints stay out of Git
 *.pt
 *.pth
 *.bin
 *.safetensors
-*.zip
 checkpoints/
+
+# Research evidence is intentionally versioned in this submission.
+# Re-include curated metrics, figures, and submitted evidence archives.
 results/metrics/*
-!results/metrics/.gitkeep
+!results/metrics/
+!results/metrics/**
+results/submitted_archives/*.zip
+!results/submitted_archives/README.md
