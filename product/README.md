@@ -1,31 +1,24 @@
-# TriageAssure Research Console
+# TriageAssure Product Services
 
-FastAPI backend and responsive static dashboard for inspecting submitted TriageAssure research artifacts.
+This service serves two experiences from one FastAPI application:
+
+- `/` — read-only research observability console.
+- `/workspace` — interactive AI-assisted SOC analyst workspace prototype.
+- `/docs` — API documentation.
+
+## Workspace capabilities
+Incident intake and persistence, transparent demo triage, coordinated specialist-agent workflow, optional OpenAI-compatible LLM assistance, analyst decision recording and audit history. Existing research artifacts remain available through the research console.
 
 ## Local run
-
 ```bash
 python -m pip install -r product/requirements.txt
-python -m uvicorn product.api.main:app --host 127.0.0.1 --port 8000
+python -m uvicorn product.api.main:app --reload
 ```
 
-Open http://127.0.0.1:8000. API docs: http://127.0.0.1:8000/docs.
+## LLM configuration
+Configure `TRIAGEASSURE_LLM_BASE_URL`, `TRIAGEASSURE_LLM_API_KEY`, and `TRIAGEASSURE_LLM_MODEL` as server-side environment variables. The key must never be committed or exposed to the browser. Without these values, the application runs in deterministic demo mode.
 
-## API routes
+## Deployment limitations
+The demo uses SQLite at `/tmp/triageassure_workspace.db` by default. This is suitable for local development, not durable production persistence on an ephemeral host. Configure a persistent managed database or durable disk before relying on records. Authentication, RBAC, tenant isolation, rate limits, monitoring, backups and a security review are required before handling real customer alerts. No live SIEM/EDR connectors or response execution are enabled.
 
-- `GET /api/health`
-- `GET /api/overview`
-- `GET /api/experiments`
-- `GET /api/metrics`
-- `GET /api/evidence/{category}/{path}` for `metrics`, `outputs` or `figures`
-- `GET /api/archive/{filename}` for original submitted ZIPs
-
-The API only serves files from the designated results folders and rejects path traversal. It is intended for a read-only research demo.
-
-## Scope
-
-This is not a production SOC platform or a hosted LLM inference service. It does not ingest live SIEM events, authenticate analysts, persist cases, provide tenant isolation or execute response actions. LLM experiment execution remains in the research runner workflows and requires separate model/runtime resources.
-
-## Production hardening
-
-Before handling sensitive data or production traffic, add authentication/SSO, authorization, tenant isolation, audit logging, secure headers, rate limits, secret management, persistent storage, monitoring, backups and a security review.
+The demo risk score is a transparent heuristic, not a calibrated probability. The application does not issue RCC/AP-RDC certificates until the fitted model and required typed observations, provenance graphs and calibration inputs are explicitly integrated and validated.

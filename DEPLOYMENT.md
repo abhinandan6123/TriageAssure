@@ -42,3 +42,7 @@ Those workflows require compatible model weights, data, model/provider access an
 ## Production limitations
 
 The console is not a production SOC service. Before exposing sensitive operational data, implement authentication, authorization, tenant isolation, audit logging, rate limiting, secure headers, monitoring, backup/retention policies and a security review.
+
+
+## AI SOC Workspace
+The same FastAPI service also serves the interactive workspace at `/workspace` and workspace APIs under `/api/workspace`. Configure the optional LLM provider using server-side environment variables `TRIAGEASSURE_LLM_BASE_URL`, `TRIAGEASSURE_LLM_API_KEY`, and `TRIAGEASSURE_LLM_MODEL`. Do not commit credentials. The default SQLite path is `/tmp/triageassure_workspace.db`; data on ephemeral hosts may be lost on restart/redeploy. Use a managed persistent database before relying on production records. This release is a prototype: no live SIEM/EDR connector or response execution is enabled, and its demo risk heuristic is not an RCC/AP-RDC certificate.

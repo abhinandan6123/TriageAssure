@@ -4,7 +4,7 @@
 
 TriageAssure is an academic research prototype for security-alert triage. It studies how redundant observations and uncertain evidence provenance affect alert closure, with **Robust Component Closure (RCC)** and **AP-RDC** as the central research framework.
 
-This repository contains the research implementation, experiment configurations and runners, automated tests, submitted result archives, curated metric outputs, figures, documentation, and a FastAPI-based read-only research console.
+This repository contains the research implementation, experiment configurations and runners, automated tests, submitted result archives, curated metric outputs, figures, documentation, a FastAPI-based read-only research console, and an interactive AI-assisted SOC workspace prototype.
 
 > **Project status: Completed (owner-confirmed).** This is a research-code and evidence repository, not a production Security Operations Center (SOC) product. The web console visualizes submitted research artifacts; it does not ingest live SIEM telemetry or execute incident-response actions.
 
@@ -21,7 +21,7 @@ This repository contains the research implementation, experiment configurations 
 | `results/submitted_archives/` | Original submitted experiment ZIP archives |
 | `results/submitted_outputs/` | Extracted copies of submitted archive contents, preserving source paths |
 | `results/figures/` | Research diagrams and experiment figures, including Exp4, Exp8 and Exp17llm evidence summaries |
-| `product/` | FastAPI research API and responsive dashboard |
+| `product/` | FastAPI research API, research dashboard, and interactive AI-assisted SOC workspace prototype |
 | `render.yaml` | Render deployment blueprint for the research console |
 
 ## Quick start — research environment
@@ -37,6 +37,15 @@ python run_all.py --smoke
 ```
 
 Read [`documentation/EXECUTION_GUIDE.md`](documentation/EXECUTION_GUIDE.md) before running a full experiment. Full stages can require external datasets, model downloads, long CPU/GPU runs and substantial storage. Keep frozen configurations and seeds unchanged when reproducing reported results; record deviations explicitly.
+
+## Quick start — product workspace
+
+```bash
+python -m pip install -r product/requirements.txt
+python -m uvicorn product.api.main:app --host 127.0.0.1 --port 8000
+```
+
+Open `http://127.0.0.1:8000/workspace` for the interactive analyst workspace, `http://127.0.0.1:8000` for the research console, and `/docs` for API documentation. The workspace supports incident creation, transparent demo triage, coordinated specialist-agent workflow, optional OpenAI-compatible LLM assistance, analyst decision recording and audit history. See [`product/workspace/README.md`](product/workspace/README.md) for configuration and limitations.
 
 ## Quick start — research console
 
@@ -83,7 +92,7 @@ An experiment being marked **Completed** means its project work was closed out. 
 - Submitted archives are retained byte-for-byte; extracted copies are provided for convenience.
 - Existing result files are distinguished from fresh reproduction performed during packaging.
 - Experiment outcomes and project-completion status are separate.
-- The web console is a read-only research observability tool, not a production SOC platform.
+- The research console remains a read-only research observability tool. The new analyst workspace is an interactive product prototype, not yet a production SOC platform.
 - A manuscript source file is not included in this repository snapshot; the submission dossier and supporting research documentation are included. Final paper submission still requires the responsible author/guide's review and approval.
 
 ## Citation and authorship

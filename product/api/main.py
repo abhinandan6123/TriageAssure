@@ -7,7 +7,7 @@ import csv
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, HTMLResponse
 from fastapi.staticfiles import StaticFiles
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -19,10 +19,13 @@ ARCHIVES = RESULTS / "submitted_archives"
 WEB = Path(__file__).resolve().parents[1] / "web"
 
 app = FastAPI(
-    title="TriageAssure Research Console",
+    title="TriageAssure AI Security Operations Platform",
     version="1.2.0",
-    description="Read-only research observability console for RCC and AP-RDC evidence.",
+    description="Research console and AI-assisted cybersecurity analyst workspace built around TriageAssure RCC/AP-RDC research.",
 )
+from product.workspace.api import router as workspace_router
+app.include_router(workspace_router)
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
@@ -62,6 +65,11 @@ def safe_file(base: Path, relative: str) -> Path:
     if base.resolve() not in target.parents or not target.is_file():
         raise HTTPException(404, "Evidence file not found")
     return target
+
+@app.get("/workspace", response_class=HTMLResponse)
+def workspace():
+    page = WEB / "workspace.html"
+    return FileResponse(page) if page.is_file() else HTMLResponse("<h1>Workspace UI missing</h1>", status_code=500)
 
 @app.get("/api/health")
 def health():
