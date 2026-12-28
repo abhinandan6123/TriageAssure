@@ -1,3 +1,44 @@
-const $=s=>document.querySelector(s);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-async function load(){try{const [o,e,m]=await Promise.all(['/api/overview','/api/experiments','/api/metrics'].map(u=>fetch(u).then(r=>r.json())));$('#apiStatus').textContent='Healthy';$('#metricCount').textContent=o.metric_files;$('#experimentRows').innerHTML=e.experiments.map(x=>`<tr><td>${esc(x.group)}</td><td><span class="tag">${esc(x.stage)}</span></td><td>${x.evidence_files.length?esc(x.evidence_files.join(', ')):'—'}</td><td><span class="tag ${x.has_existing_output?'':'pending'}">${esc(x.status)}</span></td></tr>`).join('');const files=m.available.slice(0,16);$('#fileGrid').innerHTML=files.map(f=>`<div class="file"><div class="fileicon">▤</div><b>${esc(f)}</b><small>Research result artifact · <a href="/api/metric-file/${encodeURIComponent(f)}">Open file</a></small></div>`).join('')}catch(e){$('#apiStatus').textContent='Offline';$('#experimentRows').innerHTML='<tr><td colspan="4">API unavailable. Start the backend with the supplied run script.</td></tr>'}}
-$('#refresh').addEventListener('click',load);load();
+const $ = (selector) => document.querySelector(selector);
+const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({
+  "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+}[char]));
+
+async function getJSON(url) {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(`Request failed: ${url} (${response.status})`);
+  return response.json();
+}
+
+async function load() {
+  try {
+    const [overview, experiments, metrics] = await Promise.all([
+      getJSON("/api/overview"),
+      getJSON("/api/experiments"),
+      getJSON("/api/metrics")
+    ]);
+    $("#apiStatus").textContent = "Healthy";
+    $("#connectionLabel").textContent = "API CONNECTED";
+    $("#metricCount").textContent = overview.metric_files;
+
+    $("#experimentRows").innerHTML = experiments.experiments.map((item) => {
+      const evidence = item.evidence_files?.length ? esc(item.evidence_files.join(", ")) : "—";
+      return `<tr><td>${esc(item.group)}</td><td><span class="tag">${esc(item.stage)}</span></td><td>${evidence}</td><td><span class="tag complete">${esc(item.status)}</span></td></tr>`;
+    }).join("");
+
+    const metricCards = metrics.available.slice(0, 16).map((filename) => `
+      <div class="file"><div class="fileicon">▤</div><b>${esc(filename)}</b>
+      <small>Research metric · <a href="/api/metric-file/${encodeURIComponent(filename)}">Open file</a></small></div>`);
+    const archiveCards = (metrics.submitted_archives || []).map((filename) => `
+      <div class="file"><div class="fileicon">▣</div><b>${esc(filename)}</b>
+      <small>Submitted experiment evidence archive</small></div>`);
+    $("#fileGrid").innerHTML = [...metricCards, ...archiveCards].join("") ||
+      '<p class="empty">No result artifacts are available in this deployment.</p>';
+  } catch (error) {
+    $("#apiStatus").textContent = "Offline";
+    $("#connectionLabel").textContent = "API UNAVAILABLE";
+    $("#experimentRows").innerHTML = '<tr><td colspan="4">The API could not be reached. Refresh or check the service logs.</td></tr>';
+    console.error("TriageAssure dashboard load failed:", error);
+  }
+}
+$("#refresh").addEventListener("click", load);
+load();
